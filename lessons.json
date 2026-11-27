@@ -1,0 +1,623 @@
+[
+  {
+    "id": "day-4",
+    "day": "Day 4",
+    "title": "Sheldon Looks for a Job (谢尔顿找兼职)",
+    "show": "The Big Bang Theory《生活大爆炸》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:07",
+    "clipStart": 54,
+    "clipEnd": 121,
+    "videoId": "KgjX0nzIFTw",
+    "keywords": [
+      { "word": "lunch pail", "ipa": "/lʌntʃ peɪl/", "meaning": "（老式）铁皮饭盒", "example": "Eating out of a lunch pail as my working-class fellows and I sit perched..." },
+      { "word": "perched precariously", "ipa": "/pɜːrtʃt prɪˈkeriəsli/", "meaning": "摇摇欲坠地坐/栖息在高处", "example": "Sit perched precariously on a girder high above the metropolis." },
+      { "word": "sheetrock", "ipa": "/ˈʃiːtrɑːk/", "meaning": "石膏板，墙板（美式装修常用词）", "example": "This is putting up sheetrock at a housing project." },
+      { "word": "moving on", "ipa": "/ˈmuːvɪŋ ɑːn/", "meaning": "跳过这个、进入下一项（职场高频过渡语）", "example": "Moving on. How about doing deliveries for a florist?" },
+      { "word": "florist", "ipa": "/ˈflɔːrɪst/", "meaning": "花店，花商", "example": "How about doing deliveries for a florist?" },
+      { "word": "in layman's terms", "ipa": "/ɪn ˈleɪmənz tɜːrmz/", "meaning": "用外行听得懂的话说，通俗地说", "example": "Focusing on M-theory, or in layman's terms, string theory." }
+    ],
+    "difficulties": [
+      {
+        "time": 54,
+        "tag": "快速列举 + 弱读连读",
+        "title": "sawing, hammering, eating out of a lunch pail",
+        "desc": "谢尔顿兴致勃勃一口气连说三个动名词，'eating out of a' 读得极快，out of a 常缩读成 /ˈaʊdəvə/，容易漏掉介词。",
+        "tip": "听法提示：听到 'out of a' 整块直接对应 /ˈaʊdəvə/，不要逐词拆分。"
+      },
+      {
+        "time": 62,
+        "tag": "书面高级词密集轰炸",
+        "title": "perched precariously on a girder high above the metropolis",
+        "desc": "谢尔顿故意用文学化大词形容工地吃午饭（precariously 危险地、girder 钢梁、metropolis 大都市），属于典型“用词书卷气 + 语速快”的听力难点。",
+        "tip": "听法提示：遇到生僻修饰词别卡住，先抓核心画面 sit ... high above。"
+      },
+      {
+        "time": 68,
+        "tag": "美式生活/装修行业词",
+        "title": "putting up sheetrock at a housing project in Rosemead",
+        "desc": "中介大姐立刻泼冷水，'putting up'（安装/钉上）中 t 闪音化成 /ˈpʊdɪŋʌp/，紧接装修词 sheetrock（石膏板）和加州地名 Rosemead。",
+        "tip": "听法提示：下一句谢尔顿自己反问 'What's sheetrock?'，刚好帮我们把生词重点标出来。"
+      },
+      {
+        "time": 82,
+        "tag": "职场过渡短语 + 连续弱读",
+        "title": "Moving on. How about doing deliveries for a florist?",
+        "desc": "'Moving on' 干净利落表示“算了换下一个”；'How about' 常缩读成 /haʊbaʊt/，'for a' 弱读成 /fərə/。",
+        "tip": "听法提示：美剧面试或开会中听到 Moving on，马上知道话题要切换了。"
+      },
+      {
+        "time": 95,
+        "tag": "口语高频连读吞音",
+        "title": "let me just ask you a question",
+        "desc": "'let me' 缩读成 lemme /ˈlemi/，'just ask' 中 t 失爆，'ask you a' 连读成 /ˈæskjuə/，整句语速很顺滑。",
+        "tip": "听法提示：把 'let me just ask you' 记成固定节奏块 /lemi dʒəs ˈæskju/。"
+      },
+      {
+        "time": 100,
+        "tag": "超长专业头衔 + 傲娇反差",
+        "title": "senior theoretical particle physicist ... in layman's terms, string theory",
+        "desc": "谢尔顿一口气报出五个词的学术头衔，又用 'in layman's terms'（通俗来说）假装降维解释成“弦理论”，学术词多且重音密集。",
+        "tip": "听法提示：'in layman's terms' 是欧美职场和播客里极其好用的高频表达，值得整组背下来。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 54,
+        "end": 60,
+        "en": "So, how about construction? — Oh, that would be good! Sawing, hammering...",
+        "zh": "那建筑工地怎么样？——哦，那不错！锯木头、敲锤子……",
+        "vocab": [
+          { "word": "construction", "ipa": "/kənˈstrʌkʃən/", "mean": "建筑行业，工地活" },
+          { "word": "sawing / hammering", "ipa": "/ˈsɔːɪŋ/ /ˈhæmərɪŋ/", "mean": "锯木头 / 敲锤子" }
+        ],
+        "note": "that would be 连读极快，几乎听成 /ðædəbi/；how about 缩读成 /haʊbaʊt/。"
+      },
+      {
+        "time": 60,
+        "end": 68,
+        "en": "...eating out of a lunch pail as my working-class fellows and I sit perched precariously on a girder high above the metropolis!",
+        "zh": "……吃着铁皮饭盒里的午饭，和我的工人阶级伙伴们摇摇欲坠地坐在大都市上空的钢梁上！",
+        "vocab": [
+          { "word": "lunch pail", "ipa": "/lʌntʃ peɪl/", "mean": "铁皮饭盒" },
+          { "word": "perched precariously", "ipa": "/pɜːrtʃt prɪˈkeriəsli/", "mean": "危险地高踞/栖息在……上" },
+          { "word": "girder", "ipa": "/ˈɡɜːrdər/", "mean": "（建筑）大梁，钢梁" }
+        ],
+        "note": "全段最难的一句！out of a 缩读 /ˈaʊdəvə/；fellows and I 连读 /ˈfeloʊzənaɪ/；连串书面大词构成喜剧反差。"
+      },
+      {
+        "time": 68,
+        "end": 77,
+        "en": "No, no, this is putting up sheetrock at a housing project in Rosemead. — I could do that.",
+        "zh": "不不，这是去罗斯米德的一个保障房工地装石膏板。——那个我也能干。",
+        "vocab": [
+          { "word": "put up", "ipa": "/pʊt ʌp/", "mean": "安装，搭建" },
+          { "word": "sheetrock", "ipa": "/ˈʃiːtrɑːk/", "mean": "石膏板，干墙板" },
+          { "word": "housing project", "ipa": "/ˈhaʊzɪŋ ˈprɑːdʒekt/", "mean": "住宅工程/公屋项目" }
+        ],
+        "note": "putting up 闪音连读 /ˈpʊdɪŋʌp/；at a 连读成 /ædə/。"
+      },
+      {
+        "time": 77,
+        "end": 82,
+        "en": "Good. — One question. — Yes? — What's sheetrock?",
+        "zh": "很好。——有个问题。——请说？——什么是石膏板？",
+        "vocab": [
+          { "word": "What's sheetrock?", "ipa": "/wʌts ˈʃiːtrɑːk/", "mean": "石膏板是什么？" }
+        ],
+        "note": "极简快节奏对白，反差笑点：刚自信说完 I could do that，下一秒就露馅。"
+      },
+      {
+        "time": 82,
+        "end": 89,
+        "en": "Moving on. How about doing deliveries for a florist? — That seems acceptable.",
+        "zh": "下一个。给花店送货怎么样？——听起来还可以接受。",
+        "vocab": [
+          { "word": "Moving on", "ipa": "/ˈmuːvɪŋ ɑːn/", "mean": "翻篇，进入下一项" },
+          { "word": "deliveries", "ipa": "/dɪˈlɪvəriz/", "mean": "送货，配送" },
+          { "word": "florist", "ipa": "/ˈflɔːrɪst/", "mean": "花店" }
+        ],
+        "note": "中介大姐语气明显透着无奈；for a 弱读为 /fərə/；acceptable 是谢尔顿标志性的克制肯定词。"
+      },
+      {
+        "time": 89,
+        "end": 95,
+        "en": "Yeah? Have your own car? — I don't drive. — Of course you don't.",
+        "zh": "是吗？你有自己的车吗？——我不开车。——你当然不开车。",
+        "vocab": [
+          { "word": "Of course you don't", "ipa": "/əv kɔːrs juː doʊnt/", "mean": "你当然不会（带无奈反讽）" }
+        ],
+        "note": "省略主语 Do you 的口语问句 'Have your own car?'；Of course 弱读快，重音落在 course 和 don't。"
+      },
+      {
+        "time": 95,
+        "end": 100,
+        "en": "Mr. Cooper, let me just ask you a question. What was your last job?",
+        "zh": "库珀先生，我就问你一个问题。你上一份工作是什么？",
+        "vocab": [
+          { "word": "let me just ask you", "ipa": "/ˈlemi dʒəs ˈæskju/", "mean": "我就问你一下" }
+        ],
+        "note": "let me 缩读成 lemme；just ask 中 t 失爆；What was 语速紧凑。"
+      },
+      {
+        "time": 100,
+        "end": 120,
+        "en": "Senior theoretical particle physicist at Caltech, focusing on M-theory, or in layman's terms, string theory. — I see. Just give me a second... Security!",
+        "zh": "加州理工学院高级理论粒子物理学家，主攻 M 理论，或者用外行听得懂的话说，弦理论。——我明白了。稍等一下……保安！",
+        "vocab": [
+          { "word": "theoretical particle physicist", "ipa": "/ˌθiːəˈretɪkəl ˈpɑːrtɪkəl ˈfɪzɪsɪst/", "mean": "理论粒子物理学家" },
+          { "word": "in layman's terms", "ipa": "/ɪn ˈleɪmənz tɜːrmz/", "mean": "用通俗易懂的话来说" },
+          { "word": "Security!", "ipa": "/sɪˈkjʊrəti/", "mean": "保安！" }
+        ],
+        "note": "高能结尾！give me a 缩读成 /ˈɡɪmiə/；感受谢尔顿一本正经用“弦理论”当通俗解释的荒诞幽默。"
+      }
+    ]
+  },
+  {
+    "id": "day-3",
+    "day": "Day 3",
+    "title": "The Cerulean Sweater (天蓝色毛衣独白)",
+    "show": "The Devil Wears Prada《穿普拉达的女王》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:05",
+    "clipStart": 80,
+    "clipEnd": 145,
+    "videoId": "-rDTRuCOs9g",
+    "keywords": [
+      { "word": "lumpy", "ipa": "/ˈlʌmpi/", "meaning": "松垮无型的，凹凸不平的", "example": "That lumpy blue sweater, for instance." },
+      { "word": "cerulean", "ipa": "/səˈruːliən/", "meaning": "蔚蓝色的，天蓝色的", "example": "That sweater is not just blue... it's actually cerulean." },
+      { "word": "blithely unaware", "ipa": "/ˈblaɪðli ˌʌnəˈwer/", "meaning": "浑然不知，毫不在意", "example": "You're also blithely unaware of the fact that..." },
+      { "word": "filter down", "ipa": "/ˈfɪltər daʊn/", "meaning": "逐层渗透，向下传导", "example": "Then it filtered down through the department stores." },
+      { "word": "trickle down", "ipa": "/ˈtrɪkəl daʊn/", "meaning": "（从高端向大众）逐渐渗透、下沉", "example": "Then trickled on down into some tragic Casual Corner." },
+      { "word": "clearance bin", "ipa": "/ˈklɪrəns bɪn/", "meaning": "（商场）清仓特价箱", "example": "Where you no doubt fished it out of some clearance bin." }
+    ],
+    "difficulties": [
+      {
+        "time": 80,
+        "tag": "反讽重复 + 冷场停顿",
+        "title": "\"This stuff\"? Oh, okay, I see.",
+        "desc": "Miranda 轻声重复 Andy 说错的 'this stuff'（这些玩意儿），紧接着用极轻的 'Oh, okay, I see' 开启整段封神独白。表面客气，实则暴风雨前夕。",
+        "tip": "听法提示：英美职场里，老板说 'Oh, okay, I see' 往往不是理解你，而是准备教育你了。"
+      },
+      {
+        "time": 88,
+        "tag": "轻快插入语 + 毒舌形容词",
+        "title": "select, I don't know, that lumpy blue sweater, for instance",
+        "desc": "插入语 'I don't know' 读得极轻极快（像 /aɪdəˈnoʊ/），用来营造漫不经心的轻蔑感，紧接着抛出尖锐形容词 lumpy（松垮鼓包）。",
+        "tip": "听法提示：听到快语速插入语 I don't know 时直接跨过去，接上后面的核心名词。"
+      },
+      {
+        "time": 96,
+        "tag": "抽象长句表达",
+        "title": "take yourself too seriously to care about what you put on your back",
+        "desc": "用了 'too ... to ...'（太……以至于不……）结构，加上地道表达 'take yourself seriously'（把自己当回事）和 'put on your back'（穿在身上）。",
+        "tip": "听法提示：听到 too ... to ... 就立刻预判后面是否定含义“懒得去管……”。"
+      },
+      {
+        "time": 105,
+        "tag": "颜色专有名词连击",
+        "title": "not turquoise, not lapis, it's actually cerulean",
+        "desc": "连续抛出三个生僻颜色词：turquoise (/ˈtɜːrkwɔɪz/ 松石绿)、lapis (/ˈlæpɪs/ 青金石蓝)、cerulean (/səˈruːliən/ 蔚蓝)，盲听极易瞬间懵掉。",
+        "tip": "听法提示：遇到不认识的并列专有名词，通过 'not A, not B, it's actually C' 句型瞬间判断它们全是某种“蓝色”。"
+      },
+      {
+        "time": 112,
+        "tag": "法语时尚品牌发音",
+        "title": "Oscar de la Renta / Yves Saint Laurent",
+        "desc": "夹杂法语/西语设计师名，尤其是 Yves Saint Laurent 读作 /iːv sæ̃ lɔːˈrɒ̃/，按英文拼写根本听不出来，还穿插了 'wasn't it?' 的反问确认。",
+        "tip": "听法提示：遇到人名/品牌名别停下来纠结拼写，直接当成“设计师 X”跳过，保住主线理解。"
+      },
+      {
+        "time": 129,
+        "tag": "高级动词画面感 + 密集连读",
+        "title": "trickled on down / fished it out of some clearance bin",
+        "desc": "连用三个极具画面感的动词短语形容潮流下沉：filter down（逐层渗透）、trickle down（涓滴下沉）、fish it out of（翻找出来），fished it out of 连读极紧。",
+        "tip": "听法提示：注意小品词 down 和 out，它们往往承担着整个短语的方向感和核心画面。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 80,
+        "end": 88,
+        "en": "\"This stuff\"? Oh, okay, I see. You think this has nothing to do with you.",
+        "zh": "“这些玩意儿”？哦，好吧，我明白了。你觉得这和你毫无关系。",
+        "vocab": [
+          { "word": "have nothing to do with", "ipa": "/ˈnʌθɪŋ tə duː wɪð/", "mean": "与……毫无关系" }
+        ],
+        "note": "Miranda 轻声重复 'this stuff' 并停顿；'nothing to do with you' 语速平稳，重音落在 nothing 和 you。"
+      },
+      {
+        "time": 88,
+        "end": 96,
+        "en": "You go to your closet and you select, I don't know, that lumpy blue sweater, for instance...",
+        "zh": "你走到衣柜前，挑了比如那件松垮的蓝色毛衣……",
+        "vocab": [
+          { "word": "closet", "ipa": "/ˈklɑːzət/", "mean": "衣柜" },
+          { "word": "lumpy", "ipa": "/ˈlʌmpi/", "mean": "松垮无型的，鼓鼓囊囊的" },
+          { "word": "for instance", "ipa": "/fər ˈɪnstəns/", "mean": "例如，比方说" }
+        ],
+        "note": "插入语 'I don't know' 读得极轻极快（类似 /aɪdəˈnoʊ/），用来营造随口举例的轻蔑感。"
+      },
+      {
+        "time": 96,
+        "end": 105,
+        "en": "...because you're trying to tell the world that you take yourself too seriously to care about what you put on your back.",
+        "zh": "因为你想告诉世界，你活得很严肃，不在乎身上穿什么。",
+        "vocab": [
+          { "word": "take yourself seriously", "ipa": "/ˈsɪriəsli/", "mean": "把自己当回事/活得很严肃" },
+          { "word": "put on your back", "ipa": "/pʊt ɑːn jʊr bæk/", "mean": "穿在身上（比喻衣服）" }
+        ],
+        "note": "经典 'too ... to ...' 句型；care about 连读 /kerəˈbaʊt/；put on 连读闪音化 /pʊdɑːn/。"
+      },
+      {
+        "time": 105,
+        "end": 112.2,
+        "en": "But what you don't know is that that sweater is not just blue, it's not turquoise, it's not lapis, it's actually cerulean.",
+        "zh": "但你不知道的是，那件毛衣不只是蓝色，不是松石绿，也不是青金石蓝，它其实是蔚蓝色。",
+        "vocab": [
+          { "word": "turquoise", "ipa": "/ˈtɜːrkwɔɪz/", "mean": "松石绿，绿松石色" },
+          { "word": "lapis", "ipa": "/ˈlæpɪs/", "mean": "青金石蓝" },
+          { "word": "cerulean", "ipa": "/səˈruːliən/", "mean": "蔚蓝色，天蓝色" }
+        ],
+        "note": "连续两个 that（is that + that sweater），前一个弱读为 /ðət/，后一个重读为 /ðæt/；三个颜色词按排比节奏依次加重。"
+      },
+      {
+        "time": 112,
+        "end": 124,
+        "en": "And you're also blithely unaware of the fact that in 2002, Oscar de la Renta did a collection of cerulean gowns, and then Yves Saint Laurent, wasn't it, who showed cerulean military jackets.",
+        "zh": "你也浑然不知，2002年 Oscar de la Renta 推出过一系列蔚蓝色礼服，紧接着是 Yves Saint Laurent 对吧，他展示了蔚蓝色军装夹克。",
+        "vocab": [
+          { "word": "blithely unaware", "ipa": "/ˈblaɪðli ˌʌnəˈwer/", "mean": "浑然不知，毫不在意" },
+          { "word": "collection", "ipa": "/kəˈlekʃən/", "mean": "（时装）系列作品" },
+          { "word": "gown", "ipa": "/ɡaʊn/", "mean": "晚礼服，长袍" }
+        ],
+        "note": "高难度专有名词段！'in 2002' 读作 in two thousand two；法语品牌 Yves Saint Laurent 尾音不按英文规则发音。"
+      },
+      {
+        "time": 124,
+        "end": 129.5,
+        "en": "And then cerulean quickly showed up in the collections of eight different designers, and then it filtered down through the department stores...",
+        "zh": "随后蔚蓝色迅速出现在八位不同设计师的系列里，接着又逐层渗透进各大百货商场……",
+        "vocab": [
+          { "word": "show up", "ipa": "/ʃoʊ ʌp/", "mean": "出现" },
+          { "word": "filter down", "ipa": "/ˈfɪltər daʊn/", "mean": "逐层渗透，向下传导" },
+          { "word": "department store", "ipa": "/dɪˈpɑːrtmənt stɔːr/", "mean": "百货公司" }
+        ],
+        "note": "showed up 连读为 /ʃoʊdʌp/；filtered down 两个 d 音合并；节奏像讲商业史一样层层推进。"
+      },
+      {
+        "time": 129,
+        "end": 139.5,
+        "en": "...and then trickled on down into some tragic Casual Corner, where you no doubt fished it out of some clearance bin.",
+        "zh": "最后一路下沉到某个寒酸的平价店里，毫无疑问你是从清仓特价箱里把它翻出来的。",
+        "vocab": [
+          { "word": "trickle down", "ipa": "/ˈtrɪkəl daʊn/", "mean": "（自上而下）涓滴下沉" },
+          { "word": "tragic", "ipa": "/ˈtrædʒɪk/", "mean": "惨不忍睹的，寒酸的（时尚圈毒舌用法）" },
+          { "word": "fish it out of", "ipa": "/fɪʃ ɪt aʊt əv/", "mean": "从……里翻找出来" },
+          { "word": "clearance bin", "ipa": "/ˈklɪrəns bɪn/", "mean": "清仓特价花车/箱子" }
+        ],
+        "note": "fished it out of 一连串爆破与连读，听起来像 /fɪʃtɪdaʊdəv/，是非常值得放慢 0.8x 反复精听的音块。"
+      },
+      {
+        "time": 140,
+        "end": 145,
+        "en": "However, that blue represents millions of dollars and countless jobs.",
+        "zh": "然而，那种蓝色代表着数百万美元和无数个工作岗位。",
+        "vocab": [
+          { "word": "represent", "ipa": "/ˌreprɪˈzent/", "mean": "代表，意味着" },
+          { "word": "countless", "ipa": "/ˈkaʊntləs/", "mean": "无数的" }
+        ],
+        "note": "转折词 However 独立停顿，语气突然庄重，吐字极清晰，是整段独白的价值升华句。"
+      }
+    ]
+  },
+  {
+    "id": "day-2",
+    "day": "Day 2",
+    "title": "Vietnamese Restaurant (越南餐厅风波)",
+    "show": "Modern Family《摩登家庭》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:09",
+    "clipStart": 0,
+    "clipEnd": 69,
+    "videoId": "ajb-YbY3-rw",
+    "keywords": [
+      { "word": "pho", "ipa": "/fʌ/", "meaning": "越南河粉（发音接近 'fuh'，易被误听成脏话）", "example": "This is a special soup called pho." },
+      { "word": "rude", "ipa": "/ruːd/", "meaning": "无礼的，粗鲁的", "example": "Lily, that was rude!" },
+      { "word": "celebrate", "ipa": "/ˈseləbreɪt/", "meaning": "尊重、赞美并传承（文化）", "example": "Celebrate the culture of your ancestors." },
+      { "word": "ancestors", "ipa": "/ˈænsestərz/", "meaning": "祖先，祖辈", "example": "It's important that you celebrate the culture of your ancestors." },
+      { "word": "confused", "ipa": "/kənˈfjuːzd/", "meaning": "困惑的，搞混的", "example": "Honey, no, you're not gay, you're just confused." },
+      { "word": "prep school", "ipa": "/prep skuːl/", "meaning": "私立大学预科学校", "example": "They just want cheeseburgers and prep school." }
+    ],
+    "difficulties": [
+      {
+        "time": 4,
+        "tag": "语音双关梗",
+        "title": "soup called pho (/fʌ/) → You told me not to say that word!",
+        "desc": "越南河粉 pho 的标准读音是 /fʌ/（不是 /foʊ/），小女孩 Lily 以为大人在说 f-word 脏话，所以脱口而出“你以前不让我说那个词”。",
+        "tip": "听法提示：遇到外来食物词时，注意按原语言发音，不要按拼写脑补。"
+      },
+      {
+        "time": 12,
+        "tag": "长插入语 + 尴尬急促语速",
+        "title": "and as I'm saying that, I'm hoping you're from Vietnam",
+        "desc": "Mitchell 意识到自己默认亚裔服务员是越南人可能失礼，语速突然加快，'as I'm saying that' 连读成 /æzaɪmˈseɪɪŋðæt/。",
+        "tip": "听法提示：人物尴尬时的“快速找补”往往信息密度高，抓主句 hoping you're from Vietnam。"
+      },
+      {
+        "time": 23,
+        "tag": "多人重叠抢话",
+        "title": "I hate Vietnam! — Lily, honey, we don't hate...",
+        "desc": "孩子大喊、大人急着压低声音打断，几个人声音叠在一起，句子只说一半就被截断。",
+        "tip": "听法提示：抢话时不用听清每个人的半截话，抓声量最大的核心冲突句。"
+      },
+      {
+        "time": 34,
+        "tag": "西语口音特征",
+        "title": "Gloria: celebrate the culture of your ancestors",
+        "desc": "Gloria 带有浓重哥伦比亚西班牙语口音，重音更饱满、辅音 /v/ 常接近 /b/，而且情绪上来后几乎不停顿。",
+        "tip": "听法提示：适应非母语口音是真实英文听力的关键，别纠结单个音素，抓关键词 culture / ancestors。"
+      },
+      {
+        "time": 53,
+        "tag": "重音强调 + 语速紧凑",
+        "title": "Nobody's going anywhere until she finishes the whole soup",
+        "desc": "'going anywhere' 连读紧凑，Gloria 把重音全压在 nobody 和 whole soup 上，语气斩钉截铁。",
+        "tip": "听法提示：'nobody's going anywhere' 是美剧高频固搭，意为“谁都不准走”。"
+      },
+      {
+        "time": 58,
+        "tag": "高语速连珠炮 + 情绪爆发",
+        "title": "That's the problem with this country: nobody cares where they come from...",
+        "desc": "Gloria 借题发挥，一口气连说四个分句，没有换气停顿，语速达到全段峰值。",
+        "tip": "听法提示：听情绪爆发段时，顺着逻辑词（nobody / they just / and they）切块理解。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 5.2,
+        "en": "Mmm, so good! — I want a cheeseburger. — This is a special soup called pho.",
+        "zh": "嗯，太好吃了！——我想吃芝士汉堡。——这是一种叫河粉的特色汤。",
+        "vocab": [{ "word": "pho", "ipa": "/fʌ/", "mean": "越南河粉" }],
+        "note": "注意 pho 发 /fʌ/ 音，这是下一句笑点的直接铺垫。"
+      },
+      {
+        "time": 5,
+        "end": 11,
+        "en": "You told me not to say that word! — It is delicious, this is the food of your people.",
+        "zh": "你以前告诉我不能说那个词的！——它很好吃，这是你们民族的食物。",
+        "vocab": [{ "word": "the food of your people", "ipa": "/ˈpiːpəl/", "mean": "你们民族/家乡的传统食物" }],
+        "note": "told me 中 d 失爆；not to 连读为 /nɑːtə/；小孩童音语调上扬较快。"
+      },
+      {
+        "time": 11,
+        "end": 18,
+        "en": "Actually, um, we're just trying to teach our daughter about your country, and as I'm saying that, I'm hoping you're from Vietnam.",
+        "zh": "其实，我们只是想教女儿了解你的国家，话说出口我才想起来希望你真的是越南人。",
+        "vocab": [{ "word": "trying to", "ipa": "/ˈtraɪɪŋ tə/", "mean": "试图，想要" }],
+        "note": "trying to 常缩读成 tryna /ˈtraɪnə/；后半句语速骤快，as I'm saying that 几乎一口气滑过去。"
+      },
+      {
+        "time": 18,
+        "end": 23,
+        "en": "I was born there. — So was Lily! — Oh, it's a beautiful country, my family still lives there.",
+        "zh": "我在那儿出生的。——莉莉也是！——哦，那是个美丽的国家，我家人还住在那儿。",
+        "vocab": [{ "word": "So was Lily", "ipa": "/soʊ wəz/", "mean": "莉莉也是（倒装结构）" }],
+        "note": "三人对话节奏很快，So was Lily 是极短的倒装附和句，was 弱读成 /wəz/。"
+      },
+      {
+        "time": 23,
+        "end": 30,
+        "en": "I hate Vietnam! — Lily, honey, we don't hate... — I hate Vietnam!",
+        "zh": "我讨厌越南！——莉莉，宝贝，我们不讨厌……——我讨厌越南！",
+        "vocab": [{ "word": "hate", "ipa": "/heɪt/", "mean": "讨厌，恨" }],
+        "note": "多人重叠抢话（overlapping speech），大人急着打断小孩，句子说到一半就被覆盖。"
+      },
+      {
+        "time": 31,
+        "end": 40,
+        "en": "Lily, that was rude! — I want to go home. — No, it's important that you celebrate the culture of your ancestors. You are Vietnamese!",
+        "zh": "莉莉，这样很没礼貌！——我想回家。——不行，尊重祖先的文化很重要。你是越南人！",
+        "vocab": [
+          { "word": "rude", "ipa": "/ruːd/", "mean": "无礼的，粗鲁的" },
+          { "word": "celebrate", "ipa": "/ˈseləbreɪt/", "mean": "赞美，尊重并传承" },
+          { "word": "ancestors", "ipa": "/ˈænsestərz/", "mean": "祖先" }
+        ],
+        "note": "want to 缩读为 wanna；Gloria 带有明显西语口音，of your 连读快，重音在 culture 和 ancestors。"
+      },
+      {
+        "time": 40,
+        "end": 46.5,
+        "en": "No, I'm not! I'm gay! I'm gay! — Honey, no, you're not gay, you're just confused.",
+        "zh": "不，我不是！我是同性恋！——宝贝，不，你不是，你只是搞混了。",
+        "vocab": [{ "word": "confused", "ipa": "/kənˈfjuːzd/", "mean": "困惑的，搞混的" }],
+        "note": "Lily 把两位爸爸的身份当成了“国籍/族群”，you're just confused 语速柔和但连贯。"
+      },
+      {
+        "time": 53,
+        "end": 58,
+        "en": "Nobody's going anywhere until she finishes the whole soup. — No, Gloria, it's fine.",
+        "zh": "在她把整碗汤喝完之前，谁都不准走。——没事，歌洛莉亚，算了。",
+        "vocab": [{ "word": "going anywhere", "ipa": "/ˈɡoʊɪŋ ˈeniwer/", "mean": "去任何地方（此处指离开餐厅）" }],
+        "note": "until she finishes 语速快，重音全压在 nobody 和 whole soup 上。"
+      },
+      {
+        "time": 58,
+        "end": 69,
+        "en": "It's not fine! That's the problem with this country: nobody cares where they come from, they just want cheeseburgers and prep school, and they have forgotten about Colombia!",
+        "zh": "不算了！这就是这个国家的问题：没人在乎自己从哪儿来，只想要芝士汉堡和私立预科，早把哥伦比亚忘了！",
+        "vocab": [
+          { "word": "prep school", "ipa": "/prep skuːl/", "mean": "私立大学预科学校" },
+          { "word": "forgotten about", "ipa": "/fərˈɡɑːtən əˈbaʊt/", "mean": "把……忘得一干二净" }
+        ],
+        "note": "全段语速最快的一句，西语口音+情绪激动，重点抓 problem / nobody cares / prep school / Colombia。"
+      }
+    ]
+  },
+  {
+    "id": "day-1",
+    "day": "Day 1",
+    "title": "Everyone's Annoying Habits (大家的怪癖)",
+    "show": "Friends《老友记》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:04",
+    "clipStart": 10,
+    "clipEnd": 74,
+    "videoId": "vooZITJoPaQ",
+    "keywords": [
+      { "word": "flaw", "ipa": "/flɔː/", "meaning": "缺点，瑕疵", "example": "So I have a flaw, big deal!" },
+      { "word": "knuckle cracking", "ipa": "/ˈnʌkəl ˈkrækɪŋ/", "meaning": "掰手指关节（发出响声）", "example": "Like Joey's constant knuckle cracking isn't annoying?" },
+      { "word": "overpronounce", "ipa": "/ˌoʊvərprəˈnaʊns/", "meaning": "发音过度清晰/做作", "example": "And Ross with his overpronouncing every single word." },
+      { "word": "snort", "ipa": "/snɔːrt/", "meaning": "（笑或哭时）发出哼声/抽鼻子声", "example": "Monica with that snort when she laughs." },
+      { "word": "endearing", "ipa": "/ɪnˈdɪrɪŋ/", "meaning": "可爱的，讨人喜欢的", "example": "All right, I think it's endearing." },
+      { "word": "live without it", "ipa": "/lɪv wɪˈðaʊt ɪt/", "meaning": "没有它也行（委婉表示讨厌/不需要）", "example": "Well, I... I could live without it." }
+    ],
+    "difficulties": [
+      {
+        "time": 10,
+        "tag": "口语反讽 + 快速起句",
+        "title": "So I have a flaw, big deal!",
+        "desc": "Chandler 刚被大家吐槽抽烟，一开口就用 'So...' 表示“那又怎样”，接着用 'big deal'（有什么大不了）反讽，语速急促。",
+        "tip": "听法提示：遇到句首 'So + 陈述句'，多半带防卫/反驳语气，不是“所以”。"
+      },
+      {
+        "time": 13,
+        "tag": "复合词与辅音连缀",
+        "title": "constant knuckle cracking isn't annoying",
+        "desc": "knuckle 的 k 不发音（读 /ˈnʌkəl/），紧接着 cracking 的 /kr/ 爆破，再加上 isn't 弱读并和 annoying 连读成 /ˈɪzənəˈnɔɪɪŋ/。",
+        "tip": "听法提示：先抓主干词 cracking 和 annoying，中间的 isn't 往往只剩一个轻鼻音。"
+      },
+      {
+        "time": 16,
+        "tag": "合成词 + 夸张重读",
+        "title": "overpronouncing every single word",
+        "desc": "over- + pronounce 组合成超长词 overpronouncing，Chandler 故意把节奏拉得很紧凑来吐槽 Ross。",
+        "tip": "听法提示：记住前缀 over- 表示“过度”，听到 over + 动词就能猜出是“太过了”。"
+      },
+      {
+        "time": 25,
+        "tag": "高频同化连读",
+        "title": "why can't you accept me for this",
+        "desc": "美语中 t + y 极易发生同化，'can't you' 听起来像 /ˈkæntʃə/，you 弱读成 /jə/；'for this' 中的 for 弱读成 /fər/。",
+        "tip": "听法提示：把 'can't you'、'don't you' 当成固定音块 /kæntʃə/、/doʊntʃə/ 来记。"
+      },
+      {
+        "time": 41,
+        "tag": "委婉表达 + 连续连读",
+        "title": "I could live without it",
+        "desc": "Rachel 用美剧高频委婉句 'I could live without it'（其实挺烦的）。without it 连读且 t 闪音化成 /wɪˈðaʊdɪt/。",
+        "tip": "听法提示：美式英语里夹在两个元音间的 t（如 without it）常读成轻快的 d 音。"
+      },
+      {
+        "time": 58,
+        "tag": "反问句语调陷阱",
+        "title": "Oh, you do, do you?",
+        "desc": "Joey 模仿 Ross 的腔调说 'Oh, you do, do you?'，全靠助动词 do 重复 + 拖长尾音来表达阴阳怪气。",
+        "tip": "听法提示：听力里遇到 'You do, do you?' 几乎都是质疑或调侃。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 10,
+        "end": 16,
+        "en": "So I have a flaw, big deal! Like Joey's constant knuckle cracking isn't annoying?",
+        "zh": "好吧我有个缺点，有什么大不了！难道乔伊老是掰手指就不烦人吗？",
+        "vocab": [
+          { "word": "flaw", "ipa": "/flɔː/", "mean": "缺点，瑕疵" },
+          { "word": "big deal", "ipa": "/bɪɡ diːl/", "mean": "有什么大不了的（反讽）" },
+          { "word": "knuckle cracking", "ipa": "/ˈnʌkəl ˈkrækɪŋ/", "mean": "掰手指关节" }
+        ],
+        "note": "Like 放在句首表示“好像……似的（反问）”；knuckle 的 k 静音；isn't annoying 连读成 /ˈɪzənəˈnɔɪɪŋ/。"
+      },
+      {
+        "time": 16,
+        "end": 19.5,
+        "en": "And Ross with his overpronouncing every single word...",
+        "zh": "还有罗斯说话每个词都咬字过度……",
+        "vocab": [
+          { "word": "overpronounce", "ipa": "/ˌoʊvərprəˈnaʊns/", "mean": "过度清晰地发音" },
+          { "word": "every single word", "ipa": "/ˈevri ˈsɪŋɡəl wɜːrd/", "mean": "每一个字（强调）" }
+        ],
+        "note": "with his 快速连读时 h 常脱落，听起来像 /wɪðɪz/；overpronouncing 音节多，要靠词根 pronounce 定位。"
+      },
+      {
+        "time": 19,
+        "end": 25,
+        "en": "...and Monica with that snort when she laughs. I mean, what the hell is that thing?",
+        "zh": "还有莫妮卡笑起来那个猪叫声。我是说，那到底是什么玩意儿？",
+        "vocab": [
+          { "word": "snort", "ipa": "/snɔːrt/", "mean": "（笑时发出的）哼声/喷鼻息声" },
+          { "word": "what the hell", "ipa": "/wʌt ðə hel/", "mean": "到底（加强情绪）" }
+        ],
+        "note": "Chandler 故意停顿重读 snort；'what the hell is' 连读极快，t 失去爆破，听起来像 /wʌðəˈhelɪz/。"
+      },
+      {
+        "time": 25,
+        "end": 30.5,
+        "en": "I accept all those flaws, why can't you accept me for this?",
+        "zh": "我都接受你们这些缺点了，为什么你们不能接受我这一点？",
+        "vocab": [{ "word": "accept ... for this", "ipa": "/əkˈsept/", "mean": "接受某人的某一点" }],
+        "note": "关键连读：can't you → /ˈkæntʃə/；accept all 连读为 /əkˈseptɔːl/；for 弱读为 /fər/。"
+      },
+      {
+        "time": 35,
+        "end": 40,
+        "en": "Does the knuckle cracking bother everybody?",
+        "zh": "掰手指真的让大家都觉得烦吗？",
+        "vocab": [{ "word": "bother", "ipa": "/ˈbɑːðər/", "mean": "打扰，让……觉得烦" }],
+        "note": "Joey 声音压低带点受伤感，句首 Does the 读得非常轻快，几乎弱化成 /dəzðə/。"
+      },
+      {
+        "time": 41,
+        "end": 46,
+        "en": "Well, I... I could live without it.",
+        "zh": "嗯，我……没有它我会过得更好（委婉说挺烦的）。",
+        "vocab": [{ "word": "could live without it", "ipa": "/lɪv wɪˈðaʊt ɪt/", "mean": "没有它也行（委婉嫌弃）" }],
+        "note": "without it 发生闪音连读，听起来像 /wɪˈðaʊdɪt/；句意是地道英语里的“含蓄否定”。"
+      },
+      {
+        "time": 47,
+        "end": 53,
+        "en": "Was it like a little annoying, or is it like when Phoebe chews her hair?",
+        "zh": "是有点烦，还是像菲比嚼头发那样烦？",
+        "vocab": [{ "word": "chew", "ipa": "/tʃuː/", "mean": "嚼，咬" }],
+        "note": "口语填充词 like 连续出现两次；chews her 中的 h 弱化脱落，连读像 /tʃuːzər/。"
+      },
+      {
+        "time": 54,
+        "end": 58.5,
+        "en": "Oh no, don't listen to him, Pheebs. All right, I think it's endearing.",
+        "zh": "别听他的，菲比。我觉得这挺可爱的。",
+        "vocab": [
+          { "word": "Pheebs", "ipa": "/fiːbz/", "mean": "Phoebe 的昵称" },
+          { "word": "endearing", "ipa": "/ɪnˈdɪrɪŋ/", "mean": "可爱的，惹人喜爱的" }
+        ],
+        "note": "listen to him 中 to 弱读为 /tə/，him 的 h 脱落，整块听起来像 /ˈlɪsəntəɪm/。"
+      },
+      {
+        "time": 58,
+        "end": 63,
+        "en": "Oh, you do, do you?",
+        "zh": "哦，你觉得可爱是吧？",
+        "vocab": [{ "word": "you do, do you?", "ipa": "/juː duː duː juː/", "mean": "反问：哦，你是吗？（带调侃）" }],
+        "note": "Joey 故意模仿 Ross 咬字过重的腔调，重音和升调落在最后两个词。"
+      },
+      {
+        "time": 66,
+        "end": 74,
+        "en": "You know, there's nothing wrong with speaking correctly. — Indeed there isn't.",
+        "zh": "说话标准并没有什么错。——确实没有呢。",
+        "vocab": [
+          { "word": "nothing wrong with", "ipa": "/ˈnʌθɪŋ rɔːŋ wɪð/", "mean": "……没什么不对的" },
+          { "word": "indeed", "ipa": "/ɪnˈdiːd/", "mean": "确实，的确（此处用于模仿吐槽）" }
+        ],
+        "note": "Rachel 故意拉长重读 Indeed 和 isn't 尾音 /t/，来讽刺 Ross 的“过度发音”。"
+      }
+    ]
+  }
+]

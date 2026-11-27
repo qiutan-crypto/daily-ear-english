@@ -1675,8 +1675,33 @@
       }
     }
 
+    async function loadExternalLessons() {
+      try {
+        const res = await fetch(`./lessons.json?v=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const remote = await res.json();
+        if (Array.isArray(remote) && remote.length > 0) {
+          const remoteIds = new Set(remote.map(x => x.id));
+          const dedupCustom = customLessons.filter(x => !remoteIds.has(x.id));
+          lessons = [...dedupCustom, ...remote];
+          currentLessonId = lessons[0].id;
+          renderSidebar();
+          renderMain();
+          if (playerReady && player) {
+            const l = getLesson();
+            const range = getClipRange(l);
+            player.cueVideoById({ videoId: l.videoId, startSeconds: range.start });
+            setStatus(`✅ 已自动加载最新课程 ${l.day}（${l.duration}），点击开始盲听`);
+          }
+        }
+      } catch (e) {
+        // 本地离线或 file:// 时自动回退到内置课程
+      }
+    }
+
     renderSidebar();
     renderMain();
+    loadExternalLessons();
   </script>
 </body>
 </html>
