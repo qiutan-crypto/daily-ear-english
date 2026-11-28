@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.55" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.56" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- full-bleed background (iOS / Android round the corners themselves) -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <!-- headphone band -->
+  <path d="M232 590 V500 a280 280 0 0 1 560 0 V590" fill="none" stroke="#e0f2fe" stroke-width="56" stroke-linecap="round"/>
+
+  <!-- ear cups -->
+  <rect x="180" y="540" width="148" height="230" rx="62" fill="url(#cup)"/>
+  <rect x="696" y="540" width="148" height="230" rx="62" fill="url(#cup)"/>
+
+  <!-- sound wave between the cups -->
+  <g fill="url(#bar)">
+    <rect x="379" y="600" width="38" height="110" rx="19"/>
+    <rect x="441" y="540" width="38" height="230" rx="19"/>
+    <rect x="503" y="500" width="38" height="310" rx="19"/>
+    <rect x="565" y="560" width="38" height="190" rx="19"/>
+    <rect x="627" y="615" width="38" height="80"  rx="19"/>
+  </g>
+
+  <!-- the daily "1" badge -->
+  <circle cx="786" cy="250" r="92" fill="#f59e0b"/>
+  <text x="786" y="286" text-anchor="middle" font-family="-apple-system, 'SF Pro Rounded', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" fill="#0f172a">1</text>
+</svg>
