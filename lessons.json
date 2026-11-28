@@ -125,7 +125,9 @@
           {
             "word": "in front of",
             "ipa": "/ɪn ˈfrʌnt əv/",
-            "mean": "在……面前"
+            "mean": "在……面前",
+            "audioStart": 2.49,
+            "audioEnd": 3.08
           }
         ],
         "note": "Come on 读成 /kʌˈmɑːn/；you're gonna 缩读成 /jərˈɡʌnə/；call me out 连成 /ˈkɔːlmiˈaʊt/，front of 连读成 /ˈfrʌnəv/，t 几乎吞掉。语气委屈又不服。"
@@ -139,12 +141,16 @@
           {
             "word": "gather round",
             "ipa": "/ˈɡæðər raʊnd/",
-            "mean": "围过来，聚拢"
+            "mean": "围过来，聚拢",
+            "audioStart": 5.19,
+            "audioEnd": 6.2
           },
           {
             "word": "idea",
             "ipa": "/aɪˈdiːə/",
-            "mean": "主意"
+            "mean": "主意",
+            "audioStart": 3.78,
+            "audioEnd": 4.39
           }
         ],
         "note": "霍尔特用冷面幽默顺着杰克的话说：Good idea。gather round 中 round 的 d 很轻；so I can 弱读成 /soʊ aɪ kən/。"
@@ -158,7 +164,9 @@
           {
             "word": "fine",
             "ipa": "/faɪn/",
-            "mean": "行，好吧（不情愿地接受）"
+            "mean": "行，好吧（不情愿地接受）",
+            "audioStart": 8.46,
+            "audioEnd": 9.62
           }
         ],
         "note": "很短的不情愿让步，okay 语调下降，fine 拖长一点表示无奈。"
@@ -172,12 +180,16 @@
           {
             "word": "be sorry for",
             "ipa": "/bi ˈsɑːri fər/",
-            "mean": "为……道歉"
+            "mean": "为……道歉",
+            "audioStart": 10.8,
+            "audioEnd": 12.11
           },
           {
             "word": "wrong",
             "ipa": "/rɔːŋ/",
-            "mean": "错误地"
+            "mean": "错误地",
+            "audioStart": 12.36,
+            "audioEnd": 13.13
           }
         ],
         "note": "was 弱读 /wəz/；minutes late 中 minutes 的 t 吞掉，读成 /ˈmɪnɪts/→/ˈmɪnəs/；for 弱读 /fər/。这句是带讽刺的道歉，one thing 被重读。"
@@ -191,12 +203,16 @@
           {
             "word": "more than",
             "ipa": "/mɔːr ðən/",
-            "mean": "多于，不止"
+            "mean": "多于，不止",
+            "audioStart": 13.47,
+            "audioEnd": 13.91
           },
           {
             "word": "murder",
             "ipa": "/ˈmɜːrdər/",
-            "mean": "谋杀（案）"
+            "mean": "谋杀（案）",
+            "audioStart": 16.23,
+            "audioEnd": 16.67
           }
         ],
         "note": "more than one 中 than 弱读成 /ðən/，和 one 连成 /ðənwʌn/；Let's start with 中 start 的 t 与 with 衔接，几乎不爆破。"
@@ -210,12 +226,16 @@
           {
             "word": "solve",
             "ipa": "/sɑːlv/",
-            "mean": "（名词）破案"
+            "mean": "（名词）破案",
+            "audioStart": 17.22,
+            "audioEnd": 17.87
           },
           {
             "word": "confess",
             "ipa": "/kənˈfes/",
-            "mean": "认罪，招供"
+            "mean": "认罪，招供",
+            "audioStart": 18.12,
+            "audioEnd": 18.62
           }
         ],
         "note": "It's an 连成 /ɪtsən/；got him 中 h 脱落、t 闪音化，听起来像 /ˈɡɑːɾɪm/；twenty 美式常读 /ˈtwɛni/。"
@@ -229,17 +249,23 @@
           {
             "word": "mislabel",
             "ipa": "/ˌmɪsˈleɪbəl/",
-            "mean": "贴错标签"
+            "mean": "贴错标签",
+            "audioStart": 19.41,
+            "audioEnd": 20.21
           },
           {
             "word": "evidence",
             "ipa": "/ˈevɪdəns/",
-            "mean": "证据"
+            "mean": "证据",
+            "audioStart": 20.07,
+            "audioEnd": 20.63
           },
           {
             "word": "worthless",
             "ipa": "/ˈwɜːrθləs/",
-            "mean": "毫无价值的"
+            "mean": "毫无价值的",
+            "audioStart": 21.72,
+            "audioEnd": 21.95
           }
         ],
         "note": "mislabeled 重音在 la；caught your 连读成 /ˈkɑːtʃər/（t + y 同化成 /tʃ/）；hadn't 的 t 吞掉。语速快、一口气说完。"
@@ -253,12 +279,16 @@
           {
             "word": "sloppy",
             "ipa": "/ˈslɑːpi/",
-            "mean": "马虎的，草率的"
+            "mean": "马虎的，草率的",
+            "audioStart": 25.59,
+            "audioEnd": 26.03
           },
           {
             "word": "paperwork",
             "ipa": "/ˈpeɪpərwɜːrk/",
-            "mean": "文书工作"
+            "mean": "文书工作",
+            "audioStart": 25.83,
+            "audioEnd": 26.27
           }
         ],
         "note": "Here are 连读成 /ˈhɪrər/；sloppy paperwork 两个词都重读，突出“马虎”。"
@@ -272,17 +302,23 @@
           {
             "word": "locker",
             "ipa": "/ˈlɑːkər/",
-            "mean": "储物柜"
+            "mean": "储物柜",
+            "audioStart": 29.49,
+            "audioEnd": 29.81
           },
           {
             "word": "garbage dump",
             "ipa": "/ˈɡɑːrbɪdʒ dʌmp/",
-            "mean": "垃圾场"
+            "mean": "垃圾场",
+            "audioStart": 30.72,
+            "audioEnd": 31.82
           },
           {
             "word": "tell which is which",
             "ipa": "/tel wɪtʃ ɪz wɪtʃ/",
-            "mean": "分辨哪个是哪个"
+            "mean": "分辨哪个是哪个",
+            "audioStart": 33.09,
+            "audioEnd": 35.54
           }
         ],
         "note": "the other is a 连成 /ðiˈʌðərɪzə/；which is which 连读成 /ˈwɪtʃɪzˈwɪtʃ/；Can you 弱读成 /kənjə/。霍尔特一本正经地讽刺。"
@@ -310,7 +346,9 @@
           {
             "word": "both",
             "ipa": "/boʊθ/",
-            "mean": "两者都"
+            "mean": "两者都",
+            "audioStart": 38.91,
+            "audioEnd": 39.35
           }
         ],
         "note": "They're 读 /ðer/；both your 连读，th 与 y 衔接很紧。冷面笑点：两张照片都是杰克的柜子。"
@@ -324,7 +362,9 @@
           {
             "word": "should have done",
             "ipa": "/ʃʊd əv dʌn/",
-            "mean": "本该做……（但没做）"
+            "mean": "本该做……（但没做）",
+            "audioStart": 40.05,
+            "audioEnd": 40.94
           }
         ],
         "note": "should have 弱读成 /ˈʃʊdəv/，听起来像 should've / shoulda；guessed that 中 -ed 读 /t/，与 that 连成 /ɡestðæt/。"
@@ -338,17 +378,23 @@
           {
             "word": "label",
             "ipa": "/ˈleɪbəl/",
-            "mean": "贴标签；标注"
+            "mean": "贴标签；标注",
+            "audioStart": 42.3,
+            "audioEnd": 43.06
           },
           {
             "word": "undies",
             "ipa": "/ˈʌndiz/",
-            "mean": "（口语）内衣裤"
+            "mean": "（口语）内衣裤",
+            "audioStart": 42.86,
+            "audioEnd": 44.06
           },
           {
             "word": "confuse A with B",
             "ipa": "/kənˈfjuːz ... wɪð/",
-            "mean": "把A和B混淆"
+            "mean": "把A和B混淆",
+            "audioStart": 45.54,
+            "audioEnd": 46.58
           }
         ],
         "note": "霍尔特在念杰克的文件夹标签来讽刺他。won't 与 want 区分：won't /woʊnt/ 元音是 /oʊ/；confuse it with 连读成 /kənˈfjuːzɪtwɪð/。"
@@ -362,17 +408,23 @@
           {
             "word": "who cares",
             "ipa": "/huː kerz/",
-            "mean": "谁在乎（反问）"
+            "mean": "谁在乎（反问）",
+            "audioStart": 47.73,
+            "audioEnd": 48.41
           },
           {
             "word": "felony",
             "ipa": "/ˈfeləni/",
-            "mean": "重罪"
+            "mean": "重罪",
+            "audioStart": 49.47,
+            "audioEnd": 50.06
           },
           {
             "word": "arrest",
             "ipa": "/əˈrest/",
-            "mean": "逮捕"
+            "mean": "逮捕",
+            "audioStart": 49.86,
+            "audioEnd": 50.39
           }
         ],
         "note": "who cares about 连成 /huːˈkerzəˌbaʊt/，about 的 a 很弱；than any other 连读成 /ðəˈneniˈʌðər/。杰克在为自己辩护。"
@@ -386,12 +438,16 @@
           {
             "word": "mice",
             "ipa": "/maɪs/",
-            "mean": "老鼠（mouse 的复数）"
+            "mean": "老鼠（mouse 的复数）",
+            "audioStart": 52.29,
+            "audioEnd": 52.82
           },
           {
             "word": "desk",
             "ipa": "/desk/",
-            "mean": "办公桌"
+            "mean": "办公桌",
+            "audioStart": 53.43,
+            "audioEnd": 53.99
           }
         ],
         "note": "霍尔特套用杰克的句式 more ... than any other detective 反击；living in your 连读 /ˈlɪvɪŋɪnjər/，your 弱读 /jər/。"
@@ -405,7 +461,9 @@
           {
             "word": "you guys",
             "ipa": "/juː ɡaɪz/",
-            "mean": "（口语）你们，大家"
+            "mean": "（口语）你们，大家",
+            "audioStart": 57.35,
+            "audioEnd": 58.73
           },
           {
             "word": "be back",
@@ -424,17 +482,23 @@
           {
             "word": "get rid of",
             "ipa": "/ɡet ˈrɪd əv/",
-            "mean": "除掉，摆脱"
+            "mean": "除掉，摆脱",
+            "audioStart": 59.76,
+            "audioEnd": 60.89
           },
           {
             "word": "get your act together",
             "ipa": "/ɡet jər ˈækt təˈɡeðər/",
-            "mean": "振作起来，把事情理顺"
+            "mean": "振作起来，把事情理顺",
+            "audioStart": 61.53,
+            "audioEnd": 62.87
           },
           {
             "word": "mouse",
             "ipa": "/maʊs/",
-            "mean": "老鼠"
+            "mean": "老鼠",
+            "audioStart": 60.87,
+            "audioEnd": 61.25
           }
         ],
         "note": "get rid of 中 t 成喉塞音，of 弱读 /əv/，整体像 /ɡeʔˈrɪdəv/；get your 同化成 /ˈɡetʃər/；act together 中 t 不爆破。最后单独一个 Now 语气严厉。"
@@ -562,12 +626,16 @@
           {
             "word": "expedite",
             "ipa": "/ˈekspədaɪt/",
-            "mean": "加快，促进"
+            "mean": "加快，促进",
+            "audioStart": 1.53,
+            "audioEnd": 2.6
           },
           {
             "word": "negotiations",
             "ipa": "/nɪˌɡoʊʃiˈeɪʃənz/",
-            "mean": "谈判"
+            "mean": "谈判",
+            "audioStart": 2.94,
+            "audioEnd": 3.77
           }
         ],
         "note": "in order to 弱读成 /ɪn ˈɔːrdərtə/；make you 连读成 /ˈmeɪkjə/；语气正式、公事公办。"
@@ -581,7 +649,9 @@
           {
             "word": "reject",
             "ipa": "/rɪˈdʒekt/",
-            "mean": "拒绝"
+            "mean": "拒绝",
+            "audioStart": 7.77,
+            "audioEnd": 8.45
           }
         ],
         "note": "迈克尔抢话，故意模仿对方的句式 we are prepared to……；reject that 中 t 不爆破。"
@@ -595,7 +665,9 @@
           {
             "word": "haven't even",
             "ipa": "/ˈhævənt ˈiːvən/",
-            "mean": "甚至还没有"
+            "mean": "甚至还没有",
+            "audioStart": 10.32,
+            "audioEnd": 10.79
           }
         ],
         "note": "haven't even 连读，t 几乎吞掉，听起来像 /ˈhævənˈiːvən/；话被打断。"
@@ -609,7 +681,9 @@
           {
             "word": "accept",
             "ipa": "/əkˈsept/",
-            "mean": "接受"
+            "mean": "接受",
+            "audioStart": 11.07,
+            "audioEnd": 12.17
           }
         ],
         "note": "这是压低声音的耳语（hushed），音量很小但每个词都重读，像在传授“谈判秘诀”。"
@@ -623,7 +697,9 @@
           {
             "word": "second offer",
             "ipa": "/ˈsekənd ˈɔːfər/",
-            "mean": "第二个报价"
+            "mean": "第二个报价",
+            "audioStart": 13.65,
+            "audioEnd": 15.31
           }
         ],
         "note": "What is 读得很快近似 /wʌdɪz/；second offer 连读成 /ˈsekəndɔːfər/。笑点在于跳过了第一个报价。"
@@ -651,7 +727,9 @@
           {
             "word": "insultingly",
             "ipa": "/ɪnˈsʌltɪŋli/",
-            "mean": "侮辱性地"
+            "mean": "侮辱性地",
+            "audioStart": 18.75,
+            "audioEnd": 19.28
           },
           {
             "word": "wanna",
@@ -670,7 +748,9 @@
           {
             "word": "hear",
             "ipa": "/hɪr/",
-            "mean": "听到"
+            "mean": "听到",
+            "audioStart": 21.39,
+            "audioEnd": 21.74
           }
         ],
         "note": "What do you 弱读成 /ˈwʌdəjə/，接着迈克尔用含糊的声音模仿听不清的说话声。"
@@ -684,12 +764,16 @@
           {
             "word": "supplier",
             "ipa": "/səˈplaɪər/",
-            "mean": "供应商"
+            "mean": "供应商",
+            "audioStart": 32.22,
+            "audioEnd": 32.72
           },
           {
             "word": "charge",
             "ipa": "/tʃɑːrdʒ/",
-            "mean": "收费，要价"
+            "mean": "收费，要价",
+            "audioStart": 32.76,
+            "audioEnd": 33.32
           }
         ],
         "note": "Here's the 连读 /hɪrzðə/；三个 I know 排比，节奏沉稳有压迫感；can't be 中 t 不爆破。"
@@ -703,7 +787,9 @@
           {
             "word": "keep up",
             "ipa": "/kiːp ʌp/",
-            "mean": "维持，持续下去"
+            "mean": "维持，持续下去",
+            "audioStart": 38.79,
+            "audioEnd": 39.29
           }
         ],
         "note": "I don't know 常缩成 /aɪdoʊnoʊ/；keep up 连读成 /kiːpʌp/；that way 中 t 失去爆破。"
@@ -717,12 +803,16 @@
           {
             "word": "in debt",
             "ipa": "/ɪn det/",
-            "mean": "负债"
+            "mean": "负债",
+            "audioStart": 42.72,
+            "audioEnd": 43.52
           },
           {
             "word": "gonna",
             "ipa": "/ˈɡʌnə/",
-            "mean": "going to 的口语缩读"
+            "mean": "going to 的口语缩读",
+            "audioStart": 44.82,
+            "audioEnd": 45.11
           }
         ],
         "note": "debt 的 b 不发音 /det/；best offer 连读 /bestɔːfər/；you're gonna 很快，像 /jərˈɡʌnə/。"
@@ -736,7 +826,9 @@
           {
             "word": "see ... and raise",
             "ipa": "/siː ənd reɪz/",
-            "mean": "（扑克）跟注再加注"
+            "mean": "（扑克）跟注再加注",
+            "audioStart": 46.8,
+            "audioEnd": 47.81
           }
         ],
         "note": "I'll 读成 /aɪl/ 很轻；raise you a 连读成 /reɪzjuə/。借用扑克术语，表示“我跟你，还要加码”。"
@@ -750,12 +842,16 @@
           {
             "word": "left and right",
             "ipa": "/left ən raɪt/",
-            "mean": "到处，接连不断地"
+            "mean": "到处，接连不断地",
+            "audioStart": 50.94,
+            "audioEnd": 52.07
           },
           {
             "word": "stockholder",
             "ipa": "/ˈstɑːkhoʊldər/",
-            "mean": "股东"
+            "mean": "股东",
+            "audioStart": 53.01,
+            "audioEnd": 53.96
           }
         ],
         "note": "left and right 中 and 弱读成 /ən/，连成 /leftənraɪt/；coming up 连读 /kʌmɪŋʌp/。"
@@ -769,12 +865,16 @@
           {
             "word": "profitable",
             "ipa": "/ˈprɑːfɪtəbəl/",
-            "mean": "盈利的"
+            "mean": "盈利的",
+            "audioStart": 57.18,
+            "audioEnd": 57.74
           },
           {
             "word": "bleeding",
             "ipa": "/ˈbliːdɪŋ/",
-            "mean": "（比喻）大量亏损、流失"
+            "mean": "（比喻）大量亏损、流失",
+            "audioStart": 59.0,
+            "audioEnd": 60.4
           }
         ],
         "note": "going to have to 读得很连贯：/ˈɡoʊɪŋ tə ˈhæftə/；have to 中 v 清化成 /f/；explain to them 中 them 弱读 /ðəm/。"
@@ -788,12 +888,16 @@
           {
             "word": "CFO",
             "ipa": "/ˌsiː ef ˈoʊ/",
-            "mean": "首席财务官"
+            "mean": "首席财务官",
+            "audioStart": 63.3,
+            "audioEnd": 64.01
           },
           {
             "word": "looking for",
             "ipa": "/ˈlʊkɪŋ fər/",
-            "mean": "寻找，想要"
+            "mean": "寻找，想要",
+            "audioStart": 61.65,
+            "audioEnd": 62.42
           }
         ],
         "note": "停顿制造悬念；for a 弱读连成 /fərə/；CFO 逐个字母读，重音在 O。"
@@ -807,7 +911,9 @@
           {
             "word": "wait out",
             "ipa": "/weɪt aʊt/",
-            "mean": "耐心等到……结束/垮掉"
+            "mean": "耐心等到……结束/垮掉",
+            "audioStart": 64.77,
+            "audioEnd": 65.24
           }
         ],
         "note": "wait out 连读，t 闪音化成 /weɪdaʊt/；结尾 wait out you 的 you 重读，点明矛头指向对方本人。"
@@ -1153,12 +1259,16 @@
           {
             "word": "construction",
             "ipa": "/kənˈstrʌkʃən/",
-            "mean": "建筑行业，工地活"
+            "mean": "建筑行业，工地活",
+            "audioStart": 57.36,
+            "audioEnd": 58.56
           },
           {
             "word": "sawing / hammering",
             "ipa": "/ˈsɔːɪŋ/ /ˈhæmərɪŋ/",
-            "mean": "锯木头 / 敲锤子"
+            "mean": "锯木头 / 敲锤子",
+            "audioStart": 60.4,
+            "audioEnd": 62.52
           }
         ],
         "note": "that would be 连读极快，几乎听成 /ðædəbi/；how about 缩读成 /haʊbaʊt/。"
@@ -1172,17 +1282,23 @@
           {
             "word": "lunch pail",
             "ipa": "/lʌntʃ peɪl/",
-            "mean": "铁皮饭盒"
+            "mean": "铁皮饭盒",
+            "audioStart": 63.0,
+            "audioEnd": 64.04
           },
           {
             "word": "perched precariously",
             "ipa": "/pɜːrtʃt prɪˈkeriəsli/",
-            "mean": "危险地高踞/栖息在……上"
+            "mean": "危险地高踞/栖息在……上",
+            "audioStart": 65.92,
+            "audioEnd": 67.2
           },
           {
             "word": "girder",
             "ipa": "/ˈɡɜːrdər/",
-            "mean": "（建筑）大梁，钢梁"
+            "mean": "（建筑）大梁，钢梁",
+            "audioStart": 67.32,
+            "audioEnd": 68.2
           }
         ],
         "note": "全段最难的一句！out of a 缩读 /ˈaʊdəvə/；fellows and I 连读 /ˈfeloʊzənaɪ/；连串书面大词构成喜剧反差。"
@@ -1201,12 +1317,16 @@
           {
             "word": "sheetrock",
             "ipa": "/ˈʃiːtrɑːk/",
-            "mean": "石膏板，干墙板"
+            "mean": "石膏板，干墙板",
+            "audioStart": 72.76,
+            "audioEnd": 73.56
           },
           {
             "word": "housing project",
             "ipa": "/ˈhaʊzɪŋ ˈprɑːdʒekt/",
-            "mean": "住宅工程/公屋项目"
+            "mean": "住宅工程/公屋项目",
+            "audioStart": 73.6,
+            "audioEnd": 74.6
           }
         ],
         "note": "putting up 闪音连读 /ˈpʊdɪŋʌp/；at a 连读成 /ædə/。"
@@ -1220,7 +1340,9 @@
           {
             "word": "What's sheetrock?",
             "ipa": "/wʌts ˈʃiːtrɑːk/",
-            "mean": "石膏板是什么？"
+            "mean": "石膏板是什么？",
+            "audioStart": 79.8,
+            "audioEnd": 82.88
           }
         ],
         "note": "极简快节奏对白，反差笑点：刚自信说完 I could do that，下一秒就露馅。"
@@ -1234,17 +1356,23 @@
           {
             "word": "Moving on",
             "ipa": "/ˈmuːvɪŋ ɑːn/",
-            "mean": "翻篇，进入下一项"
+            "mean": "翻篇，进入下一项",
+            "audioStart": 82.68,
+            "audioEnd": 85.64
           },
           {
             "word": "deliveries",
             "ipa": "/dɪˈlɪvəriz/",
-            "mean": "送货，配送"
+            "mean": "送货，配送",
+            "audioStart": 86.32,
+            "audioEnd": 87.0
           },
           {
             "word": "florist",
             "ipa": "/ˈflɔːrɪst/",
-            "mean": "花店"
+            "mean": "花店",
+            "audioStart": 87.36,
+            "audioEnd": 88.56
           }
         ],
         "note": "中介大姐语气明显透着无奈；for a 弱读为 /fərə/；acceptable 是谢尔顿标志性的克制肯定词。"
@@ -1258,7 +1386,9 @@
           {
             "word": "Of course you don't",
             "ipa": "/əv kɔːrs juː doʊnt/",
-            "mean": "你当然不会（带无奈反讽）"
+            "mean": "你当然不会（带无奈反讽）",
+            "audioStart": 93.16,
+            "audioEnd": 96.12
           }
         ],
         "note": "省略主语 Do you 的口语问句 'Have your own car?'；Of course 弱读快，重音落在 course 和 don't。"
@@ -1272,7 +1402,9 @@
           {
             "word": "let me just ask you",
             "ipa": "/ˈlemi dʒəs ˈæskju/",
-            "mean": "我就问你一下"
+            "mean": "我就问你一下",
+            "audioStart": 96.96,
+            "audioEnd": 98.08
           }
         ],
         "note": "let me 缩读成 lemme；just ask 中 t 失爆；What was 语速紧凑。"
@@ -1286,17 +1418,23 @@
           {
             "word": "theoretical particle physicist",
             "ipa": "/ˌθiːəˈretɪkəl ˈpɑːrtɪkəl ˈfɪzɪsɪst/",
-            "mean": "理论粒子物理学家"
+            "mean": "理论粒子物理学家",
+            "audioStart": 101.0,
+            "audioEnd": 102.64
           },
           {
             "word": "in layman's terms",
             "ipa": "/ɪn ˈleɪmənz tɜːrmz/",
-            "mean": "用通俗易懂的话来说"
+            "mean": "用通俗易懂的话来说",
+            "audioStart": 104.52,
+            "audioEnd": 105.52
           },
           {
             "word": "Security!",
             "ipa": "/sɪˈkjʊrəti/",
-            "mean": "保安！"
+            "mean": "保安！",
+            "audioStart": 115.0,
+            "audioEnd": 116.4
           }
         ],
         "note": "高能结尾！give me a 缩读成 /ˈɡɪmiə/；感受谢尔顿一本正经用“弦理论”当通俗解释的荒诞幽默。"
@@ -1424,7 +1562,9 @@
           {
             "word": "have nothing to do with",
             "ipa": "/ˈnʌθɪŋ tə duː wɪð/",
-            "mean": "与……毫无关系"
+            "mean": "与……毫无关系",
+            "audioStart": 87.84,
+            "audioEnd": 89.2
           }
         ],
         "note": "Miranda 轻声重复 'this stuff' 并停顿；'nothing to do with you' 语速平稳，重音落在 nothing 和 you。"
@@ -1438,17 +1578,23 @@
           {
             "word": "closet",
             "ipa": "/ˈklɑːzət/",
-            "mean": "衣柜"
+            "mean": "衣柜",
+            "audioStart": 92.56,
+            "audioEnd": 93.76
           },
           {
             "word": "lumpy",
             "ipa": "/ˈlʌmpi/",
-            "mean": "松垮无型的，鼓鼓囊囊的"
+            "mean": "松垮无型的，鼓鼓囊囊的",
+            "audioStart": 95.36,
+            "audioEnd": 96.04
           },
           {
             "word": "for instance",
             "ipa": "/fər ˈɪnstəns/",
-            "mean": "例如，比方说"
+            "mean": "例如，比方说",
+            "audioStart": 96.64,
+            "audioEnd": 97.6
           }
         ],
         "note": "插入语 'I don't know' 读得极轻极快（类似 /aɪdəˈnoʊ/），用来营造随口举例的轻蔑感。"
@@ -1462,12 +1608,16 @@
           {
             "word": "take yourself seriously",
             "ipa": "/ˈsɪriəsli/",
-            "mean": "把自己当回事/活得很严肃"
+            "mean": "把自己当回事/活得很严肃",
+            "audioStart": 99.72,
+            "audioEnd": 100.64
           },
           {
             "word": "put on your back",
             "ipa": "/pʊt ɑːn jʊr bæk/",
-            "mean": "穿在身上（比喻衣服）"
+            "mean": "穿在身上（比喻衣服）",
+            "audioStart": 101.88,
+            "audioEnd": 102.96
           }
         ],
         "note": "经典 'too ... to ...' 句型；care about 连读 /kerəˈbaʊt/；put on 连读闪音化 /pʊdɑːn/。"
@@ -1481,17 +1631,23 @@
           {
             "word": "turquoise",
             "ipa": "/ˈtɜːrkwɔɪz/",
-            "mean": "松石绿，绿松石色"
+            "mean": "松石绿，绿松石色",
+            "audioStart": 107.44,
+            "audioEnd": 108.32
           },
           {
             "word": "lapis",
             "ipa": "/ˈlæpɪs/",
-            "mean": "青金石蓝"
+            "mean": "青金石蓝",
+            "audioStart": 108.52,
+            "audioEnd": 109.28
           },
           {
             "word": "cerulean",
             "ipa": "/səˈruːliən/",
-            "mean": "蔚蓝色，天蓝色"
+            "mean": "蔚蓝色，天蓝色",
+            "audioStart": 110.2,
+            "audioEnd": 111.4
           }
         ],
         "note": "连续两个 that（is that + that sweater），前一个弱读为 /ðət/，后一个重读为 /ðæt/；三个颜色词按排比节奏依次加重。"
@@ -1505,12 +1661,16 @@
           {
             "word": "blithely unaware",
             "ipa": "/ˈblaɪðli ˌʌnəˈwer/",
-            "mean": "浑然不知，毫不在意"
+            "mean": "浑然不知，毫不在意",
+            "audioStart": 111.8,
+            "audioEnd": 113.0
           },
           {
             "word": "collection",
             "ipa": "/kəˈlekʃən/",
-            "mean": "（时装）系列作品"
+            "mean": "（时装）系列作品",
+            "audioStart": 116.24,
+            "audioEnd": 116.76
           },
           {
             "word": "gown",
@@ -1534,12 +1694,16 @@
           {
             "word": "filter down",
             "ipa": "/ˈfɪltər daʊn/",
-            "mean": "逐层渗透，向下传导"
+            "mean": "逐层渗透，向下传导",
+            "audioStart": 129.6,
+            "audioEnd": 130.56
           },
           {
             "word": "department store",
             "ipa": "/dɪˈpɑːrtmənt stɔːr/",
-            "mean": "百货公司"
+            "mean": "百货公司",
+            "audioStart": 131.24,
+            "audioEnd": 132.56
           }
         ],
         "note": "showed up 连读为 /ʃoʊdʌp/；filtered down 两个 d 音合并；节奏像讲商业史一样层层推进。"
@@ -1553,22 +1717,30 @@
           {
             "word": "trickle down",
             "ipa": "/ˈtrɪkəl daʊn/",
-            "mean": "（自上而下）涓滴下沉"
+            "mean": "（自上而下）涓滴下沉",
+            "audioStart": 133.16,
+            "audioEnd": 134.0
           },
           {
             "word": "tragic",
             "ipa": "/ˈtrædʒɪk/",
-            "mean": "惨不忍睹的，寒酸的（时尚圈毒舌用法）"
+            "mean": "惨不忍睹的，寒酸的（时尚圈毒舌用法）",
+            "audioStart": 135.08,
+            "audioEnd": 136.28
           },
           {
             "word": "fish it out of",
             "ipa": "/fɪʃ ɪt aʊt əv/",
-            "mean": "从……里翻找出来"
+            "mean": "从……里翻找出来",
+            "audioStart": 137.48,
+            "audioEnd": 138.56
           },
           {
             "word": "clearance bin",
             "ipa": "/ˈklɪrəns bɪn/",
-            "mean": "清仓特价花车/箱子"
+            "mean": "清仓特价花车/箱子",
+            "audioStart": 138.96,
+            "audioEnd": 140.24
           }
         ],
         "note": "fished it out of 一连串爆破与连读，听起来像 /fɪʃtɪdaʊdəv/，是非常值得放慢 0.8x 反复精听的音块。"
@@ -1582,12 +1754,16 @@
           {
             "word": "represent",
             "ipa": "/ˌreprɪˈzent/",
-            "mean": "代表，意味着"
+            "mean": "代表，意味着",
+            "audioStart": 141.24,
+            "audioEnd": 142.16
           },
           {
             "word": "countless",
             "ipa": "/ˈkaʊntləs/",
-            "mean": "无数的"
+            "mean": "无数的",
+            "audioStart": 143.32,
+            "audioEnd": 144.2
           }
         ],
         "note": "转折词 However 独立停顿，语气突然庄重，吐字极清晰，是整段独白的价值升华句。"
@@ -1729,7 +1905,9 @@
           {
             "word": "the food of your people",
             "ipa": "/ˈpiːpəl/",
-            "mean": "你们民族/家乡的传统食物"
+            "mean": "你们民族/家乡的传统食物",
+            "audioStart": 9.16,
+            "audioEnd": 11.44
           }
         ],
         "note": "told me 中 d 失爆；not to 连读为 /nɑːtə/；小孩童音语调上扬较快。"
@@ -1743,7 +1921,9 @@
           {
             "word": "trying to",
             "ipa": "/ˈtraɪɪŋ tə/",
-            "mean": "试图，想要"
+            "mean": "试图，想要",
+            "audioStart": 13.24,
+            "audioEnd": 13.72
           }
         ],
         "note": "trying to 常缩读成 tryna /ˈtraɪnə/；后半句语速骤快，as I'm saying that 几乎一口气滑过去。"
@@ -1757,7 +1937,9 @@
           {
             "word": "So was Lily",
             "ipa": "/soʊ wəz/",
-            "mean": "莉莉也是（倒装结构）"
+            "mean": "莉莉也是（倒装结构）",
+            "audioStart": 19.48,
+            "audioEnd": 20.8
           }
         ],
         "note": "三人对话节奏很快，So was Lily 是极短的倒装附和句，was 弱读成 /wəz/。"
@@ -1771,7 +1953,9 @@
           {
             "word": "hate",
             "ipa": "/heɪt/",
-            "mean": "讨厌，恨"
+            "mean": "讨厌，恨",
+            "audioStart": 23.68,
+            "audioEnd": 24.32
           }
         ],
         "note": "多人重叠抢话（overlapping speech），大人急着打断小孩，句子说到一半就被覆盖。"
@@ -1785,17 +1969,23 @@
           {
             "word": "rude",
             "ipa": "/ruːd/",
-            "mean": "无礼的，粗鲁的"
+            "mean": "无礼的，粗鲁的",
+            "audioStart": 33.04,
+            "audioEnd": 33.92
           },
           {
             "word": "celebrate",
             "ipa": "/ˈseləbreɪt/",
-            "mean": "赞美，尊重并传承"
+            "mean": "赞美，尊重并传承",
+            "audioStart": 36.88,
+            "audioEnd": 37.76
           },
           {
             "word": "ancestors",
             "ipa": "/ˈænsestərz/",
-            "mean": "祖先"
+            "mean": "祖先",
+            "audioStart": 38.64,
+            "audioEnd": 39.76
           }
         ],
         "note": "want to 缩读为 wanna；Gloria 带有明显西语口音，of your 连读快，重音在 culture 和 ancestors。"
@@ -1809,7 +1999,9 @@
           {
             "word": "confused",
             "ipa": "/kənˈfjuːzd/",
-            "mean": "困惑的，搞混的"
+            "mean": "困惑的，搞混的",
+            "audioStart": 46.28,
+            "audioEnd": 47.24
           }
         ],
         "note": "Lily 把两位爸爸的身份当成了“国籍/族群”，you're just confused 语速柔和但连贯。"
@@ -1823,7 +2015,9 @@
           {
             "word": "going anywhere",
             "ipa": "/ˈɡoʊɪŋ ˈeniwer/",
-            "mean": "去任何地方（此处指离开餐厅）"
+            "mean": "去任何地方（此处指离开餐厅）",
+            "audioStart": 55.48,
+            "audioEnd": 56.2
           }
         ],
         "note": "until she finishes 语速快，重音全压在 nobody 和 whole soup 上。"
@@ -1837,12 +2031,16 @@
           {
             "word": "prep school",
             "ipa": "/prep skuːl/",
-            "mean": "私立大学预科学校"
+            "mean": "私立大学预科学校",
+            "audioStart": 65.2,
+            "audioEnd": 66.32
           },
           {
             "word": "forgotten about",
             "ipa": "/fərˈɡɑːtən əˈbaʊt/",
-            "mean": "把……忘得一干二净"
+            "mean": "把……忘得一干二净",
+            "audioStart": 66.64,
+            "audioEnd": 68.64
           }
         ],
         "note": "全段语速最快的一句，西语口音+情绪激动，重点抓 problem / nobody cares / prep school / Colombia。"
@@ -1970,17 +2168,23 @@
           {
             "word": "flaw",
             "ipa": "/flɔː/",
-            "mean": "缺点，瑕疵"
+            "mean": "缺点，瑕疵",
+            "audioStart": 11.7,
+            "audioEnd": 12.32
           },
           {
             "word": "big deal",
             "ipa": "/bɪɡ diːl/",
-            "mean": "有什么大不了的（反讽）"
+            "mean": "有什么大不了的（反讽）",
+            "audioStart": 12.12,
+            "audioEnd": 13.1
           },
           {
             "word": "knuckle cracking",
             "ipa": "/ˈnʌkəl ˈkrækɪŋ/",
-            "mean": "掰手指关节"
+            "mean": "掰手指关节",
+            "audioStart": 14.58,
+            "audioEnd": 15.62
           }
         ],
         "note": "Like 放在句首表示“好像……似的（反问）”；knuckle 的 k 静音；isn't annoying 连读成 /ˈɪzənəˈnɔɪɪŋ/。"
@@ -1994,12 +2198,16 @@
           {
             "word": "overpronounce",
             "ipa": "/ˌoʊvərprəˈnaʊns/",
-            "mean": "过度清晰地发音"
+            "mean": "过度清晰地发音",
+            "audioStart": 17.16,
+            "audioEnd": 18.02
           },
           {
             "word": "every single word",
             "ipa": "/ˈevri ˈsɪŋɡəl wɜːrd/",
-            "mean": "每一个字（强调）"
+            "mean": "每一个字（强调）",
+            "audioStart": 17.82,
+            "audioEnd": 18.8
           }
         ],
         "note": "with his 快速连读时 h 常脱落，听起来像 /wɪðɪz/；overpronouncing 音节多，要靠词根 pronounce 定位。"
@@ -2013,12 +2221,16 @@
           {
             "word": "snort",
             "ipa": "/snɔːrt/",
-            "mean": "（笑时发出的）哼声/喷鼻息声"
+            "mean": "（笑时发出的）哼声/喷鼻息声",
+            "audioStart": 19.8,
+            "audioEnd": 20.42
           },
           {
             "word": "what the hell",
             "ipa": "/wʌt ðə hel/",
-            "mean": "到底（加强情绪）"
+            "mean": "到底（加强情绪）",
+            "audioStart": 21.48,
+            "audioEnd": 22.16
           }
         ],
         "note": "Chandler 故意停顿重读 snort；'what the hell is' 连读极快，t 失去爆破，听起来像 /wʌðəˈhelɪz/。"
@@ -2032,7 +2244,9 @@
           {
             "word": "accept ... for this",
             "ipa": "/əkˈsept/",
-            "mean": "接受某人的某一点"
+            "mean": "接受某人的某一点",
+            "audioStart": 27.54,
+            "audioEnd": 29.48
           }
         ],
         "note": "关键连读：can't you → /ˈkæntʃə/；accept all 连读为 /əkˈseptɔːl/；for 弱读为 /fər/。"
@@ -2046,7 +2260,9 @@
           {
             "word": "bother",
             "ipa": "/ˈbɑːðər/",
-            "mean": "打扰，让……觉得烦"
+            "mean": "打扰，让……觉得烦",
+            "audioStart": 36.9,
+            "audioEnd": 37.34
           }
         ],
         "note": "Joey 声音压低带点受伤感，句首 Does the 读得非常轻快，几乎弱化成 /dəzðə/。"
@@ -2060,7 +2276,9 @@
           {
             "word": "could live without it",
             "ipa": "/lɪv wɪˈðaʊt ɪt/",
-            "mean": "没有它也行（委婉嫌弃）"
+            "mean": "没有它也行（委婉嫌弃）",
+            "audioStart": 43.38,
+            "audioEnd": 45.44
           }
         ],
         "note": "without it 发生闪音连读，听起来像 /wɪˈðaʊdɪt/；句意是地道英语里的“含蓄否定”。"
@@ -2093,7 +2311,9 @@
           {
             "word": "endearing",
             "ipa": "/ɪnˈdɪrɪŋ/",
-            "mean": "可爱的，惹人喜爱的"
+            "mean": "可爱的，惹人喜爱的",
+            "audioStart": 57.6,
+            "audioEnd": 58.4
           }
         ],
         "note": "listen to him 中 to 弱读为 /tə/，him 的 h 脱落，整块听起来像 /ˈlɪsəntəɪm/。"
@@ -2107,7 +2327,9 @@
           {
             "word": "you do, do you?",
             "ipa": "/juː duː duː juː/",
-            "mean": "反问：哦，你是吗？（带调侃）"
+            "mean": "反问：哦，你是吗？（带调侃）",
+            "audioStart": 58.8,
+            "audioEnd": 61.58
           }
         ],
         "note": "Joey 故意模仿 Ross 咬字过重的腔调，重音和升调落在最后两个词。"
@@ -2121,12 +2343,16 @@
           {
             "word": "nothing wrong with",
             "ipa": "/ˈnʌθɪŋ rɔːŋ wɪð/",
-            "mean": "……没什么不对的"
+            "mean": "……没什么不对的",
+            "audioStart": 67.38,
+            "audioEnd": 68.84
           },
           {
             "word": "indeed",
             "ipa": "/ɪnˈdiːd/",
-            "mean": "确实，的确（此处用于模仿吐槽）"
+            "mean": "确实，的确（此处用于模仿吐槽）",
+            "audioStart": 70.28,
+            "audioEnd": 71.48
           }
         ],
         "note": "Rachel 故意拉长重读 Indeed 和 isn't 尾音 /t/，来讽刺 Ross 的“过度发音”。"
