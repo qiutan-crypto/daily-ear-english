@@ -15,37 +15,55 @@
         "word": "expedite",
         "ipa": "/ˈekspədaɪt/",
         "meaning": "加快，促进（正式商务用词）",
-        "example": "Michael, in order to expedite these negotiations, we are prepared to make you a very generous offer."
+        "example": "Michael, in order to expedite these negotiations, we are prepared to make you a very generous offer.",
+        "audioStart": 1.53,
+        "audioEnd": 2.6,
+        "audioKind": "word"
       },
       {
         "word": "be prepared to",
         "ipa": "/bi prɪˈperd tə/",
         "meaning": "准备好做……，愿意做……",
-        "example": "And we are prepared to reject that offer."
+        "example": "And we are prepared to reject that offer.",
+        "audioStart": 6.9,
+        "audioEnd": 7.97,
+        "audioKind": "word"
       },
       {
         "word": "insultingly low",
         "ipa": "/ɪnˈsʌltɪŋli loʊ/",
         "meaning": "低得侮辱人（嫌报价太低）",
-        "example": "Are you kidding me? That is insultingly low."
+        "example": "Are you kidding me? That is insultingly low.",
+        "audioStart": 18.75,
+        "audioEnd": 19.79,
+        "audioKind": "word"
       },
       {
         "word": "I'll see your X and raise you a Y",
         "ipa": "/aɪl siː jər ... ən reɪz juː ə/",
         "meaning": "（源自扑克）你出X，我跟上还加码Y",
-        "example": "I'll see your situation and I'll raise you a situation."
+        "example": "I'll see your situation and I'll raise you a situation.",
+        "audioStart": 45.21,
+        "audioEnd": 48.05,
+        "audioKind": "word"
       },
       {
         "word": "left and right",
         "ipa": "/left ən raɪt/",
         "meaning": "到处，接二连三地",
-        "example": "Your company is losing clients left and right."
+        "example": "Your company is losing clients left and right.",
+        "audioStart": 50.94,
+        "audioEnd": 52.07,
+        "audioKind": "word"
       },
       {
         "word": "wait out",
         "ipa": "/weɪt aʊt/",
         "meaning": "耐心等到（对方撑不住/某事结束）",
-        "example": "I think I just have to wait out you."
+        "example": "I think I just have to wait out you.",
+        "audioStart": 64.77,
+        "audioEnd": 65.24,
+        "audioKind": "word"
       }
     ],
     "difficulties": [
@@ -370,37 +388,55 @@
         "word": "the type of person",
         "ipa": "/taɪp əv ˈpɜːrsən/",
         "meaning": "那种人（面试自我介绍高频句型）",
-        "example": "I'm the type of person, if you ask me a question..."
+        "example": "I'm the type of person, if you ask me a question...",
+        "audioStart": 130.0,
+        "audioEnd": 136.0,
+        "audioKind": "sentence"
       },
       {
         "word": "I bet you what",
         "ipa": "/aɪ betʃə wʌt/",
         "meaning": "我敢跟你打赌 / 告诉你吧（口语强调）",
-        "example": "But I bet you what: I know how to find the answer."
+        "example": "But I bet you what: I know how to find the answer.",
+        "audioStart": 136.0,
+        "audioEnd": 146.0,
+        "audioKind": "sentence"
       },
       {
         "word": "fair enough",
         "ipa": "/fer ɪˈnʌf/",
         "meaning": "这够公平/合理吧；有道理",
-        "example": "Is that fair enough?"
+        "example": "Is that fair enough?",
+        "audioStart": 136.0,
+        "audioEnd": 146.0,
+        "audioKind": "sentence"
       },
       {
         "word": "walk in for",
         "ipa": "/wɔːk ɪn fər/",
         "meaning": "走进来参加（面试/会议）",
-        "example": "If a guy walked in for an interview without a shirt on..."
+        "example": "If a guy walked in for an interview without a shirt on...",
+        "audioStart": 147.0,
+        "audioEnd": 160.0,
+        "audioKind": "sentence"
       },
       {
         "word": "hire",
         "ipa": "/ˈhaɪər/",
         "meaning": "雇佣，录用",
-        "example": "...and I hired him? What would you say?"
+        "example": "...and I hired him? What would you say?",
+        "audioStart": 147.0,
+        "audioEnd": 160.0,
+        "audioKind": "sentence"
       },
       {
         "word": "must've had on",
         "ipa": "/ˈmʌstəv hæd ɑːn/",
         "meaning": "肯定穿着……（对过去的肯定推测）",
-        "example": "He must've had on some really nice pants."
+        "example": "He must've had on some really nice pants.",
+        "audioStart": 162.0,
+        "audioEnd": 175.0,
+        "audioKind": "sentence"
       }
     ],
     "difficulties": [
@@ -570,37 +606,55 @@
         "word": "lunch pail",
         "ipa": "/lʌntʃ peɪl/",
         "meaning": "（老式）铁皮饭盒",
-        "example": "Eating out of a lunch pail as my working-class fellows and I sit perched..."
+        "example": "Eating out of a lunch pail as my working-class fellows and I sit perched...",
+        "audioStart": 63.0,
+        "audioEnd": 64.04,
+        "audioKind": "word"
       },
       {
         "word": "perched precariously",
         "ipa": "/pɜːrtʃt prɪˈkeriəsli/",
         "meaning": "摇摇欲坠地坐/栖息在高处",
-        "example": "Sit perched precariously on a girder high above the metropolis."
+        "example": "Sit perched precariously on a girder high above the metropolis.",
+        "audioStart": 65.92,
+        "audioEnd": 67.2,
+        "audioKind": "word"
       },
       {
         "word": "sheetrock",
         "ipa": "/ˈʃiːtrɑːk/",
         "meaning": "石膏板，墙板（美式装修常用词）",
-        "example": "This is putting up sheetrock at a housing project."
+        "example": "This is putting up sheetrock at a housing project.",
+        "audioStart": 72.76,
+        "audioEnd": 73.56,
+        "audioKind": "word"
       },
       {
         "word": "moving on",
         "ipa": "/ˈmuːvɪŋ ɑːn/",
         "meaning": "跳过这个、进入下一项（职场高频过渡语）",
-        "example": "Moving on. How about doing deliveries for a florist?"
+        "example": "Moving on. How about doing deliveries for a florist?",
+        "audioStart": 82.68,
+        "audioEnd": 85.64,
+        "audioKind": "word"
       },
       {
         "word": "florist",
         "ipa": "/ˈflɔːrɪst/",
         "meaning": "花店，花商",
-        "example": "How about doing deliveries for a florist?"
+        "example": "How about doing deliveries for a florist?",
+        "audioStart": 87.36,
+        "audioEnd": 88.56,
+        "audioKind": "word"
       },
       {
         "word": "in layman's terms",
         "ipa": "/ɪn ˈleɪmənz tɜːrmz/",
         "meaning": "用外行听得懂的话说，通俗地说",
-        "example": "Focusing on M-theory, or in layman's terms, string theory."
+        "example": "Focusing on M-theory, or in layman's terms, string theory.",
+        "audioStart": 104.52,
+        "audioEnd": 105.52,
+        "audioKind": "word"
       }
     ],
     "difficulties": [
@@ -823,37 +877,55 @@
         "word": "lumpy",
         "ipa": "/ˈlʌmpi/",
         "meaning": "松垮无型的，凹凸不平的",
-        "example": "That lumpy blue sweater, for instance."
+        "example": "That lumpy blue sweater, for instance.",
+        "audioStart": 95.36,
+        "audioEnd": 96.04,
+        "audioKind": "word"
       },
       {
         "word": "cerulean",
         "ipa": "/səˈruːliən/",
         "meaning": "蔚蓝色的，天蓝色的",
-        "example": "That sweater is not just blue... it's actually cerulean."
+        "example": "That sweater is not just blue... it's actually cerulean.",
+        "audioStart": 110.2,
+        "audioEnd": 111.4,
+        "audioKind": "word"
       },
       {
         "word": "blithely unaware",
         "ipa": "/ˈblaɪðli ˌʌnəˈwer/",
         "meaning": "浑然不知，毫不在意",
-        "example": "You're also blithely unaware of the fact that..."
+        "example": "You're also blithely unaware of the fact that...",
+        "audioStart": 111.8,
+        "audioEnd": 113.0,
+        "audioKind": "word"
       },
       {
         "word": "filter down",
         "ipa": "/ˈfɪltər daʊn/",
         "meaning": "逐层渗透，向下传导",
-        "example": "Then it filtered down through the department stores."
+        "example": "Then it filtered down through the department stores.",
+        "audioStart": 129.6,
+        "audioEnd": 130.56,
+        "audioKind": "word"
       },
       {
         "word": "trickle down",
         "ipa": "/ˈtrɪkəl daʊn/",
         "meaning": "（从高端向大众）逐渐渗透、下沉",
-        "example": "Then trickled on down into some tragic Casual Corner."
+        "example": "Then trickled on down into some tragic Casual Corner.",
+        "audioStart": 133.16,
+        "audioEnd": 134.0,
+        "audioKind": "word"
       },
       {
         "word": "clearance bin",
         "ipa": "/ˈklɪrəns bɪn/",
         "meaning": "（商场）清仓特价箱",
-        "example": "Where you no doubt fished it out of some clearance bin."
+        "example": "Where you no doubt fished it out of some clearance bin.",
+        "audioStart": 138.96,
+        "audioEnd": 140.24,
+        "audioKind": "word"
       }
     ],
     "difficulties": [
@@ -1096,37 +1168,55 @@
         "word": "pho",
         "ipa": "/fʌ/",
         "meaning": "越南河粉（发音接近 'fuh'，易被误听成脏话）",
-        "example": "This is a special soup called pho."
+        "example": "This is a special soup called pho.",
+        "audioStart": 0.0,
+        "audioEnd": 5.2,
+        "audioKind": "sentence"
       },
       {
         "word": "rude",
         "ipa": "/ruːd/",
         "meaning": "无礼的，粗鲁的",
-        "example": "Lily, that was rude!"
+        "example": "Lily, that was rude!",
+        "audioStart": 33.04,
+        "audioEnd": 33.92,
+        "audioKind": "word"
       },
       {
         "word": "celebrate",
         "ipa": "/ˈseləbreɪt/",
         "meaning": "尊重、赞美并传承（文化）",
-        "example": "Celebrate the culture of your ancestors."
+        "example": "Celebrate the culture of your ancestors.",
+        "audioStart": 36.88,
+        "audioEnd": 37.76,
+        "audioKind": "word"
       },
       {
         "word": "ancestors",
         "ipa": "/ˈænsestərz/",
         "meaning": "祖先，祖辈",
-        "example": "It's important that you celebrate the culture of your ancestors."
+        "example": "It's important that you celebrate the culture of your ancestors.",
+        "audioStart": 38.64,
+        "audioEnd": 39.76,
+        "audioKind": "word"
       },
       {
         "word": "confused",
         "ipa": "/kənˈfjuːzd/",
         "meaning": "困惑的，搞混的",
-        "example": "Honey, no, you're not gay, you're just confused."
+        "example": "Honey, no, you're not gay, you're just confused.",
+        "audioStart": 46.28,
+        "audioEnd": 47.24,
+        "audioKind": "word"
       },
       {
         "word": "prep school",
         "ipa": "/prep skuːl/",
         "meaning": "私立大学预科学校",
-        "example": "They just want cheeseburgers and prep school."
+        "example": "They just want cheeseburgers and prep school.",
+        "audioStart": 65.2,
+        "audioEnd": 66.32,
+        "audioKind": "word"
       }
     ],
     "difficulties": [
@@ -1333,37 +1423,55 @@
         "word": "flaw",
         "ipa": "/flɔː/",
         "meaning": "缺点，瑕疵",
-        "example": "So I have a flaw, big deal!"
+        "example": "So I have a flaw, big deal!",
+        "audioStart": 11.7,
+        "audioEnd": 12.32,
+        "audioKind": "word"
       },
       {
         "word": "knuckle cracking",
         "ipa": "/ˈnʌkəl ˈkrækɪŋ/",
         "meaning": "掰手指关节（发出响声）",
-        "example": "Like Joey's constant knuckle cracking isn't annoying?"
+        "example": "Like Joey's constant knuckle cracking isn't annoying?",
+        "audioStart": 14.58,
+        "audioEnd": 15.62,
+        "audioKind": "word"
       },
       {
         "word": "overpronounce",
         "ipa": "/ˌoʊvərprəˈnaʊns/",
         "meaning": "发音过度清晰/做作",
-        "example": "And Ross with his overpronouncing every single word."
+        "example": "And Ross with his overpronouncing every single word.",
+        "audioStart": 17.16,
+        "audioEnd": 18.02,
+        "audioKind": "word"
       },
       {
         "word": "snort",
         "ipa": "/snɔːrt/",
         "meaning": "（笑或哭时）发出哼声/抽鼻子声",
-        "example": "Monica with that snort when she laughs."
+        "example": "Monica with that snort when she laughs.",
+        "audioStart": 19.8,
+        "audioEnd": 20.42,
+        "audioKind": "word"
       },
       {
         "word": "endearing",
         "ipa": "/ɪnˈdɪrɪŋ/",
         "meaning": "可爱的，讨人喜欢的",
-        "example": "All right, I think it's endearing."
+        "example": "All right, I think it's endearing.",
+        "audioStart": 57.6,
+        "audioEnd": 58.4,
+        "audioKind": "word"
       },
       {
         "word": "live without it",
         "ipa": "/lɪv wɪˈðaʊt ɪt/",
         "meaning": "没有它也行（委婉表示讨厌/不需要）",
-        "example": "Well, I... I could live without it."
+        "example": "Well, I... I could live without it.",
+        "audioStart": 43.68,
+        "audioEnd": 45.44,
+        "audioKind": "word"
       }
     ],
     "difficulties": [

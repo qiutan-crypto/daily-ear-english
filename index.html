@@ -709,7 +709,7 @@
             先扫一眼这些关键词，再回去盲听一遍，你会发现突然能抓到更多句子！
           </p>
           <div class="kw-toolbar">
-            <span>🔁 点一个词就循环朗读，点下一个词切换，再点一次或按「停止」结束</span>
+            <span>🔁 点一个词就循环播放（🎬 = 视频原声，🔊 = 系统朗读），点下一个词切换，再点一次、按「停止」或按暂停结束</span>
             <button class="btn btn-sm" id="kw-stop-btn" onclick="stopWordLoop()" style="display:none">⏹ 停止朗读</button>
           </div>
           <div class="keywords-grid" id="keywords-grid"></div>
@@ -1342,7 +1342,7 @@
       kwGrid.innerHTML = l.keywords.map((k, i) => `
         <div class="kw-card" data-kw="${i}" onclick="toggleWordLoop(${i})" title="点击循环朗读">
           <div class="kw-top">
-            <span class="kw-word">${k.word}<span class="kw-speak">🔊</span></span>
+            <span class="kw-word">${k.word}<span class="kw-speak">${k.audioStart == null ? "🔊" : (k.audioKind === "sentence" ? "🎬 原句" : "🎬 原声")}</span></span>
             <span class="kw-ipa">${k.ipa || ""}</span>
           </div>
           <div class="kw-meaning">${k.meaning}</div>
@@ -1552,6 +1552,11 @@
             startProgressLoop();
           },
           onStateChange: (e) => {
+            if (wordLoopVideo) {
+              if (e.data === YT.PlayerState.PLAYING) updatePlayUI(true);
+              if (e.data === YT.PlayerState.PAUSED) updatePlayUI(false);
+              return;
+            }
             if (e.data === YT.PlayerState.PLAYING) {
               stopWordLoop();
               updatePlayUI(true);
@@ -1583,6 +1588,7 @@
     }
 
     function playPauseVideo() {
+      if (wordLoopIdx !== null) { stopWordLoop(); return; }
       if (!playerReady || !player) {
         setStatus("⏳ 播放器还在初始化，请稍等 1 秒再点");
         return;
@@ -1604,6 +1610,7 @@
     }
 
     function seekRelative(delta) {
+      stopWordLoop();
       if (!playerReady || !player) return;
       segmentStopTime = null;
       const range = getClipRange(getLesson());
@@ -1612,6 +1619,7 @@
     }
 
     function restartVideo() {
+      stopWordLoop();
       if (!playerReady || !player) return;
       segmentStopTime = null;
       const range = getClipRange(getLesson());
@@ -1621,6 +1629,7 @@
     }
 
     function playSentence(idx, rate) {
+      stopWordLoop();
       if (!playerReady || !player) return;
       const l = getLesson();
       const t = l.transcript[idx];
@@ -1647,6 +1656,7 @@
     }
 
     function jumpTo(sec, rate) {
+      stopWordLoop();
       if (!playerReady || !player) return;
       segmentStopTime = null;
       player.unMute();
@@ -1691,6 +1701,8 @@
     let wordLoopIdx = null;
     let wordLoopTimer = null;
     let wordLoopToken = 0;
+    let wordLoopVideo = false;
+    let wordLoopPoll = null;
     let enVoice = null;
 
     function pickEnglishVoice() {
@@ -1722,6 +1734,10 @@
       stopWordLoop();
       const k = getLesson().keywords[i];
       if (!k) return;
+      if (k.audioStart != null && k.audioEnd > k.audioStart && playerReady && player && player.seekTo) {
+        startVideoWordLoop(i, k);
+        return;
+      }
       // 朗读时先暂停视频，避免声音叠在一起
       try {
         if (player && player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING) player.pauseVideo();
@@ -1751,11 +1767,54 @@
       speakOnce();
     }
 
+    // 用视频原声循环：反复播放关键词在视频里出现的那一小段
+    function startVideoWordLoop(i, k) {
+      wordLoopIdx = i;
+      const token = ++wordLoopToken;
+      wordLoopVideo = true;
+      segmentStopTime = null;
+      document.querySelectorAll(".kw-card").forEach(c => c.classList.toggle("speaking", Number(c.dataset.kw) === i));
+      document.getElementById("kw-stop-btn").style.display = "";
+      setStatus(`🔁 循环原声：${k.word}（再点一次或按暂停停止）`);
+      try { player.unMute(); player.setVolume(100); } catch (e) {}
+      const playOnce = () => {
+        if (token !== wordLoopToken) return;
+        player.seekTo(k.audioStart, true);
+        player.playVideo();
+        clearInterval(wordLoopPoll);
+        let started = false;
+        const t0 = Date.now();
+        wordLoopPoll = setInterval(() => {
+          if (token !== wordLoopToken) { clearInterval(wordLoopPoll); return; }
+          const cur = player.getCurrentTime ? player.getCurrentTime() : 0;
+          if (!started) {
+            if (cur >= k.audioStart - 0.3 && cur < k.audioEnd) started = true;
+            else if (Date.now() - t0 > 4000) { clearInterval(wordLoopPoll); playOnce(); }
+            return;
+          }
+          if (cur >= k.audioEnd) {
+            clearInterval(wordLoopPoll);
+            player.pauseVideo();
+            wordLoopTimer = setTimeout(playOnce, 900);
+          }
+        }, 40);
+      };
+      playOnce();
+    }
+
     function stopWordLoop() {
       wordLoopToken++;
       wordLoopIdx = null;
       clearTimeout(wordLoopTimer);
       wordLoopTimer = null;
+      clearInterval(wordLoopPoll);
+      wordLoopPoll = null;
+      if (wordLoopVideo) {
+        wordLoopVideo = false;
+        try { player.pauseVideo(); } catch (e) {}
+        justAutoPaused = true;
+        setStatus("⏹ 已停止循环");
+      }
       if ("speechSynthesis" in window) speechSynthesis.cancel();
       document.querySelectorAll(".kw-card.speaking").forEach(c => c.classList.remove("speaking"));
       const btn = document.getElementById("kw-stop-btn");
