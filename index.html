@@ -1269,7 +1269,7 @@
     ];
 
     let customLessons = JSON.parse(localStorage.getItem("dailyear_custom_lessons") || "[]");
-    let lessons = [...customLessons, ...DEFAULT_LESSONS];
+    let lessons = [...DEFAULT_LESSONS].reverse().concat(customLessons);
     let progress = JSON.parse(localStorage.getItem("dailyear_progress") || "{}");
     let currentLessonId = lessons[0].id;
     let blindMode = true;
@@ -1571,6 +1571,7 @@
     }
 
     function onYouTubeIframeAPIReady() {
+      if (player) return;
       const origin = window.location.protocol.startsWith("http") ? window.location.origin : undefined;
       const l = getLesson();
       const range = getClipRange(l);
@@ -1590,7 +1591,8 @@
             playerReady = true;
             player.unMute();
             player.setVolume(100);
-            setStatus(`✅ 播放器就绪（本次精选 ${l.duration}），点击按钮开始盲听`);
+            // 播放器可能比课程列表先加载好：始终定位到「当前（最新）课程」片段开头
+            cueCurrentLesson(`✅ 播放器就绪：${getLesson().day}（精选 ${getLesson().duration}），点击按钮开始盲听`);
             startProgressLoop();
           },
           onStateChange: (e) => {
@@ -1864,33 +1866,68 @@
     }
     document.addEventListener("visibilitychange", () => { if (document.hidden) stopWordLoop(); });
 
-    async function loadExternalLessons() {
+    let newestRemoteId = null;
+
+    // 把播放器定位到当前课程片段的开头（未播放状态）
+    function cueCurrentLesson(statusText) {
+      if (!playerReady || !player) return;
+      const l = getLesson();
+      const range = getClipRange(l);
+      stopWordLoop();
+      segmentStopTime = null;
+      player.cueVideoById({ videoId: l.videoId, startSeconds: range.start });
+      updatePlayUI(false);
+      document.getElementById("time-current").textContent = "00:00";
+      document.getElementById("time-total").textContent = formatTime(range.length);
+      document.getElementById("seek-slider").value = 0;
+      setStatus(statusText || `✅ 今日课程 ${l.day}（${l.duration}），点击开始盲听`);
+    }
+
+    async function loadExternalLessons(opts = {}) {
       try {
         const res = await fetch(`./lessons.json?v=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) return;
         const remote = await res.json();
-        if (Array.isArray(remote) && remote.length > 0) {
-          const remoteIds = new Set(remote.map(x => x.id));
-          const dedupCustom = customLessons.filter(x => !remoteIds.has(x.id));
-          lessons = [...dedupCustom, ...remote];
-          currentLessonId = lessons[0].id;
-          renderSidebar();
-          renderMain();
-          if (playerReady && player) {
-            const l = getLesson();
-            const range = getClipRange(l);
-            player.cueVideoById({ videoId: l.videoId, startSeconds: range.start });
-            setStatus(`✅ 已自动加载最新课程 ${l.day}（${l.duration}），点击开始盲听`);
-          }
+        if (!Array.isArray(remote) || remote.length === 0) return;
+        const newest = remote[0].id;
+        // 只在后台恢复且没有新课时什么都不做，避免打断正在学的内容
+        if (opts.onlyIfNew && newest === newestRemoteId) return;
+        newestRemoteId = newest;
+        // 手动导入的课程：如果已经在每日课程里（同 id 或同一个视频），就不再重复显示
+        const remoteIds = new Set(remote.map(x => x.id));
+        const remoteVideos = new Set(remote.map(x => x.videoId));
+        const dedupCustom = customLessons.filter(x => !remoteIds.has(x.id) && !remoteVideos.has(x.videoId));
+        if (dedupCustom.length !== customLessons.length) {
+          customLessons = dedupCustom;
+          saveState();
         }
+        // 每日课程（最新在前）排在前面，手动导入的放在后面
+        lessons = [...remote, ...dedupCustom];
+        currentLessonId = newest;
+        transcriptUnlocked = false;
+        activeSentenceIdx = -1;
+        renderSidebar();
+        renderMain();
+        cueCurrentLesson(`✅ 已加载今日最新课程 ${remote[0].day}（${remote[0].duration}），点击开始盲听`);
       } catch (e) {
         // 本地离线或 file:// 时自动回退到内置课程
       }
     }
 
+    // 从主屏幕重新打开 App 时（页面可能一直留在后台），检查是否有新课
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) loadExternalLessons({ onlyIfNew: true });
+    });
+    window.addEventListener("pageshow", (e) => {
+      if (e.persisted) loadExternalLessons({ onlyIfNew: true });
+    });
+
     renderSidebar();
     renderMain();
     loadExternalLessons();
+    // YouTube 脚本可能在本脚本之前就加载完了（有缓存时），那时回调还没定义，需要手动补一次
+    if (window.YT && typeof window.YT.ready === "function") window.YT.ready(onYouTubeIframeAPIReady);
+    else if (window.YT && window.YT.loaded && window.YT.Player) onYouTubeIframeAPIReady();
   </script>
 </body>
 </html>
