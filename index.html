@@ -1355,6 +1355,7 @@
         document.getElementById("seek-slider").value = 0;
         setStatus(`已切换至 ${l.day}（精选 ${l.duration} 片段），点击开始盲听`);
       }
+      if (window.tutorLessonChanged) tutorLessonChanged();
     }
 
     function renderMain() {
@@ -1386,6 +1387,7 @@
           </div>
           <div class="kw-meaning">${k.meaning}</div>
           <div class="kw-example">"${k.example}"</div>
+          <button class="ask-ai" onclick="askTutor('k', ${i}, event)">🎙 问 AI 老师</button>
         </div>
       `).join("");
 
@@ -1435,6 +1437,7 @@
               <button class="t-time" onclick="playSentence(${idx}, 1)">▶ ${formatTime(t.time)}–${formatTime(endSec)}</button>
               <button class="t-slow" onclick="playSentence(${idx}, 0.8)">🐢 0.8x 精听本句</button>
               <button class="t-loop" data-loop="s-${idx}" onclick="toggleLoop('s-${idx}', event)">🔁 循环本句</button>
+              <button class="ask-ai" onclick="askTutor('s', ${idx}, event)">🎙 问 AI</button>
             </div>
           </div>
           <div class="t-en">${t.en}</div>
@@ -1962,5 +1965,6 @@
     if (window.YT && typeof window.YT.ready === "function") window.YT.ready(onYouTubeIframeAPIReady);
     else if (window.YT && window.YT.loaded && window.YT.Player) onYouTubeIframeAPIReady();
   </script>
+  <script src="/moss.js"></script>
 </body>
 </html>

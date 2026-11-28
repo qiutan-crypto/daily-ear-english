@@ -4,8 +4,17 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/moss/ticket",
+      "destination": "https://moss-live.qiutanmoon.workers.dev/api/ticket"
     }
   ]
 }
