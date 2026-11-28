@@ -129,10 +129,11 @@
       margin: 0 auto;
       padding: 24px 20px 60px;
       display: grid;
-      grid-template-columns: 290px 1fr;
+      grid-template-columns: 290px minmax(0, 1fr);
       gap: 24px;
     }
-    @media (max-width: 900px) { .container { grid-template-columns: 1fr; } }
+    .container > * { min-width: 0; }
+    @media (max-width: 900px) { .container { grid-template-columns: minmax(0, 1fr); } }
 
     .sidebar { display: flex; flex-direction: column; gap: 12px; }
     .sidebar-title {
@@ -265,7 +266,7 @@
     .speed-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 
     .steps-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-    @media (max-width: 640px) { .steps-nav { grid-template-columns: repeat(2, 1fr); } }
+
 
     .step-tab {
       background: var(--surface);
@@ -581,9 +582,33 @@
       .controls-bar .control-group { width: 100%; justify-content: space-between; }
       .controls-bar .btn { flex: 1; justify-content: center; padding: 9px 6px; font-size: 12px; min-height: 38px; }
 
-      .steps-nav { gap: 8px; }
-      .step-tab { padding: 10px; }
-      .step-tab .step-label { font-size: 13px; }
+      /* 手机端：顶栏不再吸顶，改为步骤条吸顶，单行 4 格，随时切换 */
+      header { position: static; }
+      .steps-nav {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+        margin: 0 -12px;
+        padding: 8px 12px calc(8px);
+        padding-top: max(8px, env(safe-area-inset-top));
+        background: rgba(15, 23, 42, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      .step-tab { padding: 8px 4px; text-align: center; min-height: 48px; }
+      .step-tab .step-num { font-size: 10px; letter-spacing: 0.02em; }
+      .step-tab .step-label { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .step-tab .step-label .long { display: none; }
+
+      /* 按钮与卡片的触控尺寸 */
+      .kw-card { padding: 14px 14px 12px; }
+      .kw-word { font-size: 17px; }
+      .kw-toolbar { font-size: 12px; }
+      .kw-toolbar #kw-stop-btn { position: fixed; right: 14px; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 45; padding: 10px 14px; font-size: 13px; box-shadow: 0 6px 20px rgba(0,0,0,.45); background: var(--surface); border-color: var(--accent); color: var(--accent); }
+      .speed-btn { min-height: 38px; }
 
       /* 防止 iOS 点击输入框时页面自动放大 */
       textarea { font-size: 16px; min-height: 100px; }
@@ -671,19 +696,19 @@
       <nav class="steps-nav">
         <button class="step-tab active" onclick="switchStep(1)">
           <div class="step-num">Step 1</div>
-          <div class="step-label">🎧 盲听记录</div>
+          <div class="step-label">🎧 盲听<span class="long">记录</span></div>
         </button>
         <button class="step-tab" onclick="switchStep(2)">
           <div class="step-num">Step 2</div>
-          <div class="step-label">🔑 核心关键词</div>
+          <div class="step-label">🔑 <span class="long">核心</span>关键词</div>
         </button>
         <button class="step-tab" onclick="switchStep(3)">
           <div class="step-num">Step 3</div>
-          <div class="step-label">⚡ 深度难点 (<span id="diff-count">0</span>)</div>
+          <div class="step-label">⚡ <span class="long">深度</span>难点<span class="long"> (<span id="diff-count">0</span>)</span></div>
         </button>
         <button class="step-tab" onclick="switchStep(4)">
           <div class="step-num">Step 4</div>
-          <div class="step-label">📜 逐句精析 (<span id="sent-count">0</span>)</div>
+          <div class="step-label">📜 逐句<span class="long">精析 (<span id="sent-count">0</span>)</span></div>
         </button>
       </nav>
 
@@ -1497,6 +1522,16 @@
     function switchStep(num) {
       document.querySelectorAll(".step-tab").forEach((el, idx) => el.classList.toggle("active", idx + 1 === num));
       document.querySelectorAll(".step-pane").forEach((el, idx) => el.classList.toggle("active", idx + 1 === num));
+      if (window.matchMedia("(max-width: 768px)").matches) {
+        const nav = document.querySelector(".steps-nav");
+        const navRect = nav.getBoundingClientRect();
+        // 步骤条已经吸顶（用户往下滑过）时，切换后回到该步骤开头
+        if (navRect.top <= 1) {
+          const pane = document.getElementById("step-" + num);
+          const y = pane.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
+          window.scrollTo({ top: y, behavior: "smooth" });
+        }
+      }
     }
 
     function toggleBlindMode() {
