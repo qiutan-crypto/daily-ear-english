@@ -1,5 +1,447 @@
 [
   {
+    "id": "day-7",
+    "day": "Day 7",
+    "title": "Holt Calls Out Jake (霍尔特当众批评杰克的邋遢)",
+    "show": "Brooklyn Nine-Nine《神烦警探》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:04",
+    "clipStart": 0,
+    "clipEnd": 64,
+    "videoId": "GjsHXHA0IS8",
+    "keywords": [
+      {
+        "word": "call me out",
+        "ipa": "/kɔːl mi aʊt/",
+        "meaning": "（当众）指责我，点我名批评",
+        "example": "I'm a few minutes late, so you're gonna call me out in front of everyone?",
+        "audioStart": 2.04,
+        "audioEnd": 2.69,
+        "audioKind": "word"
+      },
+      {
+        "word": "gather round",
+        "ipa": "/ˈɡæðər raʊnd/",
+        "meaning": "围过来，聚拢",
+        "example": "Everyone, gather round, so I can call out Peralta in front of you.",
+        "audioStart": 5.19,
+        "audioEnd": 6.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "mislabeled",
+        "ipa": "/ˌmɪsˈleɪbəld/",
+        "meaning": "贴错了标签",
+        "example": "You also mislabeled the evidence, so that confession is worthless.",
+        "audioStart": 19.41,
+        "audioEnd": 20.21,
+        "audioKind": "word"
+      },
+      {
+        "word": "sloppy paperwork",
+        "ipa": "/ˈslɑːpi ˈpeɪpərwɜːrk/",
+        "meaning": "马虎草率的文书工作",
+        "example": "Here are three cases with sloppy paperwork.",
+        "audioStart": 25.59,
+        "audioEnd": 26.27,
+        "audioKind": "word"
+      },
+      {
+        "word": "which is which",
+        "ipa": "/wɪtʃ ɪz wɪtʃ/",
+        "meaning": "哪个是哪个（分辨两者）",
+        "example": "Can you tell which is which?",
+        "audioStart": 33.39,
+        "audioEnd": 35.54,
+        "audioKind": "word"
+      },
+      {
+        "word": "get your act together",
+        "ipa": "/ɡet jər ækt təˈɡeðər/",
+        "meaning": "振作起来，把自己的事理顺",
+        "example": "Get rid of the mouse and get your act together.",
+        "audioStart": 61.53,
+        "audioEnd": 62.87,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 1,
+        "tag": "缩读 + 连读",
+        "title": "so you're gonna call me out in front of everyone",
+        "desc": "you're gonna 缩读成 /jərˈɡʌnə/；call me out 三个词连成 /ˈkɔːlmiˈaʊt/；front of 中 t 吞掉，读作 /ˈfrʌnəv/。整句语速很快，只有 late、call out、everyone 被重读。",
+        "tip": "听法提示：gonna = going to，后面紧跟动词；抓住 call ... out 这个短语动词，就知道他在抱怨被当众批评。"
+      },
+      {
+        "time": 17,
+        "tag": "闪音 + h 脱落",
+        "title": "I got him to confess in 20 minutes",
+        "desc": "got him 中 him 的 h 脱落，t 在两元音间闪音化，听起来像 /ˈɡɑːɾɪm/；to 弱读 /tə/；twenty 美式口语常省略 t，读作 /ˈtwɛni/。",
+        "tip": "听法提示：him / her / his 在句中常丢掉 h，听到 'gotim'、'toldim' 要自动还原成 got him、told him。"
+      },
+      {
+        "time": 19,
+        "tag": "同化 + 虚拟语气",
+        "title": "if the sergeant hadn't caught your mistake",
+        "desc": "caught your 中 t + y 同化成 /tʃ/，读作 /ˈkɑːtʃər/；hadn't 的 t 吞掉，像 /ˈhædən/。'if ... hadn't done' 是与过去事实相反的虚拟语气：意思是警司其实发现了错误。",
+        "tip": "听法提示：t/d 后接 you/your 时常变成 /tʃ/ /dʒ/，如 caught you /ˈkɑːtʃu/、did you /ˈdɪdʒu/。"
+      },
+      {
+        "time": 32,
+        "tag": "连读 + 习语",
+        "title": "Can you tell which is which?",
+        "desc": "Can you 弱读成 /kənjə/；which is which 三词连成一个节奏单元 /ˈwɪtʃɪzˈwɪtʃ/，两个 which 重读，is 几乎只剩 /ɪz/。tell 在这里是“分辨”的意思。",
+        "tip": "听法提示：tell A from B / tell which is which 中的 tell 不是“告诉”，而是“区分”。"
+      },
+      {
+        "time": 41,
+        "tag": "幽默 + 弱读",
+        "title": "undies, comma, dirty ... undies, comma, clean",
+        "desc": "霍尔特面无表情地把杰克文件夹上的标签连标点一起念出来，comma /ˈkɑːmə/ 就是“逗号”。won't /woʊnt/ 要和 want /wɑːnt/ 区分；confuse it with 连读成 /kənˈfjuːzɪtwɪð/。",
+        "tip": "听法提示：霍尔特语调平直、几乎没有起伏，笑点藏在内容里，不在语气里——听冷面幽默要专注于字面意思。"
+      },
+      {
+        "time": 59,
+        "tag": "喉塞音 + 同化",
+        "title": "Get rid of the mouse and get your act together. Now.",
+        "desc": "第一个 get 的 t 变成喉塞音，get rid of 像 /ɡeʔˈrɪdəv/；get your 同化成 /ˈɡetʃər/；act together 中 ct 后的 t 与 together 的 t 合并，几乎不爆破。最后单独的 Now 重读、下降调，表示命令。",
+        "tip": "听法提示：get your act together 是高频习语，整体记成 /ˈɡetʃərˈæktəˈɡeðər/。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 3,
+        "en": "Come on, really? I'm a few minutes late, so you're gonna call me out in front of everyone?",
+        "zh": "拜托，真的假的？我就迟到了几分钟，你就要当着所有人的面点我名批评？",
+        "vocab": [
+          {
+            "word": "call out",
+            "ipa": "/kɔːl aʊt/",
+            "mean": "（当众）指责，点名批评"
+          },
+          {
+            "word": "in front of",
+            "ipa": "/ɪn ˈfrʌnt əv/",
+            "mean": "在……面前"
+          }
+        ],
+        "note": "Come on 读成 /kʌˈmɑːn/；you're gonna 缩读成 /jərˈɡʌnə/；call me out 连成 /ˈkɔːlmiˈaʊt/，front of 连读成 /ˈfrʌnəv/，t 几乎吞掉。语气委屈又不服。"
+      },
+      {
+        "time": 3,
+        "end": 9,
+        "en": "Good idea. Everyone, gather round, so I can call out Peralta in front of you.",
+        "zh": "好主意。大家都过来围一下，好让我当着你们的面批评佩拉尔塔。",
+        "vocab": [
+          {
+            "word": "gather round",
+            "ipa": "/ˈɡæðər raʊnd/",
+            "mean": "围过来，聚拢"
+          },
+          {
+            "word": "idea",
+            "ipa": "/aɪˈdiːə/",
+            "mean": "主意"
+          }
+        ],
+        "note": "霍尔特用冷面幽默顺着杰克的话说：Good idea。gather round 中 round 的 d 很轻；so I can 弱读成 /soʊ aɪ kən/。"
+      },
+      {
+        "time": 8,
+        "end": 9,
+        "en": "Okay, fine.",
+        "zh": "好吧，行。",
+        "vocab": [
+          {
+            "word": "fine",
+            "ipa": "/faɪn/",
+            "mean": "行，好吧（不情愿地接受）"
+          }
+        ],
+        "note": "很短的不情愿让步，okay 语调下降，fine 拖长一点表示无奈。"
+      },
+      {
+        "time": 9,
+        "end": 13,
+        "en": "I was three minutes late. I'm sorry for doing one thing wrong.",
+        "zh": "我就迟到了三分钟。真是对不起啊，我就做错了一件事。",
+        "vocab": [
+          {
+            "word": "be sorry for",
+            "ipa": "/bi ˈsɑːri fər/",
+            "mean": "为……道歉"
+          },
+          {
+            "word": "wrong",
+            "ipa": "/rɔːŋ/",
+            "mean": "错误地"
+          }
+        ],
+        "note": "was 弱读 /wəz/；minutes late 中 minutes 的 t 吞掉，读成 /ˈmɪnɪts/→/ˈmɪnəs/；for 弱读 /fər/。这句是带讽刺的道歉，one thing 被重读。"
+      },
+      {
+        "time": 13,
+        "end": 17,
+        "en": "Oh, it's more than one thing. Let's start with the Christoph murder.",
+        "zh": "哦，可不止一件事。我们从克里斯托夫谋杀案说起。",
+        "vocab": [
+          {
+            "word": "more than",
+            "ipa": "/mɔːr ðən/",
+            "mean": "多于，不止"
+          },
+          {
+            "word": "murder",
+            "ipa": "/ˈmɜːrdər/",
+            "mean": "谋杀（案）"
+          }
+        ],
+        "note": "more than one 中 than 弱读成 /ðən/，和 one 连成 /ðənwʌn/；Let's start with 中 start 的 t 与 with 衔接，几乎不爆破。"
+      },
+      {
+        "time": 17,
+        "end": 19,
+        "en": "It's an amazing solve! I got him to confess in 20 minutes.",
+        "zh": "那案子破得多漂亮！我二十分钟就让他认罪了。",
+        "vocab": [
+          {
+            "word": "solve",
+            "ipa": "/sɑːlv/",
+            "mean": "（名词）破案"
+          },
+          {
+            "word": "confess",
+            "ipa": "/kənˈfes/",
+            "mean": "认罪，招供"
+          }
+        ],
+        "note": "It's an 连成 /ɪtsən/；got him 中 h 脱落、t 闪音化，听起来像 /ˈɡɑːɾɪm/；twenty 美式常读 /ˈtwɛni/。"
+      },
+      {
+        "time": 19,
+        "end": 24,
+        "en": "You also mislabeled the evidence, so that confession is worthless if the sergeant hadn't caught your mistake.",
+        "zh": "你还把证据贴错了标签，要不是警司发现了你的错误，那份供词就一文不值了。",
+        "vocab": [
+          {
+            "word": "mislabel",
+            "ipa": "/ˌmɪsˈleɪbəl/",
+            "mean": "贴错标签"
+          },
+          {
+            "word": "evidence",
+            "ipa": "/ˈevɪdəns/",
+            "mean": "证据"
+          },
+          {
+            "word": "worthless",
+            "ipa": "/ˈwɜːrθləs/",
+            "mean": "毫无价值的"
+          }
+        ],
+        "note": "mislabeled 重音在 la；caught your 连读成 /ˈkɑːtʃər/（t + y 同化成 /tʃ/）；hadn't 的 t 吞掉。语速快、一口气说完。"
+      },
+      {
+        "time": 24,
+        "end": 27,
+        "en": "Here are three cases with sloppy paperwork.",
+        "zh": "这里有三个案子，文书工作做得一塌糊涂。",
+        "vocab": [
+          {
+            "word": "sloppy",
+            "ipa": "/ˈslɑːpi/",
+            "mean": "马虎的，草率的"
+          },
+          {
+            "word": "paperwork",
+            "ipa": "/ˈpeɪpərwɜːrk/",
+            "mean": "文书工作"
+          }
+        ],
+        "note": "Here are 连读成 /ˈhɪrər/；sloppy paperwork 两个词都重读，突出“马虎”。"
+      },
+      {
+        "time": 27,
+        "end": 35,
+        "en": "Here are two pictures. One is your locker, the other is a garbage dump in the Philippines. Can you tell which is which?",
+        "zh": "这里有两张照片。一张是你的储物柜，另一张是菲律宾的一个垃圾场。你能分辨出哪张是哪张吗？",
+        "vocab": [
+          {
+            "word": "locker",
+            "ipa": "/ˈlɑːkər/",
+            "mean": "储物柜"
+          },
+          {
+            "word": "garbage dump",
+            "ipa": "/ˈɡɑːrbɪdʒ dʌmp/",
+            "mean": "垃圾场"
+          },
+          {
+            "word": "tell which is which",
+            "ipa": "/tel wɪtʃ ɪz wɪtʃ/",
+            "mean": "分辨哪个是哪个"
+          }
+        ],
+        "note": "the other is a 连成 /ðiˈʌðərɪzə/；which is which 连读成 /ˈwɪtʃɪzˈwɪtʃ/；Can you 弱读成 /kənjə/。霍尔特一本正经地讽刺。"
+      },
+      {
+        "time": 37,
+        "end": 39,
+        "en": "That one's the dump?",
+        "zh": "那张是垃圾场？",
+        "vocab": [
+          {
+            "word": "dump",
+            "ipa": "/dʌmp/",
+            "mean": "垃圾场"
+          }
+        ],
+        "note": "犹豫的升调疑问；one's the 中 s 与 th 衔接，the 弱读 /ðə/。（自动字幕误识别为 Damned，按画面台词更正为 dump。）"
+      },
+      {
+        "time": 38,
+        "end": 41,
+        "en": "They're both your locker.",
+        "zh": "两张都是你的储物柜。",
+        "vocab": [
+          {
+            "word": "both",
+            "ipa": "/boʊθ/",
+            "mean": "两者都"
+          }
+        ],
+        "note": "They're 读 /ðer/；both your 连读，th 与 y 衔接很紧。冷面笑点：两张照片都是杰克的柜子。"
+      },
+      {
+        "time": 40,
+        "end": 41,
+        "en": "I should have guessed that.",
+        "zh": "我早该猜到的。",
+        "vocab": [
+          {
+            "word": "should have done",
+            "ipa": "/ʃʊd əv dʌn/",
+            "mean": "本该做……（但没做）"
+          }
+        ],
+        "note": "should have 弱读成 /ˈʃʊdəv/，听起来像 should've / shoulda；guessed that 中 -ed 读 /t/，与 that 连成 /ɡestðæt/。"
+      },
+      {
+        "time": 41,
+        "end": 47,
+        "en": "Good. This folder is labeled \"undies, comma, dirty,\" so I won't confuse it with \"undies, comma, clean.\"",
+        "zh": "很好。这个文件夹上写着“内裤，逗号，脏的”，这样我就不会把它和“内裤，逗号，干净的”搞混了。",
+        "vocab": [
+          {
+            "word": "label",
+            "ipa": "/ˈleɪbəl/",
+            "mean": "贴标签；标注"
+          },
+          {
+            "word": "undies",
+            "ipa": "/ˈʌndiz/",
+            "mean": "（口语）内衣裤"
+          },
+          {
+            "word": "confuse A with B",
+            "ipa": "/kənˈfjuːz ... wɪð/",
+            "mean": "把A和B混淆"
+          }
+        ],
+        "note": "霍尔特在念杰克的文件夹标签来讽刺他。won't 与 want 区分：won't /woʊnt/ 元音是 /oʊ/；confuse it with 连读成 /kənˈfjuːzɪtwɪð/。"
+      },
+      {
+        "time": 47,
+        "end": 51,
+        "en": "Also, who cares about all these rules? I have more felony arrests than any other detective here.",
+        "zh": "再说了，谁在乎这些规矩啊？我的重罪逮捕数比这里任何一个警探都多。",
+        "vocab": [
+          {
+            "word": "who cares",
+            "ipa": "/huː kerz/",
+            "mean": "谁在乎（反问）"
+          },
+          {
+            "word": "felony",
+            "ipa": "/ˈfeləni/",
+            "mean": "重罪"
+          },
+          {
+            "word": "arrest",
+            "ipa": "/əˈrest/",
+            "mean": "逮捕"
+          }
+        ],
+        "note": "who cares about 连成 /huːˈkerzəˌbaʊt/，about 的 a 很弱；than any other 连读成 /ðəˈneniˈʌðər/。杰克在为自己辩护。"
+      },
+      {
+        "time": 51,
+        "end": 55,
+        "en": "You also have more mice living in your desk than any other detective.",
+        "zh": "你桌子里住的老鼠也比任何一个警探都多。",
+        "vocab": [
+          {
+            "word": "mice",
+            "ipa": "/maɪs/",
+            "mean": "老鼠（mouse 的复数）"
+          },
+          {
+            "word": "desk",
+            "ipa": "/desk/",
+            "mean": "办公桌"
+          }
+        ],
+        "note": "霍尔特套用杰克的句式 more ... than any other detective 反击；living in your 连读 /ˈlɪvɪŋɪnjər/，your 弱读 /jər/。"
+      },
+      {
+        "time": 55,
+        "end": 60,
+        "en": "Algernon! You guys, Algernon's back!",
+        "zh": "阿尔杰农！你们看，阿尔杰农回来了！",
+        "vocab": [
+          {
+            "word": "you guys",
+            "ipa": "/juː ɡaɪz/",
+            "mean": "（口语）你们，大家"
+          },
+          {
+            "word": "be back",
+            "ipa": "/bi bæk/",
+            "mean": "回来了"
+          }
+        ],
+        "note": "杰克看见老鼠反而兴奋起来；Algernon's back 中 s 与 b 衔接，back 重读、语调上扬，充满惊喜。"
+      },
+      {
+        "time": 59,
+        "end": 64,
+        "en": "Get rid of the mouse and get your act together. Now.",
+        "zh": "把老鼠弄走，给我振作起来，好好干。马上。",
+        "vocab": [
+          {
+            "word": "get rid of",
+            "ipa": "/ɡet ˈrɪd əv/",
+            "mean": "除掉，摆脱"
+          },
+          {
+            "word": "get your act together",
+            "ipa": "/ɡet jər ˈækt təˈɡeðər/",
+            "mean": "振作起来，把事情理顺"
+          },
+          {
+            "word": "mouse",
+            "ipa": "/maʊs/",
+            "mean": "老鼠"
+          }
+        ],
+        "note": "get rid of 中 t 成喉塞音，of 弱读 /əv/，整体像 /ɡeʔˈrɪdəv/；get your 同化成 /ˈɡetʃər/；act together 中 t 不爆破。最后单独一个 Now 语气严厉。"
+      }
+    ]
+  },
+  {
     "id": "day-6",
     "day": "Day 6",
     "title": "The Michael Scott Method of Negotiation (迈克尔式谈判：拒绝第一个报价)",
