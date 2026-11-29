@@ -1,5 +1,395 @@
 [
   {
+    "id": "day-9",
+    "day": "Day 9",
+    "title": "Streamlining Productivity (HR 高手秒看穿傲娇程序员)",
+    "show": "Silicon Valley《硅谷》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:09",
+    "clipStart": 2,
+    "clipEnd": 71,
+    "videoId": "qQTlqWY7tZ4",
+    "keywords": [
+      {
+        "word": "while I have you",
+        "ipa": "/waɪl aɪ hæv juː/",
+        "meaning": "趁你在儿 / 既然正好碰到你（职场高频开场白）",
+        "example": "Bertram, while I have you? — You don't have me.",
+        "audioStart": 2.4,
+        "audioEnd": 4.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "streamline productivity",
+        "ipa": "/ˈstriːmlaɪn ˌproʊdʌkˈtɪvəɾi/",
+        "meaning": "精简流程、提高生产力/效率",
+        "example": "Richard's just tasked me with streamlining productivity and balancing headcount.",
+        "audioStart": 8.0,
+        "audioEnd": 9.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "backlog",
+        "ipa": "/ˈbæklɔːɡ/",
+        "meaning": "积压的工作 / 待办任务列表",
+        "example": "The agile board is showing that you have a massive backlog.",
+        "audioStart": 18.6,
+        "audioEnd": 19.9,
+        "audioKind": "word"
+      },
+      {
+        "word": "patronizing tone",
+        "ipa": "/ˈpeɪtrənaɪzɪŋ toʊn/",
+        "meaning": "居高临下、说教的语气",
+        "example": "You're new here, so I'll forgive the patronizing tone.",
+        "audioStart": 22.3,
+        "audioEnd": 24.1,
+        "audioKind": "word"
+      },
+      {
+        "word": "to wit",
+        "ipa": "/tə wɪt/",
+        "meaning": "即，也就是说（书面正式语，此处用于冷面装酷）",
+        "example": "And I don't like dealing with people. To wit: are we done?",
+        "audioStart": 30.8,
+        "audioEnd": 31.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "look down on",
+        "ipa": "/lʊk daʊn ɑːn/",
+        "meaning": "瞧不起，看轻",
+        "example": "Self-taught coder who looks down on anyone who's taken a class.",
+        "audioStart": 43.5,
+        "audioEnd": 44.6,
+        "audioKind": "word"
+      },
+      {
+        "word": "contrarian",
+        "ipa": "/kənˈtreriən/",
+        "meaning": "爱唱反调的人，逆向思维者",
+        "example": "You're probably an atheist, or something more contrarian.",
+        "audioStart": 49.0,
+        "audioEnd": 50.4,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 2,
+        "tag": "职场套话 + 字面反击",
+        "title": "while I have you → You don't have me",
+        "desc": "美式职场常说 'while I have you'（趁你正好在这儿，占用你一分钟），while I 连读成 /waɪlaɪ/。Gilfoyle 故意按字面意思冷酷回怼 'You don't have me'（你可没拥有我），重音压在 don't 和 have 上。",
+        "tip": "听法提示：把 'While I have you...' 记作职场拦人聊事的地道开场白。"
+      },
+      {
+        "time": 7,
+        "tag": "辅音连缀 + 科技职场高频词",
+        "title": "Richard's just tasked me with streamlining productivity and balancing headcount",
+        "desc": "'Richard's just tasked me' 连续三个 s/t 簇，tasked 的 -ed (/t/) 在 me 前失去爆破，听起来像 /tæskmi/；headcount（人员编制）和 streamlining productivity 是硅谷最高频的 HR 术语。",
+        "tip": "听法提示：task someone with doing = 把某项任务指派给某人，听到 tasked me with 就知道后面是工作职责。"
+      },
+      {
+        "time": 15,
+        "tag": "主语省略 + 弱读连读",
+        "title": "Just seems odd, considering that the agile board is showing that you have a massive backlog",
+        "desc": "句首省略了 It，且 Just seems 的 t 被吞掉（/dʒʌs siːmz/）；两次出现 'that' 引导从句，均弱读为极轻的 /ðət/；'have a' 连读成 /hævə/。",
+        "tip": "听法提示：口语里 '(It) just seems odd / weird' 经常吞掉句首 It，直接从 seems 抓谓语。"
+      },
+      {
+        "time": 24,
+        "tag": "失爆 + 书面语冷幽默",
+        "title": "more concerned with being right than being fast ... To wit: are we done?",
+        "desc": "'concerned with' 中 d 不完全爆破；'right than' 中 t 做喉塞停顿；接着突然甩出老派法律/书面词 'To wit'（即/具体来说，读作 /tə wɪt/），引出赶人走的那句 'Are we done?'。",
+        "tip": "听法提示：be concerned with A than B = 比起 B 更看重 A，重音落在对比词 right 和 fast 上。"
+      },
+      {
+        "time": 38,
+        "tag": "定语从句连击 + 吞音",
+        "title": "self-taught coder who looks down on anyone who's taken a class",
+        "desc": "'self-taught' 中 t 失爆；'coder' 的 d 接近轻快音；'looks down on anyone' 连读成 /lʊksˈdaʊnɑːnˈeniwʌn/；'who's taken a' 是 who has taken a 的缩读，连成 /huːzˈteɪkənə/。",
+        "tip": "听法提示：who's + 过去分词 = who has done（已经做过某事的人），不要误听成 who is。"
+      },
+      {
+        "time": 46,
+        "tag": "缩读 + 意识形态长词",
+        "title": "probably an atheist ... claim to be an anarcho-capitalist",
+        "desc": "'probably an' 快速缩读成 /ˈprɑːbliən/；'atheist' 读作 /ˈeɪθiɪst/（注意中间是 /θ/）；'anarcho-capitalist'（无政府资本主义者）前面连着 'be an'，三个 an/a 音节紧挨在一起 /biən əˈnɑːrkoʊ/。",
+        "tip": "听法提示：遇到长复合词（anarcho-capitalist）时先抓后半截熟悉的 capitalist，再结合转折 'but you work here and pay taxes' 就能秒懂笑点。"
+      },
+      {
+        "time": 105,
+        "tag": "情态动词完成式弱读",
+        "title": "you easily could have just looked in my file",
+        "desc": "Gilfoyle 被全部说中后嘴硬找回场子：'could have' 在口语中弱读成 could've /ˈkʊdəv/，'just looked' 的 t 失爆，'looked in' 连读成 /ˈlʊktɪn/。",
+        "tip": "听法提示：could have / should have / would have 在口语里永远听起来像 coulda / shoulda / woulda 或 /ˈkʊdəv/。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 2,
+        "end": 7,
+        "en": "Uh, Bertram, while I have you? — You don't have me.",
+        "zh": "呃，伯特伦，趁你正好在这儿？——你可没有“拥有”我。",
+        "vocab": [
+          {
+            "word": "while I have you",
+            "ipa": "/waɪl aɪ hæv juː/",
+            "mean": "趁你在场，顺便找你一下",
+            "audioStart": 2.4,
+            "audioEnd": 4.2
+          }
+        ],
+        "note": "while I 连读成 /waɪlaɪ/；Gilfoyle 用低沉慢速故意曲解寒暄套话，重音在 don't 和 have。"
+      },
+      {
+        "time": 7,
+        "end": 11,
+        "en": "Richard's just tasked me with streamlining productivity and balancing headcount.",
+        "zh": "理查德刚指派我负责精简流程提升效率，并平衡人员编制。",
+        "vocab": [
+          {
+            "word": "task ... with",
+            "ipa": "/tæsk wɪð/",
+            "mean": "把……任务指派给某人",
+            "audioStart": 7.6,
+            "audioEnd": 8.3
+          },
+          {
+            "word": "streamline",
+            "ipa": "/ˈstriːmlaɪn/",
+            "mean": "精简，使效率更高",
+            "audioStart": 8.1,
+            "audioEnd": 8.9
+          },
+          {
+            "word": "headcount",
+            "ipa": "/ˈhedkaʊnt/",
+            "mean": "员工人数，人员编制",
+            "audioStart": 10.1,
+            "audioEnd": 11.0
+          }
+        ],
+        "note": "Richard's = Richard has；tasked me 中 /kt/ 遇到 /m/ 发生失爆，听起来像 /tæskmi/。"
+      },
+      {
+        "time": 11,
+        "end": 15,
+        "en": "Can you explain to me why you have no one working under you?",
+        "zh": "你能给我解释一下，为什么你手下没有一个人吗？",
+        "vocab": [
+          {
+            "word": "work under",
+            "ipa": "/wɜːrk ˈʌndər/",
+            "mean": "在……手下工作，归……管",
+            "audioStart": 13.8,
+            "audioEnd": 14.9
+          }
+        ],
+        "note": "Can you 弱读为 /kənjə/；explain to me 中 to 弱读为 /tə/；句尾 under you 语调上扬。"
+      },
+      {
+        "time": 15,
+        "end": 20,
+        "en": "Just seems odd, considering that the agile board is showing that you have a massive backlog.",
+        "zh": "这看起来有点奇怪，毕竟敏捷看板上显示你积压了大堆待办任务。",
+        "vocab": [
+          {
+            "word": "agile board",
+            "ipa": "/ˈædʒaɪl bɔːrd/",
+            "mean": "敏捷开发看板",
+            "audioStart": 17.0,
+            "audioEnd": 17.9
+          },
+          {
+            "word": "massive backlog",
+            "ipa": "/ˈmæsɪv ˈbæklɔːɡ/",
+            "mean": "大量积压的待办工作",
+            "audioStart": 18.6,
+            "audioEnd": 19.9
+          }
+        ],
+        "note": "口语省略句首 It；Just seems 中 t 吞掉；两个 that 均弱读成 /ðət/。"
+      },
+      {
+        "time": 20,
+        "end": 24.3,
+        "en": "You're new here, so I'll forgive the patronizing tone.",
+        "zh": "你是新来的，所以我就原谅你这种居高临下的说教语气了。",
+        "vocab": [
+          {
+            "word": "forgive",
+            "ipa": "/fərˈɡɪv/",
+            "mean": "原谅，宽恕",
+            "audioStart": 21.8,
+            "audioEnd": 22.3
+          },
+          {
+            "word": "patronizing",
+            "ipa": "/ˈpeɪtrənaɪzɪŋ/",
+            "mean": "居高临下的，好为人师的",
+            "audioStart": 22.4,
+            "audioEnd": 23.4
+          }
+        ],
+        "note": "so I'll 连读成 /soʊaɪl/；patronizing 美式首音节读 /ˈpeɪ-/（英式常读 /ˈpæ-/）。"
+      },
+      {
+        "time": 24.3,
+        "end": 33.5,
+        "en": "I'm more concerned with being right than being fast, and I don't like dealing with people. To wit: are we done?",
+        "zh": "比起快，我更在乎对；而且我不喜欢和人打交道。也就是说：我们聊完了吗？",
+        "vocab": [
+          {
+            "word": "be concerned with",
+            "ipa": "/kənˈsɜːrnd wɪð/",
+            "mean": "关心，看重",
+            "audioStart": 24.8,
+            "audioEnd": 25.9
+          },
+          {
+            "word": "deal with",
+            "ipa": "/diːl wɪð/",
+            "mean": "应付，与……打交道",
+            "audioStart": 29.5,
+            "audioEnd": 30.2
+          },
+          {
+            "word": "to wit",
+            "ipa": "/tə wɪt/",
+            "mean": "即，具体来说（正式书面语）",
+            "audioStart": 30.8,
+            "audioEnd": 31.8
+          }
+        ],
+        "note": "than 弱读成 /ðən/；don't like 中 t 失爆；用冷僻书面词 To wit 引出逐客令 Are we done?。"
+      },
+      {
+        "time": 33.5,
+        "end": 38.2,
+        "en": "Oh, you're that guy. — What guy, exactly?",
+        "zh": "哦，原来你是“那种人”。——具体是哪种人？",
+        "vocab": [
+          {
+            "word": "that guy",
+            "ipa": "/ðæt ɡaɪ/",
+            "mean": "“那种典型的人”（带调侃意味）",
+            "audioStart": 34.8,
+            "audioEnd": 36.0
+          }
+        ],
+        "note": "Tracy 故意把 that 拉长重读，表示“我一秒就看穿你这种刻板印象了”；What guy 中 t 喉塞失爆。"
+      },
+      {
+        "time": 38.2,
+        "end": 46.2,
+        "en": "The brooding, arrogant guy who refuses to take orders. Self-taught coder who looks down on anyone who's taken a class.",
+        "zh": "那种阴沉傲慢、不服管教的人。自学成才、看不起任何上过正经课的人的程序员。",
+        "vocab": [
+          {
+            "word": "brooding",
+            "ipa": "/ˈbruːdɪŋ/",
+            "mean": "阴郁深沉的，爱摆酷沉思的",
+            "audioStart": 38.6,
+            "audioEnd": 39.6
+          },
+          {
+            "word": "arrogant",
+            "ipa": "/ˈærəɡənt/",
+            "mean": "傲慢的，自大的",
+            "audioStart": 39.6,
+            "audioEnd": 40.3
+          },
+          {
+            "word": "self-taught",
+            "ipa": "/ˌselfˈtɔːt/",
+            "mean": "自学成才的",
+            "audioStart": 42.3,
+            "audioEnd": 43.1
+          }
+        ],
+        "note": "refuses to 连读；looks down on anyone 连成一个紧凑音块；who's taken a = who has taken a。"
+      },
+      {
+        "time": 46.2,
+        "end": 55,
+        "en": "You're probably an atheist, or something more contrarian. You claim to be an anarcho-capitalist, but you work here and pay taxes.",
+        "zh": "你大概是个无神论者，或者更爱唱反调的流派。你自称是无政府资本主义者，却乖乖在这儿上班交税。",
+        "vocab": [
+          {
+            "word": "atheist",
+            "ipa": "/ˈeɪθiɪst/",
+            "mean": "无神论者",
+            "audioStart": 47.2,
+            "audioEnd": 48.2
+          },
+          {
+            "word": "contrarian",
+            "ipa": "/kənˈtreriən/",
+            "mean": "唱反调的人，叛逆者",
+            "audioStart": 49.0,
+            "audioEnd": 50.4
+          },
+          {
+            "word": "anarcho-capitalist",
+            "ipa": "/əˌnɑːrkoʊˈkæpɪtəlɪst/",
+            "mean": "无政府资本主义者",
+            "audioStart": 51.3,
+            "audioEnd": 52.8
+          }
+        ],
+        "note": "probably 缩读为 /ˈprɑːbli/；be an anarcho-capitalist 连续元音连读，注意讽刺语气。"
+      },
+      {
+        "time": 55,
+        "end": 64.5,
+        "en": "You've probably read half of Neal Stephenson's Cryptonomicon, and it's about 50/50 whether you own a snake. — His girlfriend owns a snake.",
+        "zh": "你大概读了一半尼尔·斯蒂芬森的《密码宝典》，而且你有五成概率养了一条蛇。——他女朋友养了一条蛇。",
+        "vocab": [
+          {
+            "word": "50/50",
+            "ipa": "/ˌfɪfti ˈfɪfti/",
+            "mean": "五五开，各占一半概率",
+            "audioStart": 59.8,
+            "audioEnd": 60.8
+          },
+          {
+            "word": "own",
+            "ipa": "/oʊn/",
+            "mean": "拥有，养（宠物）",
+            "audioStart": 61.2,
+            "audioEnd": 61.6
+          }
+        ],
+        "note": "read 在这里是过去分词，读作 /red/（和 red 同音）；站在门口旁听的 Dinesh 忍不住小声补刀 His girlfriend owns a snake。"
+      },
+      {
+        "time": 64.5,
+        "end": 71,
+        "en": "I finished Cryptonomicon, and you easily could have just looked in my file. — I didn't need to.",
+        "zh": "我把《密码宝典》读完了，而且你明明可以直接查我的档案。——我根本用不着查。",
+        "vocab": [
+          {
+            "word": "could have done",
+            "ipa": "/ˈkʊdəv dʌn/",
+            "mean": "本来完全可以做某事",
+            "audioStart": 67.3,
+            "audioEnd": 68.1
+          },
+          {
+            "word": "file",
+            "ipa": "/faɪl/",
+            "mean": "（人事）档案",
+            "audioStart": 68.7,
+            "audioEnd": 69.5
+          }
+        ],
+        "note": "could have 弱读成 /ˈkʊdəv/；looked in 连读 /ˈlʊktɪn/；I didn't need to 中 didn't 的 t 失爆，need to 连成 /ˈniːtə/。"
+      }
+    ]
+  },
+  {
     "id": "day-8",
     "day": "Day 8",
     "title": "Who Broke the Coffeepot? (罗恩追查谁弄坏了咖啡壶)",
