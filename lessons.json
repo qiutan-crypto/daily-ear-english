@@ -1,5 +1,577 @@
 [
   {
+    "id": "day-8",
+    "day": "Day 8",
+    "title": "Who Broke the Coffeepot? (罗恩追查谁弄坏了咖啡壶)",
+    "show": "Parks and Recreation《公园与游憩》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:05",
+    "clipStart": 1,
+    "clipEnd": 66,
+    "videoId": "TUTAL9LDHRc",
+    "keywords": [
+      {
+        "word": "I'm not mad",
+        "ipa": "/aɪm nɑːt mæd/",
+        "meaning": "我没生气（美式 mad = angry）",
+        "example": "I'm not mad. I just want to know.",
+        "audioStart": 4.28,
+        "audioEnd": 6.05,
+        "audioKind": "word"
+      },
+      {
+        "word": "suspicious",
+        "ipa": "/səˈspɪʃəs/",
+        "meaning": "可疑的；起疑心的",
+        "example": "Suspicious.",
+        "audioStart": 23.18,
+        "audioEnd": 24.38,
+        "audioKind": "word"
+      },
+      {
+        "word": "the last one",
+        "ipa": "/ðə læst wʌn/",
+        "meaning": "最后一个（人/东西）",
+        "example": "But April was the last one to use it.",
+        "audioStart": 27.81,
+        "audioEnd": 28.49,
+        "audioKind": "word"
+      },
+      {
+        "word": "awfully quiet",
+        "ipa": "/ˈɔːfli ˈkwaɪət/",
+        "meaning": "安静得出奇，非常安静",
+        "example": "Ron... Donna's been awfully quiet.",
+        "audioStart": 41.0,
+        "audioEnd": 45.0,
+        "audioKind": "sentence"
+      },
+      {
+        "word": "predict",
+        "ipa": "/prɪˈdɪkt/",
+        "meaning": "预测，预言",
+        "example": "I predict 10 minutes from now, they'll be at each other's throats.",
+        "audioStart": 53.36,
+        "audioEnd": 54.56,
+        "audioKind": "word"
+      },
+      {
+        "word": "chummy",
+        "ipa": "/ˈtʃʌmi/",
+        "meaning": "（口语）亲密的，称兄道弟的",
+        "example": "Good. It was getting a little chummy around here.",
+        "audioStart": 64.32,
+        "audioEnd": 64.94,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 4,
+        "tag": "喉塞音 + 缩读",
+        "title": "I'm not mad. I just want to know.",
+        "desc": "not 的 t 变成喉塞音，听起来像 /nɑːʔ/；just 的 t 夹在辅音之间被吞掉，读作 /dʒʌs/；want to 缩读成 /ˈwɑːnə/。整句像 /aɪm nɑːʔ mæd. aɪ dʒʌs ˈwɑːnə noʊ/。",
+        "tip": "听法提示：美式口语里 mad 常等于 angry；听到 wanna 要自动还原成 want to。"
+      },
+      {
+        "time": 17,
+        "tag": "同化",
+        "title": "How'd you even know it was broken?",
+        "desc": "How'd you = How did you，d 和 you 的 y 同化成 /dʒ/，整体读作 /haʊdʒə/；it was 弱读成 /ɪtwəz/；broken 的 -en 很轻 /ˈbroʊkən/。",
+        "tip": "听法提示：did you / would you / could you 常变成 /dʒə/ 的音，比如 /ˈdɪdʒə/、/ˈwʊdʒə/，先抓住后面的动词 know。"
+      },
+      {
+        "time": 20,
+        "tag": "闪音 + 连读",
+        "title": "it's sitting right in front of us",
+        "desc": "sitting 中的 tt 在美式发音里闪音化成 /ˈsɪɾɪŋ/，像“西停”；right in 连读成 /raɪɾɪn/；front of us 中 t 吞掉，连成 /ˈfrʌnəvəs/。",
+        "tip": "听法提示：t 夹在两个元音之间，美式常变成轻轻的 /ɾ/，和中文的“d/l”有点像。"
+      },
+      {
+        "time": 25,
+        "tag": "吞音 + 插入语",
+        "title": "If it matters—probably not.",
+        "desc": "matters 闪音化成 /ˈmæɾərz/；probably 口语中常从三个音节缩成 /ˈprɑːbli/；last one 中 t 吞掉，像 /ˈlæswʌn/。“If it matters—probably not” 是自问自答的插入语：如果有用的话——大概没用。",
+        "tip": "听法提示：说话人插入的小短语常语速更快、音调更低，听懂主句 April was the last one to use it 就抓住了重点。"
+      },
+      {
+        "time": 35,
+        "tag": "弱读",
+        "title": "Let me pay for it, Ron.",
+        "desc": "Let me 口语常读成 /ˈlemi/，t 完全消失；for 弱读成 /fər/；pay for it 连成 /ˈpeɪfərɪt/。",
+        "tip": "听法提示：let me 听起来像 lemme，gimme = give me，都是高频口语缩读。"
+      },
+      {
+        "time": 53,
+        "tag": "习语 + 文化梗",
+        "title": "at each other's throats ... a pig head on a stick",
+        "desc": "be at each other's throats 字面是“掐着对方的喉咙”，意思是吵得不可开交；each other's 连读成 /iːtʃˈʌðərz/。war paint 和 a pig head on a stick 都在调侃小说《蝇王》（Lord of the Flies）里孩子们变得野蛮内斗的场面。",
+        "tip": "听法提示：罗恩的独白语速平稳、几乎没有情绪，冷幽默藏在内容里——先抓 predict、throats、pig head 这几个重读的实词。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 1,
+        "end": 5,
+        "en": "So, who broke it?",
+        "zh": "那么，是谁弄坏的？",
+        "vocab": [
+          {
+            "word": "broke",
+            "ipa": "/broʊk/",
+            "mean": "弄坏了（break 的过去式）",
+            "audioStart": 2.52,
+            "audioEnd": 3.05
+          }
+        ],
+        "note": "So 拖长、语调平平；who broke it 三个词连成 /huːˈbroʊkɪt/，it 的 t 几乎不爆破。罗恩的语气冷静，反而更有压迫感。"
+      },
+      {
+        "time": 4,
+        "end": 10,
+        "en": "I'm not mad. I just want to know.",
+        "zh": "我没生气。我就是想知道。",
+        "vocab": [
+          {
+            "word": "mad",
+            "ipa": "/mæd/",
+            "mean": "（美式）生气的",
+            "audioStart": 5.55,
+            "audioEnd": 6.05
+          },
+          {
+            "word": "want to",
+            "ipa": "/ˈwɑːnə/",
+            "mean": "想要（口语常读 wanna）",
+            "audioStart": 6.27,
+            "audioEnd": 7.07
+          }
+        ],
+        "note": "I'm not mad 中 not 的 t 变成喉塞音 /ˈnɑːʔ/；just want to 里 just 的 t 吞掉，want to 读成 /ˈwɑːnə/。"
+      },
+      {
+        "time": 9,
+        "end": 11,
+        "en": "I did. I broke—",
+        "zh": "是我。是我弄坏的——",
+        "vocab": [
+          {
+            "word": "did",
+            "ipa": "/dɪd/",
+            "mean": "（强调）是我做的",
+            "audioStart": 9.05,
+            "audioEnd": 10.25
+          }
+        ],
+        "note": "莱斯利抢着认错，I did 语速很快，broke 后面被罗恩打断。"
+      },
+      {
+        "time": 10,
+        "end": 13,
+        "en": "No, no, you didn't. Tom?",
+        "zh": "不，不，不是你。汤姆？",
+        "vocab": [
+          {
+            "word": "didn't",
+            "ipa": "/ˈdɪdnt/",
+            "mean": "没有（did not）",
+            "audioStart": 11.22,
+            "audioEnd": 11.9
+          }
+        ],
+        "note": "didn't 的结尾 t 不爆破，听起来像 /ˈdɪdn/；Tom 用升调，是点名追问。"
+      },
+      {
+        "time": 12,
+        "end": 16,
+        "en": "Don't look at me. Look at Ben.",
+        "zh": "别看我。去看本。",
+        "vocab": [
+          {
+            "word": "look at",
+            "ipa": "/ˈlʊkət/",
+            "mean": "看，盯着",
+            "audioStart": 13.08,
+            "audioEnd": 13.49
+          }
+        ],
+        "note": "Don't 的 t 吞掉，读作 /doʊn/；look at me 连读成 /ˈlʊkəmi/，at 的 t 消失。两个 look 的对比是重音所在。"
+      },
+      {
+        "time": 15,
+        "end": 18,
+        "en": "What? I didn't break it.",
+        "zh": "什么？我没弄坏它。",
+        "vocab": [
+          {
+            "word": "break",
+            "ipa": "/breɪk/",
+            "mean": "弄坏，打破",
+            "audioStart": 16.62,
+            "audioEnd": 16.97
+          }
+        ],
+        "note": "本很委屈，What 升调；didn't break it 中 didn't 的 t 不爆破，break it 连读成 /ˈbreɪkɪt/。"
+      },
+      {
+        "time": 17,
+        "end": 21,
+        "en": "Huh. That's weird. How'd you even know it was broken?",
+        "zh": "嗯？真奇怪。你怎么会知道它坏了？",
+        "vocab": [
+          {
+            "word": "weird",
+            "ipa": "/wɪrd/",
+            "mean": "奇怪的",
+            "audioStart": 17.85,
+            "audioEnd": 18.53
+          },
+          {
+            "word": "even",
+            "ipa": "/ˈiːvən/",
+            "mean": "甚至，究竟",
+            "audioStart": 18.93,
+            "audioEnd": 19.16
+          },
+          {
+            "word": "broken",
+            "ipa": "/ˈbroʊkən/",
+            "mean": "坏掉的",
+            "audioStart": 19.29,
+            "audioEnd": 19.73
+          }
+        ],
+        "note": "How'd you = How did you，读作 /haʊdʒə/（d + y 同化成 /dʒ/）；it was 弱读成 /ɪtwəz/。汤姆是故意栽赃，语气装作怀疑。"
+      },
+      {
+        "time": 20,
+        "end": 24,
+        "en": "Because it's sitting right in front of us and it's broken.",
+        "zh": "因为它就摆在我们面前，而且是坏的啊。",
+        "vocab": [
+          {
+            "word": "in front of",
+            "ipa": "/ɪn ˈfrʌnt əv/",
+            "mean": "在……前面",
+            "audioStart": 20.88,
+            "audioEnd": 21.71
+          },
+          {
+            "word": "sitting",
+            "ipa": "/ˈsɪɾɪŋ/",
+            "mean": "放着，摆着",
+            "audioStart": 20.52,
+            "audioEnd": 20.93
+          }
+        ],
+        "note": "Because 口语里常弱读成 /bɪˈkəz/；sitting 的 tt 闪音化成 /ˈsɪɾɪŋ/；front of us 连读成 /ˈfrʌnəvəs/。"
+      },
+      {
+        "time": 23,
+        "end": 25,
+        "en": "Suspicious.",
+        "zh": "可疑。",
+        "vocab": [
+          {
+            "word": "suspicious",
+            "ipa": "/səˈspɪʃəs/",
+            "mean": "可疑的",
+            "audioStart": 23.18,
+            "audioEnd": 24.38
+          }
+        ],
+        "note": "只有一个词，重音在第二音节 -spi-，第一个音节弱读成 /sə/。"
+      },
+      {
+        "time": 24,
+        "end": 26,
+        "en": "No, it's not.",
+        "zh": "不，才不可疑。",
+        "vocab": [
+          {
+            "word": "not",
+            "ipa": "/nɑːt/",
+            "mean": "不",
+            "audioStart": 24.93,
+            "audioEnd": 25.31
+          }
+        ],
+        "note": "it's not 连成 /ɪtsˈnɑːt/，not 重读，表示反驳。"
+      },
+      {
+        "time": 25,
+        "end": 29,
+        "en": "If it matters—probably not. But April was the last one to use it.",
+        "zh": "如果这有用的话——大概没用吧。不过最后一个用它的人是艾普丽尔。",
+        "vocab": [
+          {
+            "word": "matters",
+            "ipa": "/ˈmæɾərz/",
+            "mean": "要紧，有关系",
+            "audioStart": 25.68,
+            "audioEnd": 26.36
+          },
+          {
+            "word": "probably",
+            "ipa": "/ˈprɑːbli/",
+            "mean": "大概，很可能",
+            "audioStart": 26.16,
+            "audioEnd": 26.96
+          },
+          {
+            "word": "last one",
+            "ipa": "/læst wʌn/",
+            "mean": "最后一个",
+            "audioStart": 27.84,
+            "audioEnd": 28.49
+          }
+        ],
+        "note": "matters 的 tt 闪音化成 /ˈmæɾərz/；probably 口语常缩成 /ˈprɑːbli/；last one 中 t 吞掉，像 /ˈlæswʌn/；use it 连读成 /ˈjuːzɪt/。"
+      },
+      {
+        "time": 28,
+        "end": 30,
+        "en": "Liar! I don't even drink that crap.",
+        "zh": "骗子！我根本不喝那种破玩意儿。",
+        "vocab": [
+          {
+            "word": "liar",
+            "ipa": "/ˈlaɪər/",
+            "mean": "骗子，说谎的人"
+          },
+          {
+            "word": "crap",
+            "ipa": "/kræp/",
+            "mean": "（粗俗）破玩意儿，垃圾",
+            "audioStart": 29.7,
+            "audioEnd": 30.08
+          }
+        ],
+        "note": "艾普丽尔语调又冲又平；don't even 中 t 吞掉，连成 /doʊnˈiːvən/；that crap 中 that 的 t 不爆破。"
+      },
+      {
+        "time": 29,
+        "end": 33,
+        "en": "Oh, really? Then what were you doing by the coffee cart earlier?",
+        "zh": "哦，是吗？那你早些时候在咖啡车旁边干什么？",
+        "vocab": [
+          {
+            "word": "coffee cart",
+            "ipa": "/ˈkɔːfi kɑːrt/",
+            "mean": "咖啡推车",
+            "audioStart": 31.53,
+            "audioEnd": 32.09
+          },
+          {
+            "word": "earlier",
+            "ipa": "/ˈɜːrliər/",
+            "mean": "早些时候，刚才",
+            "audioStart": 31.89,
+            "audioEnd": 32.51
+          }
+        ],
+        "note": "what were you 弱读成 /wʌtwərjə/，几乎一口气；doing by the 连在一起，重音落在 coffee cart 和 earlier。"
+      },
+      {
+        "time": 32,
+        "end": 36,
+        "en": "I use the wooden stirrers to push back my cuticles. Everyone knows that, Garry!",
+        "zh": "我是用木头搅拌棒推我的指甲皮。大家都知道啊，加里！",
+        "vocab": [
+          {
+            "word": "stirrers",
+            "ipa": "/ˈstɜːrərz/",
+            "mean": "搅拌棒",
+            "audioStart": 32.91,
+            "audioEnd": 33.35
+          },
+          {
+            "word": "push back",
+            "ipa": "/pʊʃ bæk/",
+            "mean": "往后推",
+            "audioStart": 33.15,
+            "audioEnd": 33.8
+          },
+          {
+            "word": "cuticles",
+            "ipa": "/ˈkjuːtɪkəlz/",
+            "mean": "（指甲根部的）死皮",
+            "audioStart": 33.63,
+            "audioEnd": 33.95
+          }
+        ],
+        "note": "wooden 的 d 后接 /n/，读成 /ˈwʊdn/；push back my 连读；Everyone knows that 重音在 knows，带着不耐烦。"
+      },
+      {
+        "time": 35,
+        "end": 38,
+        "en": "Okay, okay. Let's not fight. I broke it. Let me pay for it, Ron.",
+        "zh": "好了好了。别吵了。是我弄坏的。让我来赔吧，罗恩。",
+        "vocab": [
+          {
+            "word": "fight",
+            "ipa": "/faɪt/",
+            "mean": "吵架，争执",
+            "audioStart": 35.76,
+            "audioEnd": 36.17
+          },
+          {
+            "word": "pay for",
+            "ipa": "/ˈpeɪ fər/",
+            "mean": "为……付钱",
+            "audioStart": 36.69,
+            "audioEnd": 37.1
+          }
+        ],
+        "note": "Let's not 连成 /letsˈnɑːt/；Let me 口语常读成 /ˈlemi/；pay for it 连读成 /ˈpeɪfərɪt/，for 弱读成 /fər/。"
+      },
+      {
+        "time": 37,
+        "end": 40,
+        "en": "No. Who broke it?",
+        "zh": "不行。到底是谁弄坏的？",
+        "vocab": [
+          {
+            "word": "who",
+            "ipa": "/huː/",
+            "mean": "谁",
+            "audioStart": 37.76,
+            "audioEnd": 38.96
+          }
+        ],
+        "note": "No 干脆下降调；Who broke it 再问一遍，语速放慢、重音落在 who。"
+      },
+      {
+        "time": 41,
+        "end": 45,
+        "en": "Ron... Donna's been awfully quiet.",
+        "zh": "罗恩……唐娜一直安静得出奇哦。",
+        "vocab": [
+          {
+            "word": "awfully",
+            "ipa": "/ˈɔːfli/",
+            "mean": "非常，十分（口语）"
+          },
+          {
+            "word": "quiet",
+            "ipa": "/ˈkwaɪət/",
+            "mean": "安静的"
+          }
+        ],
+        "note": "Donna's been 连读成 /ˈdɑːnəzbɪn/，been 弱读成 /bɪn/；awfully 口语常缩成两个音节 /ˈɔːfli/。"
+      },
+      {
+        "time": 44,
+        "end": 45,
+        "en": "Really?!",
+        "zh": "真的假的？！",
+        "vocab": [
+          {
+            "word": "really",
+            "ipa": "/ˈriːəli/",
+            "mean": "真的吗",
+            "audioStart": 44.28,
+            "audioEnd": 45.44
+          }
+        ],
+        "note": "唐娜又惊又怒，really 音调高高扬起。"
+      },
+      {
+        "time": 45,
+        "end": 46,
+        "en": "Uh, yeah, really.",
+        "zh": "呃，对，真的。",
+        "vocab": [
+          {
+            "word": "yeah",
+            "ipa": "/jeə/",
+            "mean": "是的（口语）",
+            "audioStart": 45.24,
+            "audioEnd": 45.62
+          }
+        ],
+        "note": "语速很快的回嘴，really 下降调，表示“就是说你”。"
+      },
+      {
+        "time": 49,
+        "end": 54,
+        "en": "I broke it. It burned my hand, so I punched it.",
+        "zh": "是我弄坏的。它烫了我的手，所以我给了它一拳。",
+        "vocab": [
+          {
+            "word": "burned",
+            "ipa": "/bɜːrnd/",
+            "mean": "烫伤，烧",
+            "audioStart": 50.88,
+            "audioEnd": 51.41
+          },
+          {
+            "word": "punched",
+            "ipa": "/pʌntʃt/",
+            "mean": "用拳头打",
+            "audioStart": 51.9,
+            "audioEnd": 52.55
+          }
+        ],
+        "note": "原来是罗恩自己！broke it 连读成 /ˈbroʊkɪt/；burned my 中 d 吞掉；punched it 中 -ed 读 /t/，与 it 连成 /ˈpʌntʃtɪt/。"
+      },
+      {
+        "time": 53,
+        "end": 60,
+        "en": "I predict 10 minutes from now, they'll be at each other's throats with war paint on their faces and a pig head on a stick.",
+        "zh": "我预测，十分钟后他们就会掐起来，脸上涂着战纹，还举着插在棍子上的猪头。",
+        "vocab": [
+          {
+            "word": "predict",
+            "ipa": "/prɪˈdɪkt/",
+            "mean": "预测",
+            "audioStart": 53.36,
+            "audioEnd": 54.56
+          },
+          {
+            "word": "throats",
+            "ipa": "/θroʊts/",
+            "mean": "喉咙",
+            "audioStart": 55.98,
+            "audioEnd": 56.36
+          },
+          {
+            "word": "war paint",
+            "ipa": "/ˈwɔːr peɪnt/",
+            "mean": "（部落的）战斗涂装",
+            "audioStart": 56.73,
+            "audioEnd": 57.38
+          }
+        ],
+        "note": "10 minutes from now 连成一个节奏单元；they'll 读作 /ðeɪl/；each other's 连读成 /iːtʃˈʌðərz/。这里在调侃小说《蝇王》里孩子们内斗的场面。"
+      },
+      {
+        "time": 62,
+        "end": 66,
+        "en": "Good. It was getting a little chummy around here.",
+        "zh": "很好。这里最近有点太亲密了。",
+        "vocab": [
+          {
+            "word": "chummy",
+            "ipa": "/ˈtʃʌmi/",
+            "mean": "亲密的，称兄道弟的",
+            "audioStart": 64.32,
+            "audioEnd": 64.94
+          },
+          {
+            "word": "around here",
+            "ipa": "/əˈraʊnd hɪr/",
+            "mean": "这一带，这里",
+            "audioStart": 64.74,
+            "audioEnd": 66
+          }
+        ],
+        "note": "Good 单独一个词，满意的下降调；It was getting 弱读成 /ɪtwəzˈɡeɾɪŋ/，getting 的 tt 闪音化；a little 读作 /əˈlɪɾl/。"
+      }
+    ]
+  },
+  {
     "id": "day-7",
     "day": "Day 7",
     "title": "Holt Calls Out Jake (霍尔特当众批评杰克的邋遢)",
