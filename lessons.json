@@ -1,5 +1,443 @@
 [
   {
+    "id": "day-10",
+    "day": "Day 10",
+    "title": "Can I Have Your Autograph? (书店抓小偷偶遇大明星)",
+    "show": "Notting Hill《诺丁山》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:10",
+    "clipStart": 1,
+    "clipEnd": 71,
+    "videoId": "ArlsU2_cUbg",
+    "keywords": [
+      {
+        "word": "down my trousers",
+        "ipa": "/daʊn maɪ ˈtraʊzərz/",
+        "meaning": "塞在裤子里（trousers 是英式英语的“裤子”）",
+        "example": "I don't have a book down my trousers.",
+        "audioStart": 10.92,
+        "audioEnd": 12.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "I tell you what",
+        "ipa": "/aɪ tel jə wʌt/",
+        "meaning": "这样吧 / 我跟你说（提出建议或折中办法前的口头语）",
+        "example": "I tell you what. Um, I'll call the police.",
+        "audioStart": 14.44,
+        "audioEnd": 15.36,
+        "audioKind": "word"
+      },
+      {
+        "word": "ideally",
+        "ipa": "/aɪˈdiːəli/",
+        "meaning": "理想情况下，最好是",
+        "example": "Well, ideally, when I went back to the desk, you'd remove the Cadogan Guide to Bali from your trousers.",
+        "audioStart": 28.2,
+        "audioEnd": 29.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "changed my mind",
+        "ipa": "/tʃeɪndʒd maɪ maɪnd/",
+        "meaning": "改变了主意",
+        "example": "I was gonna steal one, but now I've changed my mind.",
+        "audioStart": 48.44,
+        "audioEnd": 50.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "worth an absolute fortune",
+        "ipa": "/wɜːrθ ən ˈæbsəluːt ˈfɔːrtʃuːn/",
+        "meaning": "值一大笔钱，价值连城（夸张说法）",
+        "example": "If you can find an unsigned one, it's worth an absolute fortune.",
+        "audioStart": 57.8,
+        "audioEnd": 58.96,
+        "audioKind": "word"
+      },
+      {
+        "word": "autograph",
+        "ipa": "/ˈɔːtəɡræf/",
+        "meaning": "（名人的）亲笔签名",
+        "example": "Can I have your autograph?",
+        "audioStart": 63.32,
+        "audioEnd": 64.56,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 10,
+        "tag": "英式用词 + 连读",
+        "title": "I don't have a book down my trousers",
+        "desc": "英国人说 trousers /ˈtraʊzəz/，美国人说 pants（在英式英语里 pants 是内裤！）。don't have a 连读成 /dəʊnhævə/，don't 的 /t/ 几乎完全吞掉。",
+        "tip": "听法提示：英剧/英影里听到 trousers 就是“裤子”，别和美式 pants 混淆。"
+      },
+      {
+        "time": 14,
+        "tag": "口头语 + 英式礼貌",
+        "title": "I tell you what. Um, I'll call the police",
+        "desc": "'I tell you what' /aɪ ˈteljəwɒt/ 是提出办法前的口头语，you 弱读成 /jə/，what 的 t 在英音里常发成喉塞音 /wɒʔ/。Hugh Grant 一连串 'um' 是典型的英式尴尬礼貌——明明在抓小偷还要先道歉。",
+        "tip": "听法提示：'(I) tell you what' 后面紧跟的才是真正的建议，注意力放在后半句。"
+      },
+      {
+        "time": 23,
+        "tag": "强调助动词",
+        "title": "What if... I did have a book down my trousers?",
+        "desc": "肯定句里加 did 表示强调（“确实有”），did 必须重读 /dɪd/，后面的 have 反而轻读。What if 中 t 与 if 连读成 /wɒtɪf/。",
+        "tip": "听法提示：肯定句中突然出现重读的 do/does/did，就是在强调“真的、确实”。"
+      },
+      {
+        "time": 36,
+        "tag": "弱读 + 连读",
+        "title": "either wipe it and put it back or buy it",
+        "desc": "三个 it 都弱读为 /ɪt/ 并黏在前一个动词上：/waɪpɪt/、/pʊtɪt bæk/、/baɪɪt/；and 弱读成 /n/，either 英音 /ˈaɪðə/。",
+        "tip": "听法提示：动词 + it 几乎总连成一个词，抓住动词就行，it 听起来只是个尾音。"
+      },
+      {
+        "time": 47,
+        "tag": "缩读 + 吞音",
+        "title": "I was gonna steal one, but now I've changed my mind",
+        "desc": "was gonna 读成 /wəz ˈɡʌnə/（gonna = going to）；I've 的 /v/ 很轻；changed my 中 -ed 的 /d/ 被吞掉，听起来像 /tʃeɪndʒ maɪ/。",
+        "tip": "听法提示：was gonna = 本来打算（但没做），常用来引出后面的转折 but。"
+      },
+      {
+        "time": 57,
+        "tag": "英式反讽",
+        "title": "it's worth an absolute fortune",
+        "desc": "书店老板自嘲：作者到处签名，所以签名本一文不值，没签名的反而稀有值钱。worth an absolute 连读成 /wɜːθənˈæbsəluːt/，absolute 用来夸张加强语气，是英式口语高频词。",
+        "tip": "听法提示：英国人说 absolute / absolutely 常常是在讽刺或夸张，结合上下文判断真实意思。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 1,
+        "end": 4,
+        "en": "So, I saw you put that book down your trousers.",
+        "zh": "那个，我看见你把那本书塞进裤子里了。",
+        "vocab": [
+          {
+            "word": "put that book down",
+            "ipa": "/pʊt ðæt bʊk daʊn/",
+            "mean": "把那本书塞进（裤子里）",
+            "audioStart": 2.2,
+            "audioEnd": 3.2
+          }
+        ],
+        "note": "saw you 连读成 /sɔːjuː/；put that 中 t 失爆 /pʊʔ ðæt/；Hugh Grant 先用 So 缓冲，再礼貌又尴尬地点破小偷。"
+      },
+      {
+        "time": 5,
+        "end": 9,
+        "en": "What book? — The one down your trousers.",
+        "zh": "什么书？——塞在你裤子里的那本。",
+        "vocab": [
+          {
+            "word": "trousers",
+            "ipa": "/ˈtraʊzərz/",
+            "mean": "（英式）裤子，美式说 pants",
+            "audioStart": 3.16,
+            "audioEnd": 4.56
+          }
+        ],
+        "note": "英式口语用 trousers 指裤子；'down your trousers' 中 down your 连读成 /daʊnjə/，your 弱读为 /jə/。"
+      },
+      {
+        "time": 10,
+        "end": 12,
+        "en": "I don't have a book down my trousers.",
+        "zh": "我裤子里可没塞什么书。",
+        "vocab": [
+          {
+            "word": "down my trousers",
+            "ipa": "/daʊn maɪ ˈtraʊzərz/",
+            "mean": "塞在裤子里",
+            "audioStart": 10.92,
+            "audioEnd": 12.72
+          }
+        ],
+        "note": "don't have a 连读成 /doʊnhævə/，don't 的 t 几乎吞掉；小偷原话重复对方的词来否认，重音在 don't。"
+      },
+      {
+        "time": 14,
+        "end": 23,
+        "en": "Right. I tell you what. Um, I'll call the police, and, um, if I'm wrong about the whole \"book down the trousers\" scenario, I really apologize.",
+        "zh": "好吧。这样吧。呃，我来报警，然后，呃，要是我把整个“书塞在裤子里”的情况搞错了，我真心道歉。",
+        "vocab": [
+          {
+            "word": "tell you what",
+            "ipa": "/tel jə wʌt/",
+            "mean": "这样吧（提出建议前的口头语）",
+            "audioStart": 14.6,
+            "audioEnd": 15.36
+          },
+          {
+            "word": "scenario",
+            "ipa": "/səˈnɑːrioʊ/",
+            "mean": "情形，设想的情况",
+            "audioStart": 20.6,
+            "audioEnd": 21.28
+          },
+          {
+            "word": "apologize",
+            "ipa": "/əˈpɑːlədʒaɪz/",
+            "mean": "道歉",
+            "audioStart": 21.64,
+            "audioEnd": 22.96
+          }
+        ],
+        "note": "I tell you what 连读成 /aɪ ˈteljəwɒt/（英音）；Hugh Grant 典型的英式支支吾吾 'um' 用来显得礼貌又尴尬；scenario 英音读 /sɪˈnɑːriəʊ/。"
+      },
+      {
+        "time": 22,
+        "end": 27,
+        "en": "Okay. What if... I did have a book down my trousers?",
+        "zh": "好吧。那要是……我裤子里确实塞了本书呢？",
+        "vocab": [
+          {
+            "word": "What if",
+            "ipa": "/wʌt ɪf/",
+            "mean": "要是……会怎样",
+            "audioStart": 23.56,
+            "audioEnd": 25.12
+          }
+        ],
+        "note": "did have 是强调用法，重音压在 did 上；What if 中 t 与 if 连读成 /wɒtɪf/，英音 t 发得清楚。"
+      },
+      {
+        "time": 27,
+        "end": 34,
+        "en": "Well, ideally, when I went back to the desk, you'd remove the Cadogan Guide to Bali from your trousers...",
+        "zh": "嗯，最理想的情况是，等我回到柜台那边，你把那本《卡多根巴厘岛指南》从裤子里拿出来……",
+        "vocab": [
+          {
+            "word": "ideally",
+            "ipa": "/aɪˈdiːəli/",
+            "mean": "理想情况下",
+            "audioStart": 28.2,
+            "audioEnd": 29.04
+          },
+          {
+            "word": "remove",
+            "ipa": "/rɪˈmuːv/",
+            "mean": "拿出，移除",
+            "audioStart": 31.24,
+            "audioEnd": 31.92
+          }
+        ],
+        "note": "ideally 重音在第二音节 /aɪˈdɪəli/；you'd 是 you would 的缩读 /juːd/，d 和 remove 之间几乎不停顿；went back 中 t 失爆。"
+      },
+      {
+        "time": 34,
+        "end": 38,
+        "en": "and either wipe it and put it back or buy it.",
+        "zh": "然后要么擦干净放回去，要么买下来。",
+        "vocab": [
+          {
+            "word": "wipe it",
+            "ipa": "/waɪp ɪt/",
+            "mean": "把它擦干净",
+            "audioStart": 36.12,
+            "audioEnd": 36.72
+          },
+          {
+            "word": "put it back",
+            "ipa": "/pʊt ɪt bæk/",
+            "mean": "放回原处",
+            "audioStart": 36.68,
+            "audioEnd": 37.36
+          }
+        ],
+        "note": "wipe it / put it / buy it 三个 it 都弱读成 /ɪt/ 并与前词连读：/waɪpɪt/、/pʊtɪt/、/baɪɪt/；either 英音读 /ˈaɪðə/。"
+      },
+      {
+        "time": 39,
+        "end": 41,
+        "en": "I'll see you in a sec.",
+        "zh": "我马上回来找你。",
+        "vocab": [
+          {
+            "word": "in a sec",
+            "ipa": "/ɪn ə sek/",
+            "mean": "马上，一会儿（second 的口语缩略）",
+            "audioStart": 39.4,
+            "audioEnd": 41.12
+          }
+        ],
+        "note": "in a sec 连读成 /ɪnəsek/；sec 是 second 的口语缩写，非常常用。"
+      },
+      {
+        "time": 42,
+        "end": 44,
+        "en": "I'm sorry about that.",
+        "zh": "刚才真不好意思。",
+        "vocab": [
+          {
+            "word": "sorry about",
+            "ipa": "/ˈsɑːri əˈbaʊt/",
+            "mean": "为……抱歉",
+            "audioStart": 42.12,
+            "audioEnd": 43.84
+          }
+        ],
+        "note": "sorry about 连读，about that 中第一个 t 失爆，听起来像 /əˈbaʊ ðæt/。"
+      },
+      {
+        "time": 44,
+        "end": 46,
+        "en": "No, it's fine.",
+        "zh": "没事，没关系。",
+        "vocab": [
+          {
+            "word": "it's fine",
+            "ipa": "/ɪts faɪn/",
+            "mean": "没关系",
+            "audioStart": 44.52,
+            "audioEnd": 46.16
+          }
+        ],
+        "note": "it's 中 t 几乎听不到，发成 /ɪs/；Julia Roberts 是美音，语调平淡带一点冷淡。"
+      },
+      {
+        "time": 46,
+        "end": 50,
+        "en": "I was gonna steal one, but now I've changed my mind.",
+        "zh": "我本来想偷一本的，不过现在改主意了。",
+        "vocab": [
+          {
+            "word": "gonna",
+            "ipa": "/ˈɡʌnə/",
+            "mean": "= going to，打算"
+          },
+          {
+            "word": "steal",
+            "ipa": "/stiːl/",
+            "mean": "偷",
+            "audioStart": 47.32,
+            "audioEnd": 47.84
+          },
+          {
+            "word": "changed my mind",
+            "ipa": "/tʃeɪndʒd maɪ maɪnd/",
+            "mean": "改变主意",
+            "audioStart": 48.44,
+            "audioEnd": 50.4
+          }
+        ],
+        "note": "was gonna 弱读成 /wəz ˈɡʌnə/；changed my 中 d 被吞掉 /tʃeɪndʒmaɪ/；这句是女主的冷幽默，故意接着小偷的话题。"
+      },
+      {
+        "time": 51,
+        "end": 53,
+        "en": "Oh, signed by the author, I see.",
+        "zh": "哦，有作者签名呢，我看到了。",
+        "vocab": [
+          {
+            "word": "signed",
+            "ipa": "/saɪnd/",
+            "mean": "签了名的",
+            "audioStart": 51.32,
+            "audioEnd": 51.76
+          },
+          {
+            "word": "author",
+            "ipa": "/ˈɔːθər/",
+            "mean": "作者",
+            "audioStart": 51.88,
+            "audioEnd": 52.48
+          }
+        ],
+        "note": "signed by 中 d 失爆；by the 连读弱读成 /baɪðə/；author 美音 /ˈɑːθər/、英音 /ˈɔːθə/。"
+      },
+      {
+        "time": 53,
+        "end": 56,
+        "en": "Um, yeah, couldn't stop him.",
+        "zh": "呃，是啊，拦都拦不住他。",
+        "vocab": [
+          {
+            "word": "couldn't stop him",
+            "ipa": "/ˈkʊdnt stɑːp ɪm/",
+            "mean": "拦不住他",
+            "audioStart": 54.92,
+            "audioEnd": 55.84
+          }
+        ],
+        "note": "句首省略了主语 I；couldn't 的 t 失爆；stop him 中 him 的 h 脱落，连读成 /stɒpɪm/。"
+      },
+      {
+        "time": 55,
+        "end": 59,
+        "en": "If you can find an unsigned one, it's worth an absolute fortune.",
+        "zh": "你要是能找到一本没签名的，那可就值一大笔钱了。",
+        "vocab": [
+          {
+            "word": "unsigned",
+            "ipa": "/ʌnˈsaɪnd/",
+            "mean": "未签名的",
+            "audioStart": 57.0,
+            "audioEnd": 57.6
+          },
+          {
+            "word": "worth",
+            "ipa": "/wɜːrθ/",
+            "mean": "值……钱",
+            "audioStart": 57.8,
+            "audioEnd": 58.08
+          },
+          {
+            "word": "fortune",
+            "ipa": "/ˈfɔːrtʃuːn/",
+            "mean": "一大笔钱",
+            "audioStart": 58.36,
+            "audioEnd": 58.96
+          }
+        ],
+        "note": "反讽笑点：书店老板自嘲作者到处签名，没签名的反而稀有；worth an absolute 连读成 /wɜːθənˈæbsəluːt/；can 弱读 /kən/。"
+      },
+      {
+        "time": 61,
+        "end": 67,
+        "en": "Excuse me. — Yes? — Can I have your autograph? — Uh, sure.",
+        "zh": "打扰一下。——什么事？——能给我签个名吗？——呃，好的。",
+        "vocab": [
+          {
+            "word": "Excuse me",
+            "ipa": "/ɪkˈskjuːz miː/",
+            "mean": "打扰一下",
+            "audioStart": 61.4,
+            "audioEnd": 62.56
+          },
+          {
+            "word": "autograph",
+            "ipa": "/ˈɔːtəɡræf/",
+            "mean": "（名人）亲笔签名",
+            "audioStart": 63.32,
+            "audioEnd": 64.56
+          }
+        ],
+        "note": "Can I 连读成 /kənaɪ/；have your 连读成 /hævjə/；autograph 重音在第一音节，美音中间 t 闪音化为 /ˈɑːɾəɡræf/。"
+      },
+      {
+        "time": 69,
+        "end": 71,
+        "en": "What's your name? — Rufus.",
+        "zh": "你叫什么名字？——鲁弗斯。",
+        "vocab": [
+          {
+            "word": "What's your name",
+            "ipa": "/wʌts jər neɪm/",
+            "mean": "你叫什么名字",
+            "audioStart": 69.24,
+            "audioEnd": 70.4
+          }
+        ],
+        "note": "What's your 同化成 /wʌtʃə/，整句听起来像 /wʌtʃəˈneɪm/。"
+      }
+    ]
+  },
+  {
     "id": "day-9",
     "day": "Day 9",
     "title": "Streamlining Productivity (HR 高手秒看穿傲娇程序员)",
