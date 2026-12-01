@@ -2327,8 +2327,8 @@
     "show": "The Pursuit of Happyness《当幸福来敲门》",
     "level": "初中级",
     "levelClass": "badge-easy",
-    "duration": "0:59",
-    "clipStart": 117,
+    "duration": "1:00",
+    "clipStart": 116,
     "clipEnd": 176,
     "videoId": "UUDKEbX5OQw",
     "keywords": [
@@ -2337,44 +2337,44 @@
         "ipa": "/taɪp əv ˈpɜːrsən/",
         "meaning": "那种人（面试自我介绍高频句型）",
         "example": "I'm the type of person, if you ask me a question...",
-        "audioStart": 130.0,
-        "audioEnd": 136.0,
-        "audioKind": "sentence"
+        "audioStart": 128.66,
+        "audioEnd": 129.6,
+        "audioKind": "word"
       },
       {
         "word": "I bet you what",
         "ipa": "/aɪ betʃə wʌt/",
         "meaning": "我敢跟你打赌 / 告诉你吧（口语强调）",
         "example": "But I bet you what: I know how to find the answer.",
-        "audioStart": 136.0,
-        "audioEnd": 146.0,
-        "audioKind": "sentence"
+        "audioStart": 136.46,
+        "audioEnd": 137.32,
+        "audioKind": "word"
       },
       {
         "word": "fair enough",
         "ipa": "/fer ɪˈnʌf/",
         "meaning": "这够公平/合理吧；有道理",
         "example": "Is that fair enough?",
-        "audioStart": 136.0,
-        "audioEnd": 146.0,
-        "audioKind": "sentence"
+        "audioStart": 144.34,
+        "audioEnd": 144.94,
+        "audioKind": "word"
       },
       {
         "word": "walk in for",
         "ipa": "/wɔːk ɪn fər/",
         "meaning": "走进来参加（面试/会议）",
         "example": "If a guy walked in for an interview without a shirt on...",
-        "audioStart": 147.0,
-        "audioEnd": 160.0,
-        "audioKind": "sentence"
+        "audioStart": 151.74,
+        "audioEnd": 152.94,
+        "audioKind": "word"
       },
       {
         "word": "hire",
         "ipa": "/ˈhaɪər/",
         "meaning": "雇佣，录用",
         "example": "...and I hired him? What would you say?",
-        "audioStart": 147.0,
-        "audioEnd": 160.0,
+        "audioStart": 148.0,
+        "audioEnd": 159.0,
         "audioKind": "sentence"
       },
       {
@@ -2382,9 +2382,9 @@
         "ipa": "/ˈmʌstəv hæd ɑːn/",
         "meaning": "肯定穿着……（对过去的肯定推测）",
         "example": "He must've had on some really nice pants.",
-        "audioStart": 162.0,
-        "audioEnd": 175.0,
-        "audioKind": "sentence"
+        "audioStart": 163.24,
+        "audioEnd": 163.86,
+        "audioKind": "word"
       }
     ],
     "difficulties": [
@@ -2396,28 +2396,28 @@
         "tip": "听法提示：英语中 'a class of + 数字' 表示“一个多少人的班”，of 几乎听不到 /v/ 音。"
       },
       {
-        "time": 125,
+        "time": 131,
         "tag": "口语缩读 + 节奏停顿",
         "title": "I'm the type of person... I'm gonna tell you that I don't know",
         "desc": "威尔·史密斯先举手缓和气氛，'type of' 弱读成 /taɪpə/；'going to' 缩读成 gonna /ˈɡʌnə/；'that I' 连读闪音化成 /ðædaɪ/。",
         "tip": "听法提示：美剧里 'going to' 几乎 90% 都会读成 gonna，'tell you' 常连读成 /ˈteljə/。"
       },
       {
-        "time": 136,
+        "time": 135,
         "tag": "美式同化连读",
         "title": "But I bet you what: I know how to find the answer",
         "desc": "'bet you' 发生 t + y 同化，读作 /ˈbetʃə/；'how to' 弱读成 /haʊdə/；接着他故意放慢并重读 'And I WILL find the answer' 表达决心。",
         "tip": "听法提示：把 'bet you' (/ˈbetʃə/) 当成一个整体听，常用于强调接下来的承诺。"
       },
       {
-        "time": 144,
+        "time": 143,
         "tag": "高频职场收尾问句",
         "title": "Is that fair enough?",
         "desc": "句首 Is that 读得很轻快，'fair enough' 连读成 /ˌferɪˈnʌf/，用来在阐述完观点后征求对方认同。",
         "tip": "听法提示：这是欧美职场和日常谈判极常用的收尾句，记熟它的连读节奏 /ferɪˈnʌf/。"
       },
       {
-        "time": 148,
+        "time": 149,
         "tag": "虚拟语气 + 连读吞音",
         "title": "What would you say if a guy walked in for an interview without a shirt on, and I hired him?",
         "desc": "老高管语速沉稳但连读很密：'would you' 同化成 /ˈwʊdʒə/，'walked in' 连读 /wɔːktɪn/，'without a shirt on' 连读 /wɪˈðaʊdə ʃɜːrdɑːn/，'hired him' 中 h 脱落成 /ˈhaɪərdɪm/。",
@@ -2433,20 +2433,24 @@
     ],
     "transcript": [
       {
-        "time": 117,
-        "end": 124,
+        "time": 116,
+        "end": 123,
         "en": "But I was also first in my radar class in the Navy, and that was a class of 20.",
         "zh": "但我当年在海军雷达班也是第一名，那是个 20 人的班。",
         "vocab": [
           {
             "word": "radar class",
             "ipa": "/ˈreɪdɑːr klæs/",
-            "mean": "雷达培训班"
+            "mean": "雷达培训班",
+            "audioStart": 118.38,
+            "audioEnd": 119.54
           },
           {
             "word": "the Navy",
             "ipa": "/ðə ˈneɪvi/",
-            "mean": "海军"
+            "mean": "海军",
+            "audioStart": 120.0,
+            "audioEnd": 120.78
           }
         ],
         "note": "was also 连读；class of 20 中 of 弱读成 /ə/；威尔·史密斯语气诚恳且带一点自嘲。"
@@ -2460,7 +2464,9 @@
           {
             "word": "the type of person",
             "ipa": "/taɪp əv ˈpɜːrsən/",
-            "mean": "那种类型的人"
+            "mean": "那种类型的人",
+            "audioStart": 128.66,
+            "audioEnd": 129.6
           }
         ],
         "note": "Can I 连读成 /kənaɪ/；type of 弱读成 /taɪpə/。"
@@ -2480,34 +2486,40 @@
         "note": "ask me a 连读很快；don't know 缩读像 /doʊnoʊ/；that I 连读成 /ðædaɪ/。"
       },
       {
-        "time": 136,
-        "end": 146,
+        "time": 135,
+        "end": 145,
         "en": "But I bet you what: I know how to find the answer. And I will find the answer. Is that fair enough?",
         "zh": "但我敢向你保证：我知道怎么找到答案，而且我一定会找到答案。这够公平吧？",
         "vocab": [
           {
             "word": "I bet you what",
             "ipa": "/aɪ betʃə wʌt/",
-            "mean": "我敢保证 / 告诉你吧"
+            "mean": "我敢保证 / 告诉你吧",
+            "audioStart": 136.46,
+            "audioEnd": 137.32
           },
           {
             "word": "fair enough",
             "ipa": "/fer ɪˈnʌf/",
-            "mean": "够公平/合理"
+            "mean": "够公平/合理",
+            "audioStart": 144.34,
+            "audioEnd": 144.94
           }
         ],
         "note": "bet you 同化读 /ˈbetʃə/；how to 读 /haʊdə/；注意重读 will 表达强烈决心；fair enough 连读 /ferɪˈnʌf/。"
       },
       {
-        "time": 147,
-        "end": 160,
+        "time": 148,
+        "end": 159,
         "en": "Chris. What would you say if a guy walked in for an interview without a shirt on, and I hired him? What would you say?",
         "zh": "克里斯。如果一个人光着膀子没穿衬衫走进来面试，而我录用了他，你会怎么说？",
         "vocab": [
           {
             "word": "without a shirt on",
             "ipa": "/wɪˈðaʊt ə ʃɜːrt ɑːn/",
-            "mean": "没穿衬衫（指他只穿背心和外套）"
+            "mean": "没穿衬衫（指他只穿背心和外套）",
+            "audioStart": 153.28,
+            "audioEnd": 154.5
           },
           {
             "word": "hire",
@@ -2519,7 +2531,7 @@
       },
       {
         "time": 162,
-        "end": 175,
+        "end": 166,
         "en": "He must've had on some really nice pants.",
         "zh": "那他穿的裤子肯定非常不错。",
         "vocab": [
