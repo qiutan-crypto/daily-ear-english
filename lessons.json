@@ -1,5 +1,380 @@
 [
   {
+    "id": "day-11",
+    "day": "Day 11",
+    "title": "There Is Crying in Football (教练鼓励球员：哭出来没关系)",
+    "show": "Ted Lasso《足球教练》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:04",
+    "clipStart": 1,
+    "clipEnd": 65,
+    "videoId": "ixYU4Zza5rA",
+    "keywords": [
+      {
+        "word": "low on voltage",
+        "ipa": "/loʊ ɑːn ˈvoʊltɪdʒ/",
+        "meaning": "没精神、缺乏干劲（字面“电压不足”的比喻）",
+        "example": "Practice was a little low on voltage today, but, hey, makes sense.",
+        "audioStart": 4.28,
+        "audioEnd": 5.6,
+        "audioKind": "word"
+      },
+      {
+        "word": "emotional jambalaya",
+        "ipa": "/ɪˈmoʊʃənəl ˌdʒʌmbəˈlaɪə/",
+        "meaning": "五味杂陈的情绪（jambalaya 是美国南方什锦饭，比喻各种情绪混在一起）",
+        "example": "Like an emotional jambalaya, right?",
+        "audioStart": 12.2,
+        "audioEnd": 13.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "keep it together",
+        "ipa": "/kiːp ɪt təˈɡeðər/",
+        "meaning": "稳住、别失控（尤指控制情绪）",
+        "example": "\"Keep it together.\"",
+        "audioStart": 20.0,
+        "audioEnd": 21.68,
+        "audioKind": "word"
+      },
+      {
+        "word": "real quick",
+        "ipa": "/riːl kwɪk/",
+        "meaning": "（美式口语）很快地、简短地",
+        "example": "I just want to remind us all of something real quick.",
+        "audioStart": 24.8,
+        "audioEnd": 26.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "waterworks",
+        "ipa": "/ˈwɔːtərwɜːrks/",
+        "meaning": "（口语）眼泪、哭鼻子（原义“供水系统”）",
+        "example": "Waterworks. Yeah?",
+        "audioStart": 45.0,
+        "audioEnd": 45.76,
+        "audioKind": "word"
+      },
+      {
+        "word": "bawling",
+        "ipa": "/ˈbɔːlɪŋ/",
+        "meaning": "嚎啕大哭（bawl 的 -ing 形式）",
+        "example": "Just bawling.",
+        "audioStart": 52.0,
+        "audioEnd": 59.0,
+        "audioKind": "sentence"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 4,
+        "tag": "比喻 + 省略主语",
+        "title": "low on voltage today, but, hey, makes sense",
+        "desc": "low on voltage 字面是“电压低”，这里指训练没精神。makes sense 省略了主语 it，美式口语非常常见；low on 连读成 /loʊɑːn/。",
+        "tip": "听法提示：口语里句首的 it / that 经常被省略，听到动词开头的短句就自动补上 it。"
+      },
+      {
+        "time": 7,
+        "tag": "非标准语法 + 弱读",
+        "title": "I know we all got a lot of feelings",
+        "desc": "we all got = we all have got，Ted 的南方口音直接省掉 have；got a lot of 连读成 /ɡɑːɾəlɑːɾəv/，两个 t 都闪音化成轻 d，of 弱读为 /əv/ 甚至 /ə/。",
+        "tip": "听法提示：美式口语 'we got' 常表示 'we have'，不是过去时“得到了”。"
+      },
+      {
+        "time": 23,
+        "tag": "连读 + 美式口语",
+        "title": "remind us all of something real quick",
+        "desc": "remind us all of 连成 /rɪˈmaɪndəsɔːləv/，us 和 all 都弱读；real quick 用形容词当副词（规范是 really quickly），是美式口语特色。",
+        "tip": "听法提示：'real + 形容词' 在美式口语里就是 'really'，听到 real quick / real good 不要奇怪。"
+      },
+      {
+        "time": 35,
+        "tag": "俚语 + 文化梗",
+        "title": "less emotion than the Mona Lisa on beta blockers",
+        "desc": "beta blockers /ˈbeɪɾə ˈblɑːkərz/ 是降压镇静药；蒙娜丽莎本来就表情淡定，再吃镇静药就更面无表情——夸张比喻梅西平时不动声色。fella /ˈfelə/ = fellow，口语“家伙”。",
+        "tip": "听法提示：Ted 爱用长串夸张比喻，抓住 than 后面的核心意象（Mona Lisa）就能明白笑点。"
+      },
+      {
+        "time": 50,
+        "tag": "非标准语法 + 缩读",
+        "title": "that's how he got them abs",
+        "desc": "them abs 是南方/口语用法，等于 those abs；guy's cried 是 guy has cried 的缩读，'s 只剩一个 /z/；abs /æbz/ 是 abdominals 腹肌的缩写。",
+        "tip": "听法提示：'s 后接过去分词（cried）时是 has，不是 is。"
+      },
+      {
+        "time": 55,
+        "tag": "吞音 + 口音",
+        "title": "Fella's got so many abs. He got 12 pack on him.",
+        "desc": "Fella's got = The fellow has got，冠词 the 被省掉；He got 12 pack on him 也省了 a，12 pack 读作 /ˈtwelv pæk/，代指“十二块腹肌”。Good Lord /ɡʊd lɔːrd/ 是南方人的感叹语。",
+        "tip": "听法提示：快速口语常把 a / the 吞掉，按意思补上就行。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 1,
+        "end": 8,
+        "en": "Okay. So look, practice was a little low on voltage today, but, hey, makes sense.",
+        "zh": "好了。听着，今天训练大家有点没精神，不过，嘿，也可以理解。",
+        "vocab": [
+          {
+            "word": "voltage",
+            "ipa": "/ˈvoʊltɪdʒ/",
+            "mean": "电压（此处比喻精神、干劲）",
+            "audioStart": 4.8,
+            "audioEnd": 5.6
+          },
+          {
+            "word": "makes sense",
+            "ipa": "/meɪks sens/",
+            "mean": "说得通，可以理解",
+            "audioStart": 6.68,
+            "audioEnd": 7.8
+          }
+        ],
+        "note": "So look 是开场引起注意的口头语；low on 连读 /loʊɑːn/；makes sense 省略了主语 it，语气轻松体谅。"
+      },
+      {
+        "time": 7,
+        "end": 15,
+        "en": "I know we all got a lot of feelings mixed up inside of us right now. Like an emotional jambalaya, right?",
+        "zh": "我知道我们现在心里都五味杂陈。就像一锅情绪什锦饭，对吧？",
+        "vocab": [
+          {
+            "word": "mixed up",
+            "ipa": "/mɪkst ʌp/",
+            "mean": "混杂在一起的",
+            "audioStart": 10.44,
+            "audioEnd": 11.08
+          },
+          {
+            "word": "jambalaya",
+            "ipa": "/ˌdʒʌmbəˈlaɪə/",
+            "mean": "什锦饭（美国南方菜）",
+            "audioStart": 12.72,
+            "audioEnd": 13.8
+          }
+        ],
+        "note": "got a lot of 连读成 /ɡɑːɾəlɑːɾəv/；mixed up 中 -ed 读 /t/ 并与 up 连读 /mɪkstʌp/；句尾 right? 上扬寻求认同。"
+      },
+      {
+        "time": 14,
+        "end": 21,
+        "en": "And yet, I bet we all got a little voice in the back of our heads saying crap like, you know, \"Be strong.\"",
+        "zh": "然而，我敢说我们脑子里都有个小声音在说些屁话，比如：“要坚强。”",
+        "vocab": [
+          {
+            "word": "I bet",
+            "ipa": "/aɪ bet/",
+            "mean": "我敢说，肯定",
+            "audioStart": 15.44,
+            "audioEnd": 15.8
+          },
+          {
+            "word": "in the back of our heads",
+            "ipa": "/ɪn ðə bæk əv aʊər hedz/",
+            "mean": "在脑海深处",
+            "audioStart": 16.52,
+            "audioEnd": 17.52
+          },
+          {
+            "word": "crap",
+            "ipa": "/kræp/",
+            "mean": "（粗口）废话、屁话",
+            "audioStart": 17.56,
+            "audioEnd": 18.04
+          }
+        ],
+        "note": "back of our 连读成 /bækəvaʊər/；you know 是填充词；'Be strong' 换成模仿内心声音的语气。"
+      },
+      {
+        "time": 19,
+        "end": 24,
+        "en": "\"Keep it together.\" \"Don't get emotional at work.\"",
+        "zh": "“稳住。”“上班别带情绪。”",
+        "vocab": [
+          {
+            "word": "keep it together",
+            "ipa": "/kiːp ɪt təˈɡeðər/",
+            "mean": "稳住，别失控",
+            "audioStart": 20.0,
+            "audioEnd": 21.68
+          },
+          {
+            "word": "emotional",
+            "ipa": "/ɪˈmoʊʃənəl/",
+            "mean": "情绪化的",
+            "audioStart": 21.76,
+            "audioEnd": 22.36
+          }
+        ],
+        "note": "keep it 连读 /kiːpɪt/，it 的 t 不爆破；get emotional 中 t 与元音连读并闪音化 /ɡeɾɪˈmoʊʃənəl/。"
+      },
+      {
+        "time": 23,
+        "end": 28,
+        "en": "But, hey, I just want to remind us all of something real quick. Yeah?",
+        "zh": "但是，嘿，我只是想简单提醒大家一件事。好吗？",
+        "vocab": [
+          {
+            "word": "remind",
+            "ipa": "/rɪˈmaɪnd/",
+            "mean": "提醒",
+            "audioStart": 23.96,
+            "audioEnd": 24.48
+          },
+          {
+            "word": "real quick",
+            "ipa": "/riːl kwɪk/",
+            "mean": "很快地，简短地",
+            "audioStart": 24.8,
+            "audioEnd": 26.2
+          }
+        ],
+        "note": "want to 读作 /ˈwɑːnə/；remind us all of 连成一串 /rɪˈmaɪndəsɔːləv/；句尾 Yeah? 是 Ted 的口头禅，确认大家在听。"
+      },
+      {
+        "time": 27,
+        "end": 34,
+        "en": "There is crying in football. There is. Always has been.",
+        "zh": "足球里是有眼泪的。确实有。一直都有。",
+        "vocab": [
+          {
+            "word": "crying",
+            "ipa": "/ˈkraɪɪŋ/",
+            "mean": "哭泣",
+            "audioStart": 28.0,
+            "audioEnd": 28.68
+          },
+          {
+            "word": "Always has been",
+            "ipa": "/ˈɔːlweɪz hæz bɪn/",
+            "mean": "一直如此",
+            "audioStart": 31.64,
+            "audioEnd": 33.6
+          }
+        ],
+        "note": "反转名句 'There's no crying in baseball'（棒球里不许哭）；There is 两个词都重读以示强调；Always has been 省略了主语 it。"
+      },
+      {
+        "time": 33,
+        "end": 39,
+        "en": "Leo Messi. That fella shows less emotion than the Mona Lisa on beta blockers.",
+        "zh": "里奥·梅西。那家伙比吃了降压药的蒙娜丽莎还面无表情。",
+        "vocab": [
+          {
+            "word": "fella",
+            "ipa": "/ˈfelə/",
+            "mean": "家伙（= fellow）"
+          },
+          {
+            "word": "beta blockers",
+            "ipa": "/ˈbeɪɾə ˈblɑːkərz/",
+            "mean": "β受体阻滞剂（降压镇静药）",
+            "audioStart": 37.08,
+            "audioEnd": 38.72
+          }
+        ],
+        "note": "That fella 中 that 的 t 失爆 /ðæʔ ˈfelə/；less emotion than 连读 /lesɪˈmoʊʃənðən/，than 弱读为 /ðən/。"
+      },
+      {
+        "time": 38,
+        "end": 47,
+        "en": "But when he finally won the World Cup... Man, he was crying like a baby watching Beaches while listening to Adele's second album. Waterworks. Yeah?",
+        "zh": "可当他终于拿下世界杯的时候……天哪，他哭得像个边看《情比姐妹深》边听阿黛尔第二张专辑的小婴儿。泪如泉涌。是吧？",
+        "vocab": [
+          {
+            "word": "crying like a baby",
+            "ipa": "/ˈkraɪɪŋ laɪk ə ˈbeɪbi/",
+            "mean": "哭得像个孩子",
+            "audioStart": 41.08,
+            "audioEnd": 42.2
+          },
+          {
+            "word": "Waterworks",
+            "ipa": "/ˈwɔːtərwɜːrks/",
+            "mean": "眼泪，哭鼻子",
+            "audioStart": 45.0,
+            "audioEnd": 45.76
+          }
+        ],
+        "note": "Beaches 是著名催泪电影，Adele 第二张专辑《21》满是失恋歌——叠加夸张。like a 连读 /laɪkə/；World Cup 中 d 被吞 /wɜːrl kʌp/。"
+      },
+      {
+        "time": 46,
+        "end": 53,
+        "en": "What about Ronaldo? That guy's cried so much, I can only assume that's how he got them abs.",
+        "zh": "那罗纳尔多呢？那家伙哭得太多了，我只能猜他的腹肌就是这么练出来的。",
+        "vocab": [
+          {
+            "word": "assume",
+            "ipa": "/əˈsuːm/",
+            "mean": "猜想，认为",
+            "audioStart": 50.0,
+            "audioEnd": 50.44
+          },
+          {
+            "word": "abs",
+            "ipa": "/æbz/",
+            "mean": "腹肌",
+            "audioStart": 50.96,
+            "audioEnd": 52.28
+          }
+        ],
+        "note": "What about 连读并闪音化 /wʌɾəˈbaʊt/；guy's cried = guy has cried；them abs 是口语 / 南方用法，等于 those abs。"
+      },
+      {
+        "time": 52,
+        "end": 59,
+        "en": "You know, just like there's all these little crunches. Just bawling. Fella's got so many abs. He got 12 pack on him. Good Lord.",
+        "zh": "你懂的，就像一个个小卷腹动作。光顾着嚎啕大哭。那家伙腹肌多得要命，身上有十二块腹肌。我的天。",
+        "vocab": [
+          {
+            "word": "crunches",
+            "ipa": "/ˈkrʌntʃɪz/",
+            "mean": "卷腹（练腹肌的动作）",
+            "audioStart": 53.8,
+            "audioEnd": 54.44
+          },
+          {
+            "word": "bawling",
+            "ipa": "/ˈbɔːlɪŋ/",
+            "mean": "嚎啕大哭"
+          },
+          {
+            "word": "Good Lord",
+            "ipa": "/ɡʊd lɔːrd/",
+            "mean": "天哪（感叹）",
+            "audioStart": 57.12,
+            "audioEnd": 58.72
+          }
+        ],
+        "note": "there's all these 是口语里不讲单复数一致的说法；Fella's got 省了 the；12 pack on him 省了 a；Good Lord 中 d 失爆 /ɡʊ lɔːrd/。"
+      },
+      {
+        "time": 59,
+        "end": 65,
+        "en": "Maradona cried. Zidane cried. Neymar cries all the time. Yeah. It's true.",
+        "zh": "马拉多纳哭过。齐达内哭过。内马尔更是动不动就哭。是啊。千真万确。",
+        "vocab": [
+          {
+            "word": "cries all the time",
+            "ipa": "/kraɪz ɔːl ðə taɪm/",
+            "mean": "老是哭",
+            "audioStart": 62.08,
+            "audioEnd": 63.4
+          },
+          {
+            "word": "It's true",
+            "ipa": "/ɪts truː/",
+            "mean": "确实如此"
+          }
+        ],
+        "note": "排比句节奏整齐，每个 cried 都落在重音上；cries all 连读 /kraɪzɔːl/；Neymar 爱“假摔哭”是球迷梗，这里是调侃。"
+      }
+    ]
+  },
+  {
     "id": "day-10",
     "day": "Day 10",
     "title": "Can I Have Your Autograph? (书店抓小偷偶遇大明星)",
