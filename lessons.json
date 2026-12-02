@@ -1,5 +1,644 @@
 [
   {
+    "id": "day-12",
+    "day": "Day 12",
+    "title": "The Senior Intern Interview (70 岁老人面试实习生)",
+    "show": "The Intern《实习生》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:12",
+    "clipStart": 76,
+    "clipEnd": 148,
+    "videoId": "324pojjHOhI",
+    "keywords": [
+      {
+        "word": "in charge of",
+        "ipa": "/ɪn tʃɑːrdʒ əv/",
+        "meaning": "负责、主管",
+        "example": "I was in charge of overseeing the printing of the physical phone book.",
+        "audioStart": 101.2,
+        "audioEnd": 101.94,
+        "audioKind": "word"
+      },
+      {
+        "word": "overseeing",
+        "ipa": "/ˌoʊvərˈsiːɪŋ/",
+        "meaning": "监督、管理（oversee 的 -ing 形式）",
+        "example": "I was in charge of overseeing the printing of the physical phone book.",
+        "audioStart": 101.74,
+        "audioEnd": 102.46,
+        "audioKind": "word"
+      },
+      {
+        "word": "major",
+        "ipa": "/ˈmeɪdʒər/",
+        "meaning": "（大学）主修专业",
+        "example": "What was your major? Do you remember?",
+        "audioStart": 90.28,
+        "audioEnd": 90.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "take your time",
+        "ipa": "/teɪk jər taɪm/",
+        "meaning": "慢慢来、不着急",
+        "example": "this is the one to really think about, okay, and take your time.",
+        "audioStart": 127.2,
+        "audioEnd": 128.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "scratch that one",
+        "ipa": "/skrætʃ ðæt wʌn/",
+        "meaning": "划掉那个、那个不算",
+        "example": "Should we just scratch that one and just move on?",
+        "audioStart": 143.38,
+        "audioEnd": 144.1,
+        "audioKind": "word"
+      },
+      {
+        "word": "your call",
+        "ipa": "/jər kɔːl/",
+        "meaning": "由你决定、你说了算",
+        "example": "It's your call, Justin.",
+        "audioStart": 145.34,
+        "audioEnd": 145.92,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 78,
+        "tag": "缩读",
+        "title": "Where'd you go to school?",
+        "desc": "Where'd = Where did，听起来只有 /wɛrd/；Where'd you 再连读成 /wɛrdʒə/（d + y 同化成 /dʒ/）。go to 中 to 弱读成 /tə/。",
+        "tip": "听法提示：疑问词后面的 'd 多半是 did，听到 /wɛrdʒə/ 就是 where did you。"
+      },
+      {
+        "time": 83,
+        "tag": "闪音 + 冷幽默",
+        "title": "Probably not at the same time.",
+        "desc": "Probably 口语读成 /ˈprɑːbli/，中间 -bab- 被吞；not at the 里两个 t 都闪音化，连成 /nɑːɾæɾðə/。Ben 用轻描淡写的语气点出年龄差。",
+        "tip": "听法提示：两个元音之间的 t 在美式英语里像轻轻的 d，别等一个清晰的 /t/。"
+      },
+      {
+        "time": 84,
+        "tag": "数字读法",
+        "title": "Class of '65 / graduated in 2009",
+        "desc": "Class of '65 读 /klæsəv ˈsɪksti faɪv/，'65 指 1965 年；2009 读作 two thousand nine /tuː ˈθaʊzənd naɪn/。一个 1965，一个 2009，差了 44 年——这就是笑点。",
+        "tip": "听法提示：Class of + 两位数 = 某年毕业的那一届，年份前两位省略。"
+      },
+      {
+        "time": 101,
+        "tag": "连读",
+        "title": "in charge of overseeing the printing",
+        "desc": "in charge of 连成 /ɪnˈtʃɑːrdʒəv/，of 弱读只剩 /əv/；overseeing 重音在 see /ˌoʊvərˈsiːɪŋ/；printing 的 t 在美式口语中常被鼻音吞掉 /ˈprɪnɪŋ/。",
+        "tip": "听法提示：in charge of 是一个整体，听到 /tʃɑːrdʒəv/ 就知道后面跟着“负责的事”。"
+      },
+      {
+        "time": 114,
+        "tag": "口语习惯",
+        "title": "Oh, no, no, yeah, I get it.",
+        "desc": "no, no, yeah 看似矛盾，其实 no 表示“不用解释了”，yeah 表示“我懂”。I get it 连读 /aɪ ˈɡeɾɪt/，t 闪音化。",
+        "tip": "听法提示：美国人 no no yeah 连用时别纠结肯定还是否定，看最后一个词和语气。"
+      },
+      {
+        "time": 141,
+        "tag": "吞音 + 反义疑问",
+        "title": "that question just doesn't work for you, does it?",
+        "desc": "doesn't 的 t 在 work 前几乎不发音 /ˈdʌzən wɜːrk/；for 弱读成 /fər/；反义疑问 does it 连成 /ˈdʌzɪt/，语调下降，表示“我确认一下”而不是真提问。",
+        "tip": "听法提示：n't 后面紧跟辅音时 t 常被吞，靠前面的 /n/ 判断否定。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 76,
+        "end": 80,
+        "en": "Okay, good. Where'd you go to school?",
+        "zh": "好，那么，你是哪所学校毕业的？",
+        "vocab": [
+          {
+            "word": "Where'd",
+            "ipa": "/wɛrd/",
+            "mean": "= where did 的缩读",
+            "audioStart": 78.26,
+            "audioEnd": 78.86
+          },
+          {
+            "word": "school",
+            "ipa": "/skuːl/",
+            "mean": "（美式口语）大学、学校",
+            "audioStart": 78.9,
+            "audioEnd": 79.32
+          }
+        ],
+        "note": "Where'd 是 where did 的缩读，听起来只有一个音节 /wɛrd/；美国人说 go to school 常指上大学。"
+      },
+      {
+        "time": 79,
+        "end": 81,
+        "en": "I went to Northwestern.",
+        "zh": "我上的是西北大学。",
+        "vocab": [
+          {
+            "word": "Northwestern",
+            "ipa": "/ˌnɔːrθˈwestərn/",
+            "mean": "西北大学（芝加哥附近的名校）",
+            "audioStart": 80.06,
+            "audioEnd": 80.86
+          }
+        ],
+        "note": "went to 连读，to 弱读成 /tə/；Northwestern 重音落在 west。"
+      },
+      {
+        "time": 80,
+        "end": 84,
+        "en": "Hey, my brother went to Northwestern.",
+        "zh": "嘿，我哥也是西北大学的。",
+        "vocab": [
+          {
+            "word": "brother",
+            "ipa": "/ˈbrʌðər/",
+            "mean": "兄弟",
+            "audioStart": 81.94,
+            "audioEnd": 82.36
+          }
+        ],
+        "note": "年轻面试官语气兴奋，Hey 拉长上扬，表示找到共同点。"
+      },
+      {
+        "time": 83,
+        "end": 85,
+        "en": "Probably not at the same time.",
+        "zh": "大概不是同一时期吧。",
+        "vocab": [
+          {
+            "word": "Probably",
+            "ipa": "/ˈprɑːbli/",
+            "mean": "大概，可能",
+            "audioStart": 83.2,
+            "audioEnd": 83.8
+          }
+        ],
+        "note": "Probably 口语常吞掉中间音节读成 /ˈprɑːbli/；not at the 连读成 /nɑːɾæt ðə/，t 闪音化。Ben 的冷幽默。"
+      },
+      {
+        "time": 84,
+        "end": 87,
+        "en": "Probably not. He graduated in 2009.",
+        "zh": "应该不是。他是 2009 年毕业的。",
+        "vocab": [
+          {
+            "word": "graduated",
+            "ipa": "/ˈɡrædʒueɪtɪd/",
+            "mean": "毕业",
+            "audioStart": 85.58,
+            "audioEnd": 86.2
+          }
+        ],
+        "note": "2009 读作 two thousand nine 或 twenty oh nine；graduated in 连读 /ˈɡrædʒueɪɾɪdɪn/。"
+      },
+      {
+        "time": 87,
+        "end": 88,
+        "en": "Class of '65.",
+        "zh": "我是 65 届的。",
+        "vocab": [
+          {
+            "word": "Class of",
+            "ipa": "/klæs əv/",
+            "mean": "……届（毕业年份）",
+            "audioStart": 87.16,
+            "audioEnd": 87.94
+          }
+        ],
+        "note": "Class of '65 = 1965 年毕业，读作 class of sixty-five；of 弱读成 /əv/。"
+      },
+      {
+        "time": 88,
+        "end": 93,
+        "en": "Wow. What was your major? Do you remember?",
+        "zh": "哇。你学的什么专业？还记得吗？",
+        "vocab": [
+          {
+            "word": "major",
+            "ipa": "/ˈmeɪdʒər/",
+            "mean": "（大学）主修专业",
+            "audioStart": 90.28,
+            "audioEnd": 90.8
+          },
+          {
+            "word": "remember",
+            "ipa": "/rɪˈmembər/",
+            "mean": "记得",
+            "audioStart": 91.78,
+            "audioEnd": 92.3
+          }
+        ],
+        "note": "What was your 连读成 /wʌɾwəzjər/，was 和 your 都弱读；Do you remember? 是无心之失的冒犯——暗示他年纪太大记不清。"
+      },
+      {
+        "time": 94,
+        "end": 98,
+        "en": "And after Northwestern, you went on to...",
+        "zh": "那西北大学毕业以后，你接着去了……",
+        "vocab": [
+          {
+            "word": "went on to",
+            "ipa": "/went ɑːn tuː/",
+            "mean": "接着去做……",
+            "audioStart": 95.98,
+            "audioEnd": 97.08
+          }
+        ],
+        "note": "went on to 连读成 /wenɑːntə/；句子故意不说完，等对方接话，语调平而拖长。"
+      },
+      {
+        "time": 96,
+        "end": 99,
+        "en": "I went to work for Dex One.",
+        "zh": "我去了 Dex One 公司工作。",
+        "vocab": [
+          {
+            "word": "work for",
+            "ipa": "/wɜːrk fər/",
+            "mean": "为……工作，受雇于",
+            "audioStart": 97.34,
+            "audioEnd": 97.88
+          }
+        ],
+        "note": "work for 中 for 弱读成 /fər/；Dex One 是美国电话黄页公司。"
+      },
+      {
+        "time": 98,
+        "end": 101,
+        "en": "Okay, and they made...",
+        "zh": "好的，他们是做……",
+        "vocab": [
+          {
+            "word": "made",
+            "ipa": "/meɪd/",
+            "mean": "制造，生产",
+            "audioStart": 99.46,
+            "audioEnd": 100.32
+          }
+        ],
+        "note": "又是一个没说完的句子，等 Ben 补充；and they 连读，and 弱读成 /ən/。"
+      },
+      {
+        "time": 100,
+        "end": 105,
+        "en": "Phone books. I was in charge of overseeing the printing of the physical phone book.",
+        "zh": "电话黄页。我负责监督纸质电话簿的印刷。",
+        "vocab": [
+          {
+            "word": "in charge of",
+            "ipa": "/ɪn tʃɑːrdʒ əv/",
+            "mean": "负责",
+            "audioStart": 101.2,
+            "audioEnd": 101.94
+          },
+          {
+            "word": "overseeing",
+            "ipa": "/ˌoʊvərˈsiːɪŋ/",
+            "mean": "监督，管理",
+            "audioStart": 101.74,
+            "audioEnd": 102.46
+          },
+          {
+            "word": "physical",
+            "ipa": "/ˈfɪzɪkəl/",
+            "mean": "实体的，纸质的",
+            "audioStart": 103.16,
+            "audioEnd": 103.7
+          }
+        ],
+        "note": "in charge of 连读 /ɪnˈtʃɑːrdʒəv/；physical 在这里强调“实体的”，因为现在大家都上网查。"
+      },
+      {
+        "time": 103,
+        "end": 108,
+        "en": "I did that for over 20 years, and before that, I was a VP of sales and advertising.",
+        "zh": "我干了二十多年，在那之前，我是销售和广告副总裁。",
+        "vocab": [
+          {
+            "word": "VP",
+            "ipa": "/ˌviː ˈpiː/",
+            "mean": "副总裁（vice president）",
+            "audioStart": 106.3,
+            "audioEnd": 106.76
+          },
+          {
+            "word": "advertising",
+            "ipa": "/ˈædvərtaɪzɪŋ/",
+            "mean": "广告",
+            "audioStart": 107.12,
+            "audioEnd": 107.74
+          }
+        ],
+        "note": "for over 连读 /fərˈoʊvər/；VP 逐字母读 /viː piː/；sales and 连读 /seɪlzən/。"
+      },
+      {
+        "time": 107,
+        "end": 110,
+        "en": "So, do they still make phone books?",
+        "zh": "那他们现在还印电话簿吗？",
+        "vocab": [
+          {
+            "word": "still",
+            "ipa": "/stɪl/",
+            "mean": "仍然",
+            "audioStart": 108.82,
+            "audioEnd": 109.22
+          }
+        ],
+        "note": "do they 快读成 /dəðeɪ/；still 加重，带着真心的好奇。"
+      },
+      {
+        "time": 110,
+        "end": 113,
+        "en": "I mean, doesn't everyone just Google numbers?",
+        "zh": "我是说，现在大家不都直接谷歌查号码吗？",
+        "vocab": [
+          {
+            "word": "I mean",
+            "ipa": "/aɪ miːn/",
+            "mean": "我是说（补充解释）",
+            "audioStart": 110.04,
+            "audioEnd": 110.76
+          },
+          {
+            "word": "Google",
+            "ipa": "/ˈɡuːɡəl/",
+            "mean": "用谷歌搜索（作动词）",
+            "audioStart": 111.4,
+            "audioEnd": 111.88
+          }
+        ],
+        "note": "I mean 是口头禅，用来补充说明；doesn't everyone 连读 /dʌzənˈevriwʌn/，t 几乎吞掉。"
+      },
+      {
+        "time": 112,
+        "end": 115,
+        "en": "I believe they do, but before Google, that was how you got it.",
+        "zh": "我想还印吧，不过在有谷歌之前，大家就是这么查号码的。",
+        "vocab": [
+          {
+            "word": "I believe",
+            "ipa": "/aɪ bɪˈliːv/",
+            "mean": "我认为",
+            "audioStart": 112.04,
+            "audioEnd": 112.82
+          },
+          {
+            "word": "got it",
+            "ipa": "/ɡɑːt ɪt/",
+            "mean": "得到（号码）",
+            "audioStart": 114.2,
+            "audioEnd": 114.6
+          }
+        ],
+        "note": "they do 中 do 是助动词替代 make phone books；got it 连读成 /ɡɑːɾɪt/，t 闪音化。"
+      },
+      {
+        "time": 114,
+        "end": 117,
+        "en": "Oh, no, no, yeah, I get it.",
+        "zh": "哦，不不，对，我明白。",
+        "vocab": [
+          {
+            "word": "I get it",
+            "ipa": "/aɪ ɡet ɪt/",
+            "mean": "我明白了",
+            "audioStart": 115.26,
+            "audioEnd": 116.38
+          }
+        ],
+        "note": "no, no, yeah 这种“否定+肯定”连用是美式口语：no 表示“不用解释了”，yeah 表示“我懂”；get it 连读 /ɡeɾɪt/。"
+      },
+      {
+        "time": 116,
+        "end": 119,
+        "en": "So 40 years at the phone book company, that is amazing.",
+        "zh": "所以在电话簿公司干了 40 年，真了不起。",
+        "vocab": [
+          {
+            "word": "amazing",
+            "ipa": "/əˈmeɪzɪŋ/",
+            "mean": "了不起的，惊人的",
+            "audioStart": 118.34,
+            "audioEnd": 118.9
+          }
+        ],
+        "note": "40 读作 forty /ˈfɔːrɾi/，t 闪音化；that is 没有缩读，是为了强调。"
+      },
+      {
+        "time": 118,
+        "end": 120,
+        "en": "Seriously.",
+        "zh": "真的。",
+        "vocab": [
+          {
+            "word": "Seriously",
+            "ipa": "/ˈsɪriəsli/",
+            "mean": "真的，说真的",
+            "audioStart": 118.9,
+            "audioEnd": 119.42
+          }
+        ],
+        "note": "Seriously 单独成句，表示“我是认真的”，语调下降。"
+      },
+      {
+        "time": 120,
+        "end": 125,
+        "en": "Okay, Benjamin, now I'm gonna ask you one of our more telling questions for all of our interns,",
+        "zh": "好，本杰明，现在我要问你一个我们问所有实习生的、很能说明问题的问题，",
+        "vocab": [
+          {
+            "word": "gonna",
+            "ipa": "/ˈɡʌnə/",
+            "mean": "= going to",
+            "audioStart": 122.04,
+            "audioEnd": 122.32
+          },
+          {
+            "word": "telling",
+            "ipa": "/ˈtelɪŋ/",
+            "mean": "能说明问题的，有启示性的",
+            "audioStart": 123.0,
+            "audioEnd": 123.42
+          }
+        ],
+        "note": "I'm gonna 快读成 /aɪmənə/；one of our 连读 /wʌnəvaʊər/；telling 在这里是形容词，不是“告诉”。"
+      },
+      {
+        "time": 124,
+        "end": 129,
+        "en": "so I want you to, like, this is the one to really think about, okay, and take your time.",
+        "zh": "所以我希望你，就是，这个问题你要好好想想，好吗，慢慢来。",
+        "vocab": [
+          {
+            "word": "take your time",
+            "ipa": "/teɪk jər taɪm/",
+            "mean": "慢慢来，别着急",
+            "audioStart": 127.2,
+            "audioEnd": 128.4
+          },
+          {
+            "word": "think about",
+            "ipa": "/θɪŋk əˈbaʊt/",
+            "mean": "思考，考虑",
+            "audioStart": 126.14,
+            "audioEnd": 126.88
+          }
+        ],
+        "note": "like 是填充词，句子中途改口很常见；want you to 连读成 /wɑːnʧə tə/；take your 中 your 弱读成 /jər/。"
+      },
+      {
+        "time": 129,
+        "end": 131,
+        "en": "Where do you see yourself in 10 years?",
+        "zh": "你觉得十年后的自己会是什么样？",
+        "vocab": [
+          {
+            "word": "see yourself",
+            "ipa": "/siː jərˈself/",
+            "mean": "设想自己（的将来）",
+            "audioStart": 129.5,
+            "audioEnd": 130.02
+          }
+        ],
+        "note": "经典面试题；Where do you 快读成 /wɛrdəjə/，重音在 see 和 ten years。"
+      },
+      {
+        "time": 132,
+        "end": 134,
+        "en": "When I'm 80?",
+        "zh": "等我 80 岁的时候？",
+        "vocab": [
+          {
+            "word": "When I'm",
+            "ipa": "/wen aɪm/",
+            "mean": "当我……时",
+            "audioStart": 132.48,
+            "audioEnd": 133.22
+          }
+        ],
+        "note": "When I'm 连读 /wenaɪm/；Ben 一句反问点出笑点：他已经 70 岁了。"
+      },
+      {
+        "time": 134,
+        "end": 137,
+        "en": "Yeah, sure, yeah, whatever.",
+        "zh": "对，当然，嗯，随便吧。",
+        "vocab": [
+          {
+            "word": "whatever",
+            "ipa": "/wʌtˈevər/",
+            "mean": "随便，无所谓",
+            "audioStart": 136.26,
+            "audioEnd": 136.72
+          }
+        ],
+        "note": "面试官没反应过来，随口应付；whatever 的 t 闪音化 /wʌˈɾevər/。"
+      },
+      {
+        "time": 138,
+        "end": 141,
+        "en": "Wait, did not realize you were 70.",
+        "zh": "等等，我没意识到你都 70 了。",
+        "vocab": [
+          {
+            "word": "realize",
+            "ipa": "/ˈriːəlaɪz/",
+            "mean": "意识到",
+            "audioStart": 139.66,
+            "audioEnd": 140.1
+          }
+        ],
+        "note": "省略了主语 I（(I) did not realize）；you were 弱读成 /jəwər/；70 读 seventy /ˈsevənɾi/。"
+      },
+      {
+        "time": 140,
+        "end": 144,
+        "en": "That's, uh, that question just doesn't work for you, does it?",
+        "zh": "那个，呃，这个问题对你不太适用，是吧？",
+        "vocab": [
+          {
+            "word": "work for",
+            "ipa": "/wɜːrk fər/",
+            "mean": "对……适用",
+            "audioStart": 142.46,
+            "audioEnd": 142.92
+          },
+          {
+            "word": "does it",
+            "ipa": "/dʌz ɪt/",
+            "mean": "是吧（反义疑问）",
+            "audioStart": 142.86,
+            "audioEnd": 143.26
+          }
+        ],
+        "note": "uh 是犹豫填充音；doesn't work 中 t 几乎吞掉 /dʌzən wɜːrk/；反义疑问 does it 连读 /dʌzɪt/，语调下降表示确认。"
+      },
+      {
+        "time": 143,
+        "end": 145,
+        "en": "Should we just scratch that one and just move on?",
+        "zh": "我们要不要直接划掉这题，接着往下？",
+        "vocab": [
+          {
+            "word": "scratch",
+            "ipa": "/skrætʃ/",
+            "mean": "划掉，取消",
+            "audioStart": 143.38,
+            "audioEnd": 143.8
+          },
+          {
+            "word": "move on",
+            "ipa": "/muːv ɑːn/",
+            "mean": "继续，往下进行",
+            "audioStart": 144.18,
+            "audioEnd": 144.92
+          }
+        ],
+        "note": "scratch that 是口语“划掉、不算”；move on 连读 /muːvɑːn/；Should we 快读成 /ʃədwi/。"
+      },
+      {
+        "time": 144,
+        "end": 147,
+        "en": "It's your call, Justin.",
+        "zh": "你说了算，贾斯汀。",
+        "vocab": [
+          {
+            "word": "your call",
+            "ipa": "/jər kɔːl/",
+            "mean": "你决定，你说了算",
+            "audioStart": 145.34,
+            "audioEnd": 145.92
+          }
+        ],
+        "note": "It's your call 是地道表达“由你决定”；your 弱读成 /jər/。"
+      },
+      {
+        "time": 146,
+        "end": 148,
+        "en": "Okay, that one's gone.",
+        "zh": "好，这题不要了。",
+        "vocab": [
+          {
+            "word": "gone",
+            "ipa": "/ɡɔːn/",
+            "mean": "没了，去掉了",
+            "audioStart": 146.82,
+            "audioEnd": 147.16
+          }
+        ],
+        "note": "that one's = that one is；one's gone 连读 /wʌnzɡɔːn/。"
+      }
+    ]
+  },
+  {
     "id": "day-11",
     "day": "Day 11",
     "title": "There Is Crying in Football (教练鼓励球员：哭出来没关系)",
