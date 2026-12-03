@@ -1,5 +1,567 @@
 [
   {
+    "id": "day-13",
+    "day": "Day 13",
+    "title": "Do Not Expect a Party (别指望有订婚派对)",
+    "show": "Superstore《百货战线》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:08",
+    "clipStart": 0,
+    "clipEnd": 68,
+    "videoId": "pqmNreq95ho",
+    "keywords": [
+      {
+        "word": "throwing",
+        "ipa": "/ˈθroʊɪŋ/",
+        "meaning": "throw a party：举办派对",
+        "example": "Dina, are you throwing an engagement party?",
+        "audioStart": 15.28,
+        "audioEnd": 15.92,
+        "audioKind": "word"
+      },
+      {
+        "word": "maid of honor",
+        "ipa": "/ˌmeɪd əv ˈɑːnər/",
+        "meaning": "首席伴娘",
+        "example": "Dina's your maid of honor?",
+        "audioStart": 7.84,
+        "audioEnd": 8.56,
+        "audioKind": "word"
+      },
+      {
+        "word": "expect",
+        "ipa": "/ɪkˈspekt/",
+        "meaning": "期待、指望",
+        "example": "I'm telling you, do not expect a party.",
+        "audioStart": 28.6,
+        "audioEnd": 29.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "whatever you say",
+        "ipa": "/wʌtˈevər ju seɪ/",
+        "meaning": "随你怎么说（敷衍地同意）",
+        "example": "Okay, whatever you say.",
+        "audioStart": 50.24,
+        "audioEnd": 52.08,
+        "audioKind": "word"
+      },
+      {
+        "word": "textbook",
+        "ipa": "/ˈtekstbʊk/",
+        "meaning": "（形容词）典型的、教科书式的",
+        "example": "Well, that's textbook psychosis.",
+        "audioStart": 57.28,
+        "audioEnd": 57.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "extra",
+        "ipa": "/ˈekstrə/",
+        "meaning": "额外的",
+        "example": "It's just one extra thing.",
+        "audioStart": 66.4,
+        "audioEnd": 66.96,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 4,
+        "tag": "省略 + 连读",
+        "title": "Thought Dina was throwing me a little...",
+        "desc": "句首省略主语 I，口语非常常见；throwing me a 连成 /ˈθroʊɪŋmiə/，a 弱化成 /ə/；as, like, a 里的 like 是口头禅填充词。",
+        "tip": "听法提示：句子开头直接是动词过去式时，脑补一个 I。"
+      },
+      {
+        "time": 18,
+        "tag": "闪音 + 吞音",
+        "title": "not a maid-of-honor duty",
+        "desc": "not a 连读闪音化 /nɑːɾə/；maid of honor 中 of 只剩 /ə/，整体 /meɪdəˈvɑːnər/；duty 美式读 /ˈduːɾi/，t 像轻 d。",
+        "tip": "听法提示：maid of honor 听起来像三个音节 made-a-vonner，记住整体发音。"
+      },
+      {
+        "time": 25,
+        "tag": "强调语气",
+        "title": "I do not want that. Do not expect a party.",
+        "desc": "Dina 故意不用 don't，而是 do not，每个词都重读，表示坚决；expect a 连读 /ɪkˈspektə/。",
+        "tip": "听法提示：母语者不用缩写时往往是在加重语气，注意 not 上的重音。"
+      },
+      {
+        "time": 49,
+        "tag": "口语习惯",
+        "title": "Okay, whatever you say.",
+        "desc": "whatever 的 t 闪音化 /wʌˈɾevər/；这句话字面是“你说什么都对”，实际是敷衍——Sandra 仍然认定有惊喜派对。",
+        "tip": "听法提示：whatever you say 的语调轻快上扬时，通常是“我才不信”。"
+      },
+      {
+        "time": 54,
+        "tag": "句型 + 连读",
+        "title": "the more you deny..., the more she's going to think...",
+        "desc": "the more..., the more... = 越……越……；there's a party 连成 /ðerzəˈpɑːrɾi/，party 的 t 闪音化；actually 快读成 /ˈækʃli/。",
+        "tip": "听法提示：听到第一个 the more 就预期后面还有一个 the more。"
+      },
+      {
+        "time": 58,
+        "tag": "同化 + 弱读",
+        "title": "Why don't you just throw her one?",
+        "desc": "don't you 中 t + y 同化成 /tʃ/：/doʊntʃə/；her 在句中弱读且 h 脱落，throw her 听起来像 /θroʊər/；just 的 t 吞掉。",
+        "tip": "听法提示：Why don't you 开头的句子是建议，不是真的问“为什么”。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 3,
+        "en": "Oh, you guys. You got me a cake?",
+        "zh": "哦，你们太好了。你们给我买了蛋糕？",
+        "vocab": [
+          {
+            "word": "you guys",
+            "ipa": "/ju ɡaɪz/",
+            "mean": "你们（口语称呼一群人）",
+            "audioStart": 0.2,
+            "audioEnd": 1.36
+          },
+          {
+            "word": "cake",
+            "ipa": "/keɪk/",
+            "mean": "蛋糕",
+            "audioStart": 1.64,
+            "audioEnd": 2.64
+          }
+        ],
+        "note": "you guys 是美式口语里对一群人的称呼，不分男女；got me a 连读成 /ɡɑːɾmiə/，t 闪音化。"
+      },
+      {
+        "time": 2,
+        "end": 5,
+        "en": "No, those are yesterday's donuts.",
+        "zh": "不是，那是昨天剩下的甜甜圈。",
+        "vocab": [
+          {
+            "word": "donuts",
+            "ipa": "/ˈdoʊnʌts/",
+            "mean": "甜甜圈",
+            "audioStart": 3.72,
+            "audioEnd": 4.52
+          }
+        ],
+        "note": "those are 连读 /ðoʊzɑːr/；语气平淡，一句话泼冷水。"
+      },
+      {
+        "time": 4,
+        "end": 10,
+        "en": "Thought Dina was throwing me a little engagement party, as, like, a maid-of-honor thing.",
+        "zh": "我还以为 Dina 要给我办个小小的订婚派对，就当是伴娘该做的事。",
+        "vocab": [
+          {
+            "word": "throwing",
+            "ipa": "/ˈθroʊɪŋ/",
+            "mean": "举办（派对）",
+            "audioStart": 5.52,
+            "audioEnd": 5.96
+          },
+          {
+            "word": "engagement party",
+            "ipa": "/ɪnˈɡeɪdʒmənt ˌpɑːrti/",
+            "mean": "订婚派对",
+            "audioStart": 6.08,
+            "audioEnd": 7.28
+          },
+          {
+            "word": "maid of honor",
+            "ipa": "/ˌmeɪd əv ˈɑːnər/",
+            "mean": "首席伴娘",
+            "audioStart": 7.84,
+            "audioEnd": 8.56
+          }
+        ],
+        "note": "句首省略了 I，口语常见；throw a party = 办派对；maid of honor 连读成 /meɪdəˈvɑːnər/，of 只剩 /ə/。"
+      },
+      {
+        "time": 9,
+        "end": 12,
+        "en": "Dina's your maid of honor?",
+        "zh": "Dina 是你的伴娘？",
+        "vocab": [
+          {
+            "word": "maid of honor",
+            "ipa": "/ˌmeɪd əv ˈɑːnər/",
+            "mean": "首席伴娘",
+            "audioStart": 7.84,
+            "audioEnd": 8.56
+          }
+        ],
+        "note": "Dina's = Dina is；陈述句语序 + 升调表示惊讶的提问。"
+      },
+      {
+        "time": 11,
+        "end": 15,
+        "en": "Who else is she going to ask? The old lady who spits at her on the bus?",
+        "zh": "不然她还能找谁？公交车上冲她吐口水的那个老太太吗？",
+        "vocab": [
+          {
+            "word": "who else",
+            "ipa": "/huː els/",
+            "mean": "还有谁",
+            "audioStart": 11.28,
+            "audioEnd": 11.76
+          },
+          {
+            "word": "spits",
+            "ipa": "/spɪts/",
+            "mean": "吐口水",
+            "audioStart": 13.12,
+            "audioEnd": 13.68
+          }
+        ],
+        "note": "going to 在这里没缩成 gonna，但 to 弱读 /tə/；第二句是讽刺的反问，语调上扬。"
+      },
+      {
+        "time": 14,
+        "end": 18,
+        "en": "Dina, are you throwing an engagement party?",
+        "zh": "Dina，你要办订婚派对吗？",
+        "vocab": [
+          {
+            "word": "throwing",
+            "ipa": "/ˈθroʊɪŋ/",
+            "mean": "举办",
+            "audioStart": 15.28,
+            "audioEnd": 15.92
+          },
+          {
+            "word": "engagement",
+            "ipa": "/ɪnˈɡeɪdʒmənt/",
+            "mean": "订婚",
+            "audioStart": 15.84,
+            "audioEnd": 16.52
+          }
+        ],
+        "note": "throwing an 连读 /ˈθroʊɪŋən/；an engagement 连读 /ənɪnˈɡeɪdʒ/。"
+      },
+      {
+        "time": 17,
+        "end": 19,
+        "en": "I have an outfit.",
+        "zh": "我连衣服都准备好了。",
+        "vocab": [
+          {
+            "word": "outfit",
+            "ipa": "/ˈaʊtfɪt/",
+            "mean": "一套服装",
+            "audioStart": 17.68,
+            "audioEnd": 18.36
+          }
+        ],
+        "note": "have an outfit 连成一串 /hævənˈaʊtfɪt/，outfit 末尾 t 几乎不爆破。"
+      },
+      {
+        "time": 18,
+        "end": 23,
+        "en": "Absolutely not. Engagement party is not a maid-of-honor duty. I printed a list from the internet.",
+        "zh": "绝对没有。订婚派对不是伴娘的职责。我从网上打印了一份清单。",
+        "vocab": [
+          {
+            "word": "Absolutely",
+            "ipa": "/ˌæbsəˈluːtli/",
+            "mean": "绝对地",
+            "audioStart": 18.16,
+            "audioEnd": 18.76
+          },
+          {
+            "word": "duty",
+            "ipa": "/ˈduːɾi/",
+            "mean": "职责、义务",
+            "audioStart": 20.88,
+            "audioEnd": 21.64
+          },
+          {
+            "word": "printed",
+            "ipa": "/ˈprɪnɪd/",
+            "mean": "打印",
+            "audioStart": 21.52,
+            "audioEnd": 22.0
+          }
+        ],
+        "note": "Absolutely 重音在 lute；duty 的 t 闪音化成 /ˈduːɾi/；printed 的 t 被 n 吞掉，像 /ˈprɪnɪd/。"
+      },
+      {
+        "time": 22,
+        "end": 26,
+        "en": "Or maybe you just want the party to be a surprise.",
+        "zh": "或者你只是想让派对成为一个惊喜。",
+        "vocab": [
+          {
+            "word": "surprise",
+            "ipa": "/sərˈpraɪz/",
+            "mean": "惊喜",
+            "audioStart": 24.76,
+            "audioEnd": 25.96
+          }
+        ],
+        "note": "want the 中 t 不爆破；to be a 连读 /təbiə/，surprise 第一个音节弱读 /sər/。"
+      },
+      {
+        "time": 25,
+        "end": 30,
+        "en": "No, I do not want that. I'm telling you, do not expect a party.",
+        "zh": "不，我不想要那样。我告诉你，别指望有派对。",
+        "vocab": [
+          {
+            "word": "expect",
+            "ipa": "/ɪkˈspekt/",
+            "mean": "期待、指望",
+            "audioStart": 28.6,
+            "audioEnd": 29.24
+          }
+        ],
+        "note": "do not 不缩写成 don't，是刻意加重语气；expect a 连读 /ɪkˈspektə/。"
+      },
+      {
+        "time": 29,
+        "end": 33,
+        "en": "Right. I won't expect a party.",
+        "zh": "好的，我不会指望有派对的。",
+        "vocab": [
+          {
+            "word": "won't",
+            "ipa": "/woʊnt/",
+            "mean": "= will not",
+            "audioStart": 30.6,
+            "audioEnd": 31.24
+          }
+        ],
+        "note": "Right 拖长、带会心的语调——她嘴上答应，心里认定有惊喜派对；won't 与 want 注意区分元音 /oʊ/。"
+      },
+      {
+        "time": 32,
+        "end": 35,
+        "en": "That's what I just said, Sandra.",
+        "zh": "我刚才就是这么说的，Sandra。",
+        "vocab": [
+          {
+            "word": "just said",
+            "ipa": "/dʒʌst sed/",
+            "mean": "刚刚说过",
+            "audioStart": 32.92,
+            "audioEnd": 33.76
+          }
+        ],
+        "note": "That's what 连读，what 的 t 在 I 前闪音化 /wʌɾaɪ/；just said 中 just 的 t 吞掉 /dʒʌs sed/。"
+      },
+      {
+        "time": 35,
+        "end": 38,
+        "en": "Good luck, Jerry.",
+        "zh": "祝你好运，Jerry。",
+        "vocab": [
+          {
+            "word": "Good luck",
+            "ipa": "/ɡʊd lʌk/",
+            "mean": "祝好运",
+            "audioStart": 35.8,
+            "audioEnd": 36.4
+          }
+        ],
+        "note": "Good 的 d 在 luck 前不爆破，听起来像 /ɡʊ lʌk/。"
+      },
+      {
+        "time": 37,
+        "end": 44,
+        "en": "So, do you need me to stay out of any particular area while you set up something special?",
+        "zh": "那么，你布置特别的东西的时候，需要我避开哪个区域吗？",
+        "vocab": [
+          {
+            "word": "stay out of",
+            "ipa": "/steɪ aʊt əv/",
+            "mean": "避开、不进入",
+            "audioStart": 39.44,
+            "audioEnd": 40.12
+          },
+          {
+            "word": "particular",
+            "ipa": "/pərˈtɪkjələr/",
+            "mean": "特定的",
+            "audioStart": 40.12,
+            "audioEnd": 40.84
+          },
+          {
+            "word": "set up",
+            "ipa": "/set ʌp/",
+            "mean": "布置、准备",
+            "audioStart": 42.2,
+            "audioEnd": 42.76
+          }
+        ],
+        "note": "stay out of 连读 /steɪˈaʊɾəv/；set up 连成 /seɾʌp/，t 闪音化。"
+      },
+      {
+        "time": 43,
+        "end": 49,
+        "en": "Sandra, again, I'm not throwing you an engagement party. Not today, not ever.",
+        "zh": "Sandra，我再说一遍，我不会给你办订婚派对。今天不会，永远都不会。",
+        "vocab": [
+          {
+            "word": "again",
+            "ipa": "/əˈɡen/",
+            "mean": "再一次",
+            "audioStart": 44.2,
+            "audioEnd": 44.92
+          },
+          {
+            "word": "not ever",
+            "ipa": "/nɑːt ˈevər/",
+            "mean": "永远不",
+            "audioStart": 47.12,
+            "audioEnd": 48.8
+          }
+        ],
+        "note": "not today, not ever 是排比强调，两个 not 都重读；not ever 连读 /nɑːˈɾevər/。"
+      },
+      {
+        "time": 49,
+        "end": 53,
+        "en": "Okay, whatever you say.",
+        "zh": "好好好，你说什么就是什么。",
+        "vocab": [
+          {
+            "word": "whatever you say",
+            "ipa": "/wʌtˈevər ju seɪ/",
+            "mean": "随你怎么说（敷衍）",
+            "audioStart": 50.24,
+            "audioEnd": 52.08
+          }
+        ],
+        "note": "whatever you say 是敷衍的同意，潜台词“我才不信”；whatever 的 t 闪音化 /wʌˈɾevər/。"
+      },
+      {
+        "time": 52,
+        "end": 58,
+        "en": "You know, the more you deny that there's a party, the more she's going to think it's actually happening.",
+        "zh": "你知道吗，你越否认有派对，她就越会觉得真的有。",
+        "vocab": [
+          {
+            "word": "deny",
+            "ipa": "/dɪˈnaɪ/",
+            "mean": "否认",
+            "audioStart": 54.04,
+            "audioEnd": 54.64
+          },
+          {
+            "word": "the more",
+            "ipa": "/ðə mɔːr/",
+            "mean": "越……越……",
+            "audioStart": 53.52,
+            "audioEnd": 54.12
+          },
+          {
+            "word": "actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "真的、实际上",
+            "audioStart": 56.08,
+            "audioEnd": 56.64
+          }
+        ],
+        "note": "the more..., the more... 是“越……越……”句型；there's a 连读 /ðerzə/；actually 口语常读成 /ˈækʃli/。"
+      },
+      {
+        "time": 57,
+        "end": 59,
+        "en": "Well, that's textbook psychosis.",
+        "zh": "哼，那是教科书级别的精神病。",
+        "vocab": [
+          {
+            "word": "textbook",
+            "ipa": "/ˈtekstbʊk/",
+            "mean": "典型的、教科书式的",
+            "audioStart": 57.28,
+            "audioEnd": 57.84
+          },
+          {
+            "word": "psychosis",
+            "ipa": "/saɪˈkoʊsɪs/",
+            "mean": "精神病",
+            "audioStart": 57.64,
+            "audioEnd": 58.48
+          }
+        ],
+        "note": "psychosis 的 p 不发音，读 /saɪˈkoʊsɪs/；textbook 当形容词用 = 典型的。"
+      },
+      {
+        "time": 58,
+        "end": 60,
+        "en": "Why don't you just throw her one?",
+        "zh": "你干嘛不干脆给她办一个？",
+        "vocab": [
+          {
+            "word": "Why don't you",
+            "ipa": "/waɪ doʊntʃə/",
+            "mean": "你为什么不……（建议）",
+            "audioStart": 58.28,
+            "audioEnd": 58.76
+          },
+          {
+            "word": "throw her one",
+            "ipa": "/θroʊ ər wʌn/",
+            "mean": "给她办一个",
+            "audioStart": 58.72,
+            "audioEnd": 59.56
+          }
+        ],
+        "note": "don't you 同化成 /doʊntʃə/；her 弱读，h 脱落，throw her 听起来像 /θroʊər/。"
+      },
+      {
+        "time": 59,
+        "end": 66,
+        "en": "Look, I know you like to be everyone's dream girl, but that's not how I live my life. And an engagement party is clearly not on my list of duties.",
+        "zh": "听着，我知道你喜欢当人见人爱的完美女孩，但我不是那样过日子的。而且订婚派对显然不在我的职责清单上。",
+        "vocab": [
+          {
+            "word": "dream girl",
+            "ipa": "/ˈdriːm ɡɜːrl/",
+            "mean": "梦中女孩、讨所有人喜欢的人",
+            "audioStart": 61.16,
+            "audioEnd": 62.08
+          },
+          {
+            "word": "clearly",
+            "ipa": "/ˈklɪrli/",
+            "mean": "显然",
+            "audioStart": 64.04,
+            "audioEnd": 64.92
+          },
+          {
+            "word": "list of duties",
+            "ipa": "/lɪst əv ˈduːɾiz/",
+            "mean": "职责清单",
+            "audioStart": 65.12,
+            "audioEnd": 65.96
+          }
+        ],
+        "note": "that's not how I live my life 中 not 重读；list of 连读 /lɪstəv/，duties 的 t 闪音化 /ˈduːɾiz/。"
+      },
+      {
+        "time": 65,
+        "end": 68,
+        "en": "It's just one extra thing.",
+        "zh": "就多做一件事而已。",
+        "vocab": [
+          {
+            "word": "extra",
+            "ipa": "/ˈekstrə/",
+            "mean": "额外的",
+            "audioStart": 66.4,
+            "audioEnd": 66.96
+          }
+        ],
+        "note": "It's just 中 t 吞掉 /ɪts dʒʌs/；one extra 连读 /wʌˈnekstrə/。"
+      }
+    ]
+  },
+  {
     "id": "day-12",
     "day": "Day 12",
     "title": "The Senior Intern Interview (70 岁老人面试实习生)",
