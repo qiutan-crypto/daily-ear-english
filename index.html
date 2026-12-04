@@ -341,6 +341,27 @@
     #loop-stop-btn { position: fixed; right: 24px; bottom: 24px; z-index: 45; padding: 10px 16px; font-size: 13px; box-shadow: 0 6px 20px rgba(0,0,0,.45); background: var(--surface); border-color: var(--accent); color: var(--accent); }
     .t-loop { background: var(--accent-soft); color: var(--accent); border: 1px solid transparent; border-radius: 8px; padding: 4px 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .t-loop.speaking { border-color: var(--accent); animation: kwPulse 1s ease-in-out infinite; }
+    /* 整张句卡 / 盲听区 = 大按钮：点一下循环，再点停止（开车时不用找小按钮） */
+    .t-card[data-loop] { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+    .t-card[data-loop]:active { transform: scale(0.99); }
+    .t-card.speaking { border-color: var(--accent); border-width: 2px; background: linear-gradient(180deg, rgba(56,189,248,.16), #0f172a); box-shadow: 0 0 0 3px rgba(56,189,248,.18); }
+    .t-loop-pill { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--text-muted); background: var(--surface); border: 1px dashed var(--border); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+    .t-loop-pill .on { display: none; }
+    .t-loop-pill.speaking { color: #0f172a; background: var(--accent); border: 1px solid var(--accent); animation: kwPulse 1s ease-in-out infinite; }
+    .t-loop-pill.speaking .on { display: inline; }
+    .t-loop-pill.speaking .off { display: none; }
+    .blind-curtain { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+    .blind-curtain.speaking { box-shadow: inset 0 0 0 3px var(--accent); }
+    .blind-curtain.speaking .pulse-ring { animation: kwPulse 1s ease-in-out infinite; }
+    .big-loop-card { display: flex; align-items: center; gap: 14px; width: 100%; margin: 12px 0 16px; padding: 22px 18px; border-radius: 14px; border: 2px dashed var(--accent); background: var(--accent-soft); color: var(--text); cursor: pointer; text-align: left; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; font-family: inherit; }
+    .big-loop-card .ic { font-size: 34px; line-height: 1; }
+    .big-loop-card .tt { font-size: 18px; font-weight: 700; }
+    .big-loop-card .sub { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+    .big-loop-card .on { display: none; }
+    .big-loop-card.speaking { border-style: solid; background: linear-gradient(180deg, rgba(56,189,248,.25), rgba(56,189,248,.08)); box-shadow: 0 0 0 3px rgba(56,189,248,.2); }
+    .big-loop-card.speaking .on { display: block; }
+    .big-loop-card.speaking .off { display: none; }
+    .big-loop-card.speaking .ic { animation: kwPulse 1s ease-in-out infinite; }
     .t-vocab-chip[data-loop] { cursor: pointer; transition: border-color .15s, box-shadow .15s; -webkit-tap-highlight-color: transparent; }
     .t-vocab-chip[data-loop]:hover { border-color: var(--accent); }
     .t-vocab-chip.speaking { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
@@ -621,7 +642,7 @@
       .kw-card { padding: 14px 14px 12px; }
       .kw-word { font-size: 17px; }
       .kw-toolbar { font-size: 12px; }
-      #loop-stop-btn { right: 14px; bottom: calc(76px + env(safe-area-inset-bottom)); }
+      #loop-stop-btn { right: 12px; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 20px; font-size: 15px; border-radius: 14px; }
       .speed-btn { min-height: 38px; }
 
       /* 防止 iOS 点击输入框时页面自动放大 */
@@ -675,7 +696,7 @@
 
         <div class="player-wrapper">
           <div id="yt-player"></div>
-          <div class="blind-curtain" id="blind-curtain">
+          <div class="blind-curtain" id="blind-curtain" data-loop="clip" onclick="curtainTap(event)">
             <div class="pulse-ring" id="pulse-ring">🎧</div>
             <h3 id="curtain-title">盲听模式已开启</h3>
             <p style="font-size: 13px; color: var(--text-muted); max-width: 390px;">
@@ -687,7 +708,7 @@
               <input type="range" id="seek-slider" min="0" max="100" value="0" oninput="onSeekSlider(this.value)" />
               <span id="time-total">01:00</span>
             </div>
-            <button class="btn btn-primary" id="curtain-play-btn" onclick="playPauseVideo()">▶ 开始 1 分钟盲听</button>
+            <button class="btn btn-primary" id="curtain-play-btn">🔁 点这里循环盲听整段</button>
           </div>
         </div>
 
@@ -733,6 +754,13 @@
           <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">
             先不看提示，听完这 1 分钟后选出你的理解程度，并随手记下听到的零散单词或大意。
           </p>
+          <button class="big-loop-card" data-loop="clip" onclick="toggleLoop('clip', event)">
+            <span class="ic">🎧</span>
+            <span>
+              <span class="off"><span class="tt">🔁 整段循环盲听</span><span class="sub" style="display:block">点这一大块开始，一遍接一遍自动重播</span></span>
+              <span class="on"><span class="tt">⏹ 正在循环 · 点这里停止</span><span class="sub" style="display:block" id="clip-loop-count">第 1 遍</span></span>
+            </span>
+          </button>
           <div class="comprehension-grid">
             <button class="comp-btn" onclick="setComprehension('30% 以下 · 抓个别词')">30% 以下 · 抓个别词</button>
             <button class="comp-btn" onclick="setComprehension('30%-60% · 懂大概场景')">30%-60% · 懂大概场景</button>
@@ -1430,15 +1458,15 @@
         const endSec = getSentenceEnd(l, idx);
         const isActive = idx === activeSentenceIdx;
         return `
-        <div class="t-card ${isActive ? 'active-sentence' : ''}" id="sent-card-${idx}">
+        <div class="t-card ${isActive ? 'active-sentence' : ''}" id="sent-card-${idx}" data-loop="s-${idx}" onclick="cardTap(event, ${idx})">
           <div class="t-card-top">
             <div class="t-left">
               <span class="t-index">第 ${idx + 1} 句</span>
               <button class="t-time" onclick="playSentence(${idx}, 1)">▶ ${formatTime(t.time)}–${formatTime(endSec)}</button>
               <button class="t-slow" onclick="playSentence(${idx}, 0.8)">🐢 0.8x 精听本句</button>
-              <button class="t-loop" data-loop="s-${idx}" onclick="toggleLoop('s-${idx}', event)">🔁 循环本句</button>
               <button class="ask-ai" onclick="askTutor('s', ${idx}, event)">🎙 问 AI</button>
             </div>
+            <span class="t-loop-pill" data-loop="s-${idx}"><span class="off">👆 点卡片循环</span><span class="on">🔁 循环中 · 点卡片停止</span></span>
           </div>
           <div class="t-en">${t.en}</div>
           ${showZh ? `<div class="t-zh">${t.zh || ""}</div>` : ""}
@@ -1479,7 +1507,7 @@
 
     function updatePlayUI(isPlaying) {
       document.getElementById("pulse-ring").classList.toggle("playing", isPlaying);
-      document.getElementById("curtain-play-btn").textContent = isPlaying ? "⏸ 暂停盲听" : "▶ 开始 1 分钟盲听";
+      updateCurtainLabel();
       document.getElementById("bar-play-btn").textContent = isPlaying ? "⏸ 暂停" : "▶ 播放";
       const mPlay = document.getElementById("mobile-play-btn");
       if (mPlay) mPlay.textContent = isPlaying ? "⏸ 暂停" : "▶ 播放";
@@ -1500,7 +1528,7 @@
         const mTime = document.getElementById("mobile-time");
         if (mTime) mTime.textContent = `${formatTime(relCur)} / ${formatTime(range.length)}`;
 
-        if (player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING) {
+        if (!wordLoopVideo && player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING) {
           // 1. 单句精听播完自动暂停
           if (segmentStopTime !== null && cur >= segmentStopTime) {
             justAutoPaused = true;
@@ -1785,6 +1813,10 @@
         const k = l.keywords[+a];
         return k && { label: k.word, text: k.word, start: k.audioStart, end: k.audioEnd, gap: 900 };
       }
+      if (type === "clip") {
+        const r = getClipRange(l);
+        return { label: "整段盲听", text: "", start: r.start, end: r.end, gap: 2000, videoOnly: true };
+      }
       if (type === "s") {
         const t = l.transcript[+a];
         return t && { label: `第 ${+a + 1} 句`, text: t.en, start: t.time, end: getSentenceEnd(l, +a), gap: 1200, videoOnly: true };
@@ -1801,7 +1833,40 @@
       if (key) document.querySelectorAll(`[data-loop="${key}"]`).forEach(el => el.classList.add("speaking"));
       const btn = document.getElementById("loop-stop-btn");
       if (btn) btn.style.display = key ? "" : "none";
+      updateCurtainLabel();
+      if (key) keepScreenOn(); else releaseScreen();
     }
+
+    function updateCurtainLabel() {
+      const b = document.getElementById("curtain-play-btn");
+      if (b) b.textContent = wordLoopIdx === "clip" ? "⏹ 循环中 · 点任意处停止" : "🔁 点这里循环盲听整段";
+    }
+
+    // 整张句卡就是循环按钮；卡片里的小按钮、难词、选字时不触发
+    function cardTap(ev, idx) {
+      if (ev.target.closest("button, a, .t-vocab-chip, input, textarea")) return;
+      const sel = window.getSelection && String(window.getSelection());
+      if (sel && sel.trim()) return;
+      toggleLoop("s-" + idx, ev);
+    }
+
+    // 盲听遮罩整块：点一下循环整段，再点停止（拖进度条不算）
+    function curtainTap(ev) {
+      if (ev.target.closest("input, .audio-progress")) return;
+      toggleLoop("clip", ev);
+    }
+
+    // 循环时保持屏幕常亮（锁屏会让 YouTube 停播）
+    let wakeLock = null;
+    async function keepScreenOn() {
+      try {
+        if ("wakeLock" in navigator && !wakeLock) {
+          wakeLock = await navigator.wakeLock.request("screen");
+          wakeLock.addEventListener("release", () => { wakeLock = null; });
+        }
+      } catch (e) { wakeLock = null; }
+    }
+    function releaseScreen() { try { wakeLock && wakeLock.release(); } catch (e) {} wakeLock = null; }
 
     function toggleWordLoop(i) { toggleLoop("kw-" + i); }
 
@@ -1857,10 +1922,14 @@
       wordLoopVideo = true;
       segmentStopTime = null;
       setLoopUI(key);
-      setStatus(`🔁 循环原声：${t.label}（再点一次或按暂停停止）`);
       try { player.unMute(); player.setVolume(100); } catch (e) {}
+      let round = 0;
       const playOnce = () => {
         if (token !== wordLoopToken) return;
+        round++;
+        setStatus(`🔁 循环原声：${t.label} · 第 ${round} 遍（再点一次停止）`);
+        const cnt = document.getElementById("clip-loop-count");
+        if (cnt && key === "clip") cnt.textContent = `第 ${round} 遍`;
         player.seekTo(t.start, true);
         player.playVideo();
         clearInterval(wordLoopPoll);
@@ -1871,7 +1940,7 @@
           const cur = player.getCurrentTime ? player.getCurrentTime() : 0;
           if (!started) {
             if (cur >= t.start - 0.3 && cur < t.end) started = true;
-            else if (Date.now() - t0 > 4000) { clearInterval(wordLoopPoll); playOnce(); }
+            else if (Date.now() - t0 > 4000) { clearInterval(wordLoopPoll); round--; playOnce(); }
             return;
           }
           if (cur >= t.end) {
