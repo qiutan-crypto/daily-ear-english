@@ -1,5 +1,470 @@
 [
   {
+    "id": "day-14",
+    "day": "Day 14",
+    "title": "You Get Murdered First (抢床大战)",
+    "show": "Schitt's Creek《富家穷路》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:07",
+    "clipStart": 22,
+    "clipEnd": 89,
+    "videoId": "28D16gVwozs",
+    "keywords": [
+      {
+        "word": "hogging",
+        "ipa": "/ˈhɑːɡɪŋ/",
+        "meaning": "hog：（口语）霸占、独占",
+        "example": "Like, whenever stupid Mary-Kate stops hogging his plane.",
+        "audioStart": 34.96,
+        "audioEnd": 35.44,
+        "audioKind": "word"
+      },
+      {
+        "word": "at present",
+        "ipa": "/æt ˈpreznt/",
+        "meaning": "目前、眼下（较正式）",
+        "example": "Okay, at present he's just coming for me.",
+        "audioStart": 39.44,
+        "audioEnd": 41.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "sociopath",
+        "ipa": "/ˈsoʊsioʊpæθ/",
+        "meaning": "反社会人格者；（夸张）冷血无情的人",
+        "example": "What kind of sociopath abandons her family in some vomit-soaked dump...",
+        "audioStart": 48.12,
+        "audioEnd": 49.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "gallivant",
+        "ipa": "/ˈɡælɪvænt/",
+        "meaning": "到处游玩、闲逛（带贬义）",
+        "example": "...to gallivant around the world with her dumb shipping-heir loser boyfriend.",
+        "audioStart": 53.24,
+        "audioEnd": 54.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "potentially",
+        "ipa": "/pəˈtenʃəli/",
+        "meaning": "潜在地、有可能",
+        "example": "He could potentially see himself considering saying \"I love you\".",
+        "audioStart": 66.72,
+        "audioEnd": 67.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "opportunity",
+        "ipa": "/ˌɑːpərˈtuːnəɾi/",
+        "meaning": "时机、机会",
+        "example": "I'm waiting for the right opportunity, okay?",
+        "audioStart": 76.56,
+        "audioEnd": 77.76,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 26,
+        "tag": "连读 + 不完全爆破",
+        "title": "Stavros is flying in to get me.",
+        "desc": "Stavros is 连成 /ˈstævroʊsɪz/；flying in 连读 /ˈflaɪɪŋɪn/；get me 的 t 只做口型不发音，听起来像 /ɡeʔmi/。fly in 指“坐飞机过来”。",
+        "tip": "听法提示：人名后面紧跟 is 时，is 往往被吞进人名里，注意别漏掉动词。"
+      },
+      {
+        "time": 33,
+        "tag": "口头禅 + 俚语",
+        "title": "Like, whenever stupid Mary-Kate stops hogging his plane.",
+        "desc": "Like 是填充词，不表示“喜欢”；hog 原意是猪，动词表示“霸占”；hogging his 中 his 弱读，h 脱落成 /ˈhɑːɡɪŋɪz/；stupid 的 t 闪音化 /ˈstuːɾɪd/。",
+        "tip": "听法提示：句首单独一个 Like, 后面有停顿，直接跳过它听后面的内容。"
+      },
+      {
+        "time": 39,
+        "tag": "弱读 + 语气",
+        "title": "at present he's just coming for me",
+        "desc": "at present 连读成 /əˈpreznt/，at 的 t 几乎消失；he's just 中 just 的 t 吞掉 /hiz dʒʌs/；Alexis 用正式词 at present 故作镇定地说出“只接我一个人”。",
+        "tip": "听法提示：说话人突然用正式词，往往是在掩饰尴尬。"
+      },
+      {
+        "time": 46,
+        "tag": "语速 + 复合修饰",
+        "title": "What kind of sociopath abandons her family...",
+        "desc": "David 一口气说完十几秒的长句：kind of → /kaɪndə/；vomit-soaked、shipping-heir 都是临时拼起来的复合形容词；her 在句中弱读 /ər/，abandons her 连成 /əˈbændənzər/。",
+        "tip": "听法提示：长句先抓主干 What kind of sociopath abandons her family to gallivant...，修饰语后补。"
+      },
+      {
+        "time": 66,
+        "tag": "层层模糊语",
+        "title": "he could potentially see himself considering saying \"I love you\"",
+        "desc": "could / potentially / see himself / considering 四层“可能”叠在一起，等于什么也没承诺——这就是笑点；potentially 读 /pəˈtenʃəli/，重音在第二音节。",
+        "tip": "听法提示：听到一串 could, maybe, potentially 时，抓住最后的实义动词就知道他到底说了什么。"
+      },
+      {
+        "time": 78,
+        "tag": "缩读 + 吞音",
+        "title": "Dad's going to cry, and Mom's going to do that thing",
+        "desc": "going to 两次都快读成 /ɡənə/；Dad's、Mom's 是 Dad is / Mom is 的缩写；do that thing where... 表示“又会来那一套”；doesn't talk 中 doesn't 的 t 吞掉 /ˈdʌzən tɔːk/。",
+        "tip": "听法提示：'s going to 听起来像 /zɡənə/，要还原成 is going to。"
+      }
+    ],
+    "transcript": [
+      {
+        "time": 22,
+        "end": 26,
+        "en": "Okay, well, you can have the bed when I leave.",
+        "zh": "好吧，那等我走了这张床就归你。",
+        "vocab": [
+          {
+            "word": "leave",
+            "ipa": "/liːv/",
+            "mean": "离开",
+            "audioStart": 24.48,
+            "audioEnd": 25.4
+          }
+        ],
+        "note": "Alexis 语气轻描淡写，像在宣布小事；well you 连读 /welju/，can 弱读成 /kən/，have the 中 the 弱读 /ðə/。"
+      },
+      {
+        "time": 25,
+        "end": 28,
+        "en": "Well, where are you going?",
+        "zh": "嗯？你要去哪儿？",
+        "vocab": [
+          {
+            "word": "going",
+            "ipa": "/ˈɡoʊɪŋ/",
+            "mean": "去",
+            "audioStart": 26.0,
+            "audioEnd": 27.2
+          }
+        ],
+        "note": "where are you 连成 /werərju/，are 几乎只剩 /ər/；David 语调上扬，带着怀疑。"
+      },
+      {
+        "time": 27,
+        "end": 29,
+        "en": "Stavros is flying in to get me. I told you that.",
+        "zh": "Stavros 要坐飞机来接我。我跟你说过的。",
+        "vocab": [
+          {
+            "word": "flying in",
+            "ipa": "/ˈflaɪɪŋ ɪn/",
+            "mean": "飞过来",
+            "audioStart": 27.56,
+            "audioEnd": 28.04
+          },
+          {
+            "word": "get me",
+            "ipa": "/ɡet mi/",
+            "mean": "接我",
+            "audioStart": 27.92,
+            "audioEnd": 28.36
+          }
+        ],
+        "note": "flying in 连读成 /ˈflaɪɪŋɪn/；get me 的 t 不爆破，只做口型；I told you that 语气理所当然。"
+      },
+      {
+        "time": 28,
+        "end": 31,
+        "en": "What do you mean, Stavros is...",
+        "zh": "你什么意思，Stavros 要……",
+        "vocab": [
+          {
+            "word": "mean",
+            "ipa": "/miːn/",
+            "mean": "意思是",
+            "audioStart": 28.92,
+            "audioEnd": 29.24
+          }
+        ],
+        "note": "What do you 快读成 /wʌɾəjə/，几乎听成 whaddaya；David 话说一半就被自己的震惊打断。"
+      },
+      {
+        "time": 31,
+        "end": 34,
+        "en": "What do you mean? When... when is he doing that?",
+        "zh": "你什么意思？什么时候……他什么时候来？",
+        "vocab": [
+          {
+            "word": "doing",
+            "ipa": "/ˈduːɪŋ/",
+            "mean": "做",
+            "audioStart": 32.88,
+            "audioEnd": 33.28
+          }
+        ],
+        "note": "When 重复两次是口语里的自我打断；is he 中 h 脱落，连成 /ɪzi/。"
+      },
+      {
+        "time": 33,
+        "end": 37,
+        "en": "Like, whenever stupid Mary-Kate stops hogging his plane.",
+        "zh": "就是，等那个讨厌的 Mary-Kate 不再霸占他的飞机的时候呗。",
+        "vocab": [
+          {
+            "word": "whenever",
+            "ipa": "/wenˈevər/",
+            "mean": "无论何时；等到……的时候",
+            "audioStart": 33.52,
+            "audioEnd": 34.2
+          },
+          {
+            "word": "hogging",
+            "ipa": "/ˈhɑːɡɪŋ/",
+            "mean": "霸占、独占",
+            "audioStart": 34.96,
+            "audioEnd": 35.44
+          }
+        ],
+        "note": "Like 是 Alexis 的招牌口头禅；hogging his 中 his 弱读，h 脱落成 /ɪz/；stupid 的 t 闪音化 /ˈstuːɾɪd/。"
+      },
+      {
+        "time": 36,
+        "end": 40,
+        "en": "Well, where are we going?",
+        "zh": "那我们去哪儿？",
+        "vocab": [
+          {
+            "word": "where",
+            "ipa": "/wer/",
+            "mean": "哪里",
+            "audioStart": 36.56,
+            "audioEnd": 36.88
+          }
+        ],
+        "note": "where are we 连读 /werərwi/；going 被拖长，David 刚意识到自己可能没被算进去。"
+      },
+      {
+        "time": 38,
+        "end": 47,
+        "en": "Okay, at present he's just coming for me, but then I figured that we would just come back and grab you guys at some point.",
+        "zh": "好吧，目前他只是来接我，不过我想着之后我们找个时间再回来接你们。",
+        "vocab": [
+          {
+            "word": "at present",
+            "ipa": "/æt ˈpreznt/",
+            "mean": "目前、眼下",
+            "audioStart": 39.44,
+            "audioEnd": 41.2
+          },
+          {
+            "word": "figured",
+            "ipa": "/ˈfɪɡjərd/",
+            "mean": "以为、估计",
+            "audioStart": 42.84,
+            "audioEnd": 43.48
+          },
+          {
+            "word": "grab",
+            "ipa": "/ɡræb/",
+            "mean": "（口语）接上、带上",
+            "audioStart": 44.64,
+            "audioEnd": 45.08
+          }
+        ],
+        "note": "at present 是比较正式的说法，Alexis 用它故作镇定；we would 弱读 /wiwəd/；grab you guys 连成 /ɡræbjəɡaɪz/。"
+      },
+      {
+        "time": 46,
+        "end": 60,
+        "en": "What kind of sociopath abandons her family in some vomit-soaked dump to gallivant around the world with her dumb shipping-heir loser boyfriend she's known for three months?",
+        "zh": "什么样的反社会人格会把家人丢在这个满是呕吐物的破地方，自己跟一个才认识三个月的、蠢得要命的船运富二代废柴男友满世界瞎逛？",
+        "vocab": [
+          {
+            "word": "sociopath",
+            "ipa": "/ˈsoʊsioʊpæθ/",
+            "mean": "反社会人格者",
+            "audioStart": 48.12,
+            "audioEnd": 49.32
+          },
+          {
+            "word": "abandons",
+            "ipa": "/əˈbændənz/",
+            "mean": "抛弃",
+            "audioStart": 49.12,
+            "audioEnd": 49.88
+          },
+          {
+            "word": "gallivant",
+            "ipa": "/ˈɡælɪvænt/",
+            "mean": "到处游玩、闲逛",
+            "audioStart": 53.24,
+            "audioEnd": 54.24
+          }
+        ],
+        "note": "一口气的长句吐槽，修饰语层层叠加：vomit-soaked 浸满呕吐物的，shipping-heir 船运继承人；kind of 弱读成 /kaɪndə/；she's known for 中 known for 连读 /noʊnfər/。"
+      },
+      {
+        "time": 59,
+        "end": 64,
+        "en": "Um... David, it will be four months next month.",
+        "zh": "呃……David，下个月就满四个月了。",
+        "vocab": [
+          {
+            "word": "next month",
+            "ipa": "/nekst mʌnθ/",
+            "mean": "下个月",
+            "audioStart": 62.4,
+            "audioEnd": 63.36
+          }
+        ],
+        "note": "next month 中 t 被吞掉，听成 /neksmʌnθ/；Alexis 纠正的点完全跑偏，这正是笑点。"
+      },
+      {
+        "time": 63,
+        "end": 65,
+        "en": "Oh, my God.",
+        "zh": "我的天哪。",
+        "vocab": [
+          {
+            "word": "Oh, my God",
+            "ipa": "/oʊ maɪ ɡɑːd/",
+            "mean": "天哪",
+            "audioStart": 63.16,
+            "audioEnd": 64.28
+          }
+        ],
+        "note": "David 的标志性崩溃语气，God 拉长下降。"
+      },
+      {
+        "time": 64,
+        "end": 72,
+        "en": "And he just told me that he could potentially see himself considering saying \"I love you\" at some point sometime soon, so...",
+        "zh": "而且他刚跟我说，他有可能会考虑在不久后的某个时候对我说“我爱你”，所以……",
+        "vocab": [
+          {
+            "word": "potentially",
+            "ipa": "/pəˈtenʃəli/",
+            "mean": "可能地、潜在地",
+            "audioStart": 66.72,
+            "audioEnd": 67.32
+          },
+          {
+            "word": "considering",
+            "ipa": "/kənˈsɪdərɪŋ/",
+            "mean": "考虑",
+            "audioStart": 67.76,
+            "audioEnd": 68.36
+          }
+        ],
+        "note": "could potentially see himself considering saying 一层套一层，其实就是“说不定哪天会说”——笑点在于极度含糊；told me that 中 told 的 d 不爆破。"
+      },
+      {
+        "time": 71,
+        "end": 73,
+        "en": "That's the stupidest thing I've ever heard.",
+        "zh": "这是我听过最蠢的事。",
+        "vocab": [
+          {
+            "word": "stupidest",
+            "ipa": "/ˈstuːpɪdɪst/",
+            "mean": "最愚蠢的",
+            "audioStart": 71.44,
+            "audioEnd": 72.0
+          }
+        ],
+        "note": "That's the 连读 /ðætsðə/；I've ever 连读 /aɪvevər/，I've 很轻；重音落在 stupidest。"
+      },
+      {
+        "time": 72,
+        "end": 75,
+        "en": "I'm telling Mom. Telling Mom and Dad.",
+        "zh": "我要告诉妈。告诉爸妈。",
+        "vocab": [
+          {
+            "word": "telling",
+            "ipa": "/ˈtelɪŋ/",
+            "mean": "告诉（告状）",
+            "audioStart": 72.6,
+            "audioEnd": 73.08
+          }
+        ],
+        "note": "I'm telling 是小孩子式的“我要去告状”；Mom and Dad 中 and 弱读成 /ən/：/mɑːmənˈdæd/。"
+      },
+      {
+        "time": 73,
+        "end": 76,
+        "en": "Have you told them?",
+        "zh": "你跟他们说了吗？",
+        "vocab": [
+          {
+            "word": "told them",
+            "ipa": "/toʊld ðəm/",
+            "mean": "告诉他们",
+            "audioStart": 74.16,
+            "audioEnd": 75.0
+          }
+        ],
+        "note": "told them 中 them 弱读成 /əm/，听起来像 /toʊldəm/。"
+      },
+      {
+        "time": 74,
+        "end": 79,
+        "en": "No, David. I'm waiting for the right opportunity, okay?",
+        "zh": "没有，David。我在等合适的时机，行吗？",
+        "vocab": [
+          {
+            "word": "waiting for",
+            "ipa": "/ˈweɪɾɪŋ fər/",
+            "mean": "等待",
+            "audioStart": 75.88,
+            "audioEnd": 76.4
+          },
+          {
+            "word": "opportunity",
+            "ipa": "/ˌɑːpərˈtuːnəɾi/",
+            "mean": "时机、机会",
+            "audioStart": 76.56,
+            "audioEnd": 77.76
+          }
+        ],
+        "note": "waiting 的 t 闪音化 /ˈweɪɾɪŋ/；for the 弱读 /fərðə/；结尾 okay 上扬，带着不耐烦。"
+      },
+      {
+        "time": 78,
+        "end": 86,
+        "en": "Otherwise Dad's going to cry, and Mom's going to do that thing where she... where she pretends that nothing's wrong and then just doesn't talk to me for five months, and I don't want that.",
+        "zh": "不然爸会哭，妈又会来那一套——假装什么事都没有，然后五个月不跟我说话，我可不想那样。",
+        "vocab": [
+          {
+            "word": "otherwise",
+            "ipa": "/ˈʌðərwaɪz/",
+            "mean": "否则、不然",
+            "audioStart": 78.04,
+            "audioEnd": 78.6
+          },
+          {
+            "word": "pretends",
+            "ipa": "/prɪˈtendz/",
+            "mean": "假装",
+            "audioStart": 81.08,
+            "audioEnd": 81.52
+          }
+        ],
+        "note": "going to 快读成 /ɡənə/；do that thing where... 是“老是那样做”的口语句型；doesn't talk to me 中 doesn't 的 t 吞掉 /ˈdʌzən/。"
+      },
+      {
+        "time": 84,
+        "end": 89,
+        "en": "Well, I need this bed. I need it.",
+        "zh": "反正我需要这张床。我需要它。",
+        "vocab": [
+          {
+            "word": "need",
+            "ipa": "/niːd/",
+            "mean": "需要",
+            "audioStart": 85.04,
+            "audioEnd": 85.4
+          }
+        ],
+        "note": "need it 连读 /niːdɪt/；David 不接话，直接回到床的问题，第二句重读 need，像在耍赖。"
+      }
+    ]
+  },
+  {
     "id": "day-13",
     "day": "Day 13",
     "title": "Do Not Expect a Party (别指望有订婚派对)",
