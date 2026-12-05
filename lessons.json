@@ -72,42 +72,54 @@
         "tag": "连读 + 不完全爆破",
         "title": "Stavros is flying in to get me.",
         "desc": "Stavros is 连成 /ˈstævroʊsɪz/；flying in 连读 /ˈflaɪɪŋɪn/；get me 的 t 只做口型不发音，听起来像 /ɡeʔmi/。fly in 指“坐飞机过来”。",
-        "tip": "听法提示：人名后面紧跟 is 时，is 往往被吞进人名里，注意别漏掉动词。"
+        "tip": "听法提示：人名后面紧跟 is 时，is 往往被吞进人名里，注意别漏掉动词。",
+        "audioStart": 26.77,
+        "audioEnd": 28.58
       },
       {
         "time": 33,
         "tag": "口头禅 + 俚语",
         "title": "Like, whenever stupid Mary-Kate stops hogging his plane.",
         "desc": "Like 是填充词，不表示“喜欢”；hog 原意是猪，动词表示“霸占”；hogging his 中 his 弱读，h 脱落成 /ˈhɑːɡɪŋɪz/；stupid 的 t 闪音化 /ˈstuːɾɪd/。",
-        "tip": "听法提示：句首单独一个 Like, 后面有停顿，直接跳过它听后面的内容。"
+        "tip": "听法提示：句首单独一个 Like, 后面有停顿，直接跳过它听后面的内容。",
+        "audioStart": 33.29,
+        "audioEnd": 36.5
       },
       {
         "time": 39,
         "tag": "弱读 + 语气",
         "title": "at present he's just coming for me",
         "desc": "at present 连读成 /əˈpreznt/，at 的 t 几乎消失；he's just 中 just 的 t 吞掉 /hiz dʒʌs/；Alexis 用正式词 at present 故作镇定地说出“只接我一个人”。",
-        "tip": "听法提示：说话人突然用正式词，往往是在掩饰尴尬。"
+        "tip": "听法提示：说话人突然用正式词，往往是在掩饰尴尬。",
+        "audioStart": 39.21,
+        "audioEnd": 42.82
       },
       {
         "time": 46,
         "tag": "语速 + 复合修饰",
         "title": "What kind of sociopath abandons her family...",
         "desc": "David 一口气说完十几秒的长句：kind of → /kaɪndə/；vomit-soaked、shipping-heir 都是临时拼起来的复合形容词；her 在句中弱读 /ər/，abandons her 连成 /əˈbændənzər/。",
-        "tip": "听法提示：长句先抓主干 What kind of sociopath abandons her family to gallivant...，修饰语后补。"
+        "tip": "听法提示：长句先抓主干 What kind of sociopath abandons her family to gallivant...，修饰语后补。",
+        "audioStart": 46.49,
+        "audioEnd": 50.9
       },
       {
         "time": 66,
         "tag": "层层模糊语",
         "title": "he could potentially see himself considering saying \"I love you\"",
         "desc": "could / potentially / see himself / considering 四层“可能”叠在一起，等于什么也没承诺——这就是笑点；potentially 读 /pəˈtenʃəli/，重音在第二音节。",
-        "tip": "听法提示：听到一串 could, maybe, potentially 时，抓住最后的实义动词就知道他到底说了什么。"
+        "tip": "听法提示：听到一串 could, maybe, potentially 时，抓住最后的实义动词就知道他到底说了什么。",
+        "audioStart": 66.13,
+        "audioEnd": 69.26
       },
       {
         "time": 78,
         "tag": "缩读 + 吞音",
         "title": "Dad's going to cry, and Mom's going to do that thing",
         "desc": "going to 两次都快读成 /ɡənə/；Dad's、Mom's 是 Dad is / Mom is 的缩写；do that thing where... 表示“又会来那一套”；doesn't talk 中 doesn't 的 t 吞掉 /ˈdʌzən tɔːk/。",
-        "tip": "听法提示：'s going to 听起来像 /zɡənə/，要还原成 is going to。"
+        "tip": "听法提示：'s going to 听起来像 /zɡənə/，要还原成 is going to。",
+        "audioStart": 78.17,
+        "audioEnd": 80.62
       }
     ],
     "transcript": [
@@ -537,7 +549,9 @@
         "tag": "省略 + 连读",
         "title": "Thought Dina was throwing me a little...",
         "desc": "句首省略主语 I，口语非常常见；throwing me a 连成 /ˈθroʊɪŋmiə/，a 弱化成 /ə/；as, like, a 里的 like 是口头禅填充词。",
-        "tip": "听法提示：句子开头直接是动词过去式时，脑补一个 I。"
+        "tip": "听法提示：句子开头直接是动词过去式时，脑补一个 I。",
+        "audioStart": 4.09,
+        "audioEnd": 6.5
       },
       {
         "time": 18,
@@ -551,28 +565,36 @@
         "tag": "强调语气",
         "title": "I do not want that. Do not expect a party.",
         "desc": "Dina 故意不用 don't，而是 do not，每个词都重读，表示坚决；expect a 连读 /ɪkˈspektə/。",
-        "tip": "听法提示：母语者不用缩写时往往是在加重语气，注意 not 上的重音。"
+        "tip": "听法提示：母语者不用缩写时往往是在加重语气，注意 not 上的重音。",
+        "audioStart": 25.93,
+        "audioEnd": 29.02
       },
       {
         "time": 49,
         "tag": "口语习惯",
         "title": "Okay, whatever you say.",
         "desc": "whatever 的 t 闪音化 /wʌˈɾevər/；这句话字面是“你说什么都对”，实际是敷衍——Sandra 仍然认定有惊喜派对。",
-        "tip": "听法提示：whatever you say 的语调轻快上扬时，通常是“我才不信”。"
+        "tip": "听法提示：whatever you say 的语调轻快上扬时，通常是“我才不信”。",
+        "audioStart": 49.29,
+        "audioEnd": 52.3
       },
       {
         "time": 54,
         "tag": "句型 + 连读",
         "title": "the more you deny..., the more she's going to think...",
         "desc": "the more..., the more... = 越……越……；there's a party 连成 /ðerzəˈpɑːrɾi/，party 的 t 闪音化；actually 快读成 /ˈækʃli/。",
-        "tip": "听法提示：听到第一个 the more 就预期后面还有一个 the more。"
+        "tip": "听法提示：听到第一个 the more 就预期后面还有一个 the more。",
+        "audioStart": 54.21,
+        "audioEnd": 56.38
       },
       {
         "time": 58,
         "tag": "同化 + 弱读",
         "title": "Why don't you just throw her one?",
         "desc": "don't you 中 t + y 同化成 /tʃ/：/doʊntʃə/；her 在句中弱读且 h 脱落，throw her 听起来像 /θroʊər/；just 的 t 吞掉。",
-        "tip": "听法提示：Why don't you 开头的句子是建议，不是真的问“为什么”。"
+        "tip": "听法提示：Why don't you 开头的句子是建议，不是真的问“为什么”。",
+        "audioStart": 58.05,
+        "audioEnd": 59.78
       }
     ],
     "transcript": [
@@ -1099,42 +1121,54 @@
         "tag": "缩读",
         "title": "Where'd you go to school?",
         "desc": "Where'd = Where did，听起来只有 /wɛrd/；Where'd you 再连读成 /wɛrdʒə/（d + y 同化成 /dʒ/）。go to 中 to 弱读成 /tə/。",
-        "tip": "听法提示：疑问词后面的 'd 多半是 did，听到 /wɛrdʒə/ 就是 where did you。"
+        "tip": "听法提示：疑问词后面的 'd 多半是 did，听到 /wɛrdʒə/ 就是 where did you。",
+        "audioStart": 78.03,
+        "audioEnd": 79.54
       },
       {
         "time": 83,
         "tag": "闪音 + 冷幽默",
         "title": "Probably not at the same time.",
         "desc": "Probably 口语读成 /ˈprɑːbli/，中间 -bab- 被吞；not at the 里两个 t 都闪音化，连成 /nɑːɾæɾðə/。Ben 用轻描淡写的语气点出年龄差。",
-        "tip": "听法提示：两个元音之间的 t 在美式英语里像轻轻的 d，别等一个清晰的 /t/。"
+        "tip": "听法提示：两个元音之间的 t 在美式英语里像轻轻的 d，别等一个清晰的 /t/。",
+        "audioStart": 82.97,
+        "audioEnd": 84.88
       },
       {
         "time": 84,
         "tag": "数字读法",
         "title": "Class of '65 / graduated in 2009",
         "desc": "Class of '65 读 /klæsəv ˈsɪksti faɪv/，'65 指 1965 年；2009 读作 two thousand nine /tuː ˈθaʊzənd naɪn/。一个 1965，一个 2009，差了 44 年——这就是笑点。",
-        "tip": "听法提示：Class of + 两位数 = 某年毕业的那一届，年份前两位省略。"
+        "tip": "听法提示：Class of + 两位数 = 某年毕业的那一届，年份前两位省略。",
+        "audioStart": 84.23,
+        "audioEnd": 87.2
       },
       {
         "time": 101,
         "tag": "连读",
         "title": "in charge of overseeing the printing",
         "desc": "in charge of 连成 /ɪnˈtʃɑːrdʒəv/，of 弱读只剩 /əv/；overseeing 重音在 see /ˌoʊvərˈsiːɪŋ/；printing 的 t 在美式口语中常被鼻音吞掉 /ˈprɪnɪŋ/。",
-        "tip": "听法提示：in charge of 是一个整体，听到 /tʃɑːrdʒəv/ 就知道后面跟着“负责的事”。"
+        "tip": "听法提示：in charge of 是一个整体，听到 /tʃɑːrdʒəv/ 就知道后面跟着“负责的事”。",
+        "audioStart": 100.97,
+        "audioEnd": 103.22
       },
       {
         "time": 114,
         "tag": "口语习惯",
         "title": "Oh, no, no, yeah, I get it.",
         "desc": "no, no, yeah 看似矛盾，其实 no 表示“不用解释了”，yeah 表示“我懂”。I get it 连读 /aɪ ˈɡeɾɪt/，t 闪音化。",
-        "tip": "听法提示：美国人 no no yeah 连用时别纠结肯定还是否定，看最后一个词和语气。"
+        "tip": "听法提示：美国人 no no yeah 连用时别纠结肯定还是否定，看最后一个词和语气。",
+        "audioStart": 114.21,
+        "audioEnd": 116.6
       },
       {
         "time": 141,
         "tag": "吞音 + 反义疑问",
         "title": "that question just doesn't work for you, does it?",
         "desc": "doesn't 的 t 在 work 前几乎不发音 /ˈdʌzən wɜːrk/；for 弱读成 /fər/；反义疑问 does it 连成 /ˈdʌzɪt/，语调下降，表示“我确认一下”而不是真提问。",
-        "tip": "听法提示：n't 后面紧跟辅音时 t 常被吞，靠前面的 /n/ 判断否定。"
+        "tip": "听法提示：n't 后面紧跟辅音时 t 常被吞，靠前面的 /n/ 判断否定。",
+        "audioStart": 141.39,
+        "audioEnd": 143.48
       }
     ],
     "transcript": [
@@ -1738,42 +1772,54 @@
         "tag": "比喻 + 省略主语",
         "title": "low on voltage today, but, hey, makes sense",
         "desc": "low on voltage 字面是“电压低”，这里指训练没精神。makes sense 省略了主语 it，美式口语非常常见；low on 连读成 /loʊɑːn/。",
-        "tip": "听法提示：口语里句首的 it / that 经常被省略，听到动词开头的短句就自动补上 it。"
+        "tip": "听法提示：口语里句首的 it / that 经常被省略，听到动词开头的短句就自动补上 it。",
+        "audioStart": 4.05,
+        "audioEnd": 8.02
       },
       {
         "time": 7,
         "tag": "非标准语法 + 弱读",
         "title": "I know we all got a lot of feelings",
         "desc": "we all got = we all have got，Ted 的南方口音直接省掉 have；got a lot of 连读成 /ɡɑːɾəlɑːɾəv/，两个 t 都闪音化成轻 d，of 弱读为 /əv/ 甚至 /ə/。",
-        "tip": "听法提示：美式口语 'we got' 常表示 'we have'，不是过去时“得到了”。"
+        "tip": "听法提示：美式口语 'we got' 常表示 'we have'，不是过去时“得到了”。",
+        "audioStart": 7.37,
+        "audioEnd": 10.86
       },
       {
         "time": 23,
         "tag": "连读 + 美式口语",
         "title": "remind us all of something real quick",
         "desc": "remind us all of 连成 /rɪˈmaɪndəsɔːləv/，us 和 all 都弱读；real quick 用形容词当副词（规范是 really quickly），是美式口语特色。",
-        "tip": "听法提示：'real + 形容词' 在美式口语里就是 'really'，听到 real quick / real good 不要奇怪。"
+        "tip": "听法提示：'real + 形容词' 在美式口语里就是 'really'，听到 real quick / real good 不要奇怪。",
+        "audioStart": 23.65,
+        "audioEnd": 26.42
       },
       {
         "time": 35,
         "tag": "俚语 + 文化梗",
         "title": "less emotion than the Mona Lisa on beta blockers",
         "desc": "beta blockers /ˈbeɪɾə ˈblɑːkərz/ 是降压镇静药；蒙娜丽莎本来就表情淡定，再吃镇静药就更面无表情——夸张比喻梅西平时不动声色。fella /ˈfelə/ = fellow，口语“家伙”。",
-        "tip": "听法提示：Ted 爱用长串夸张比喻，抓住 than 后面的核心意象（Mona Lisa）就能明白笑点。"
+        "tip": "听法提示：Ted 爱用长串夸张比喻，抓住 than 后面的核心意象（Mona Lisa）就能明白笑点。",
+        "audioStart": 35.01,
+        "audioEnd": 38.94
       },
       {
         "time": 50,
         "tag": "非标准语法 + 缩读",
         "title": "that's how he got them abs",
         "desc": "them abs 是南方/口语用法，等于 those abs；guy's cried 是 guy has cried 的缩读，'s 只剩一个 /z/；abs /æbz/ 是 abdominals 腹肌的缩写。",
-        "tip": "听法提示：'s 后接过去分词（cried）时是 has，不是 is。"
+        "tip": "听法提示：'s 后接过去分词（cried）时是 has，不是 is。",
+        "audioStart": 50.01,
+        "audioEnd": 52.5
       },
       {
         "time": 55,
         "tag": "吞音 + 口音",
         "title": "Fella's got so many abs. He got 12 pack on him.",
         "desc": "Fella's got = The fellow has got，冠词 the 被省掉；He got 12 pack on him 也省了 a，12 pack 读作 /ˈtwelv pæk/，代指“十二块腹肌”。Good Lord /ɡʊd lɔːrd/ 是南方人的感叹语。",
-        "tip": "听法提示：快速口语常把 a / the 吞掉，按意思补上就行。"
+        "tip": "听法提示：快速口语常把 a / the 吞掉，按意思补上就行。",
+        "audioStart": 55.01,
+        "audioEnd": 57.54
       }
     ],
     "transcript": [
@@ -2113,42 +2159,54 @@
         "tag": "英式用词 + 连读",
         "title": "I don't have a book down my trousers",
         "desc": "英国人说 trousers /ˈtraʊzəz/，美国人说 pants（在英式英语里 pants 是内裤！）。don't have a 连读成 /dəʊnhævə/，don't 的 /t/ 几乎完全吞掉。",
-        "tip": "听法提示：英剧/英影里听到 trousers 就是“裤子”，别和美式 pants 混淆。"
+        "tip": "听法提示：英剧/英影里听到 trousers 就是“裤子”，别和美式 pants 混淆。",
+        "audioStart": 9.97,
+        "audioEnd": 12.94
       },
       {
         "time": 14,
         "tag": "口头语 + 英式礼貌",
         "title": "I tell you what. Um, I'll call the police",
         "desc": "'I tell you what' /aɪ ˈteljəwɒt/ 是提出办法前的口头语，you 弱读成 /jə/，what 的 t 在英音里常发成喉塞音 /wɒʔ/。Hugh Grant 一连串 'um' 是典型的英式尴尬礼貌——明明在抓小偷还要先道歉。",
-        "tip": "听法提示：'(I) tell you what' 后面紧跟的才是真正的建议，注意力放在后半句。"
+        "tip": "听法提示：'(I) tell you what' 后面紧跟的才是真正的建议，注意力放在后半句。",
+        "audioStart": 14.21,
+        "audioEnd": 16.62
       },
       {
         "time": 23,
         "tag": "强调助动词",
         "title": "What if... I did have a book down my trousers?",
         "desc": "肯定句里加 did 表示强调（“确实有”），did 必须重读 /dɪd/，后面的 have 反而轻读。What if 中 t 与 if 连读成 /wɒtɪf/。",
-        "tip": "听法提示：肯定句中突然出现重读的 do/does/did，就是在强调“真的、确实”。"
+        "tip": "听法提示：肯定句中突然出现重读的 do/does/did，就是在强调“真的、确实”。",
+        "audioStart": 23.33,
+        "audioEnd": 28.06
       },
       {
         "time": 36,
         "tag": "弱读 + 连读",
         "title": "either wipe it and put it back or buy it",
         "desc": "三个 it 都弱读为 /ɪt/ 并黏在前一个动词上：/waɪpɪt/、/pʊtɪt bæk/、/baɪɪt/；and 弱读成 /n/，either 英音 /ˈaɪðə/。",
-        "tip": "听法提示：动词 + it 几乎总连成一个词，抓住动词就行，it 听起来只是个尾音。"
+        "tip": "听法提示：动词 + it 几乎总连成一个词，抓住动词就行，it 听起来只是个尾音。",
+        "audioStart": 35.57,
+        "audioEnd": 38.22
       },
       {
         "time": 47,
         "tag": "缩读 + 吞音",
         "title": "I was gonna steal one, but now I've changed my mind",
         "desc": "was gonna 读成 /wəz ˈɡʌnə/（gonna = going to）；I've 的 /v/ 很轻；changed my 中 -ed 的 /d/ 被吞掉，听起来像 /tʃeɪndʒ maɪ/。",
-        "tip": "听法提示：was gonna = 本来打算（但没做），常用来引出后面的转折 but。"
+        "tip": "听法提示：was gonna = 本来打算（但没做），常用来引出后面的转折 but。",
+        "audioStart": 46.77,
+        "audioEnd": 50.62
       },
       {
         "time": 57,
         "tag": "英式反讽",
         "title": "it's worth an absolute fortune",
         "desc": "书店老板自嘲：作者到处签名，所以签名本一文不值，没签名的反而稀有值钱。worth an absolute 连读成 /wɜːθənˈæbsəluːt/，absolute 用来夸张加强语气，是英式口语高频词。",
-        "tip": "听法提示：英国人说 absolute / absolutely 常常是在讽刺或夸张，结合上下文判断真实意思。"
+        "tip": "听法提示：英国人说 absolute / absolutely 常常是在讽刺或夸张，结合上下文判断真实意思。",
+        "audioStart": 57.41,
+        "audioEnd": 59.18
       }
     ],
     "transcript": [
@@ -2560,42 +2618,54 @@
         "tag": "职场套话 + 字面反击",
         "title": "while I have you → You don't have me",
         "desc": "美式职场常说 'while I have you'（趁你正好在这儿，占用你一分钟），while I 连读成 /waɪlaɪ/。Gilfoyle 故意按字面意思冷酷回怼 'You don't have me'（你可没拥有我），重音压在 don't 和 have 上。",
-        "tip": "听法提示：把 'While I have you...' 记作职场拦人聊事的地道开场白。"
+        "tip": "听法提示：把 'While I have you...' 记作职场拦人聊事的地道开场白。",
+        "audioStart": 2,
+        "audioEnd": 6.62
       },
       {
         "time": 7,
         "tag": "辅音连缀 + 科技职场高频词",
         "title": "Richard's just tasked me with streamlining productivity and balancing headcount",
         "desc": "'Richard's just tasked me' 连续三个 s/t 簇，tasked 的 -ed (/t/) 在 me 前失去爆破，听起来像 /tæskmi/；headcount（人员编制）和 streamlining productivity 是硅谷最高频的 HR 术语。",
-        "tip": "听法提示：task someone with doing = 把某项任务指派给某人，听到 tasked me with 就知道后面是工作职责。"
+        "tip": "听法提示：task someone with doing = 把某项任务指派给某人，听到 tasked me with 就知道后面是工作职责。",
+        "audioStart": 5.97,
+        "audioEnd": 10.89
       },
       {
         "time": 15,
         "tag": "主语省略 + 弱读连读",
         "title": "Just seems odd, considering that the agile board is showing that you have a massive backlog",
         "desc": "句首省略了 It，且 Just seems 的 t 被吞掉（/dʒʌs siːmz/）；两次出现 'that' 引导从句，均弱读为极轻的 /ðət/；'have a' 连读成 /hævə/。",
-        "tip": "听法提示：口语里 '(It) just seems odd / weird' 经常吞掉句首 It，直接从 seems 抓谓语。"
+        "tip": "听法提示：口语里 '(It) just seems odd / weird' 经常吞掉句首 It，直接从 seems 抓谓语。",
+        "audioStart": 14.25,
+        "audioEnd": 19.89
       },
       {
         "time": 24,
         "tag": "失爆 + 书面语冷幽默",
         "title": "more concerned with being right than being fast ... To wit: are we done?",
         "desc": "'concerned with' 中 d 不完全爆破；'right than' 中 t 做喉塞停顿；接着突然甩出老派法律/书面词 'To wit'（即/具体来说，读作 /tə wɪt/），引出赶人走的那句 'Are we done?'。",
-        "tip": "听法提示：be concerned with A than B = 比起 B 更看重 A，重音落在对比词 right 和 fast 上。"
+        "tip": "听法提示：be concerned with A than B = 比起 B 更看重 A，重音落在对比词 right 和 fast 上。",
+        "audioStart": 24.25,
+        "audioEnd": 30.24
       },
       {
         "time": 38,
         "tag": "定语从句连击 + 吞音",
         "title": "self-taught coder who looks down on anyone who's taken a class",
         "desc": "'self-taught' 中 t 失爆；'coder' 的 d 接近轻快音；'looks down on anyone' 连读成 /lʊksˈdaʊnɑːnˈeniwʌn/；'who's taken a' 是 who has taken a 的缩读，连成 /huːzˈteɪkənə/。",
-        "tip": "听法提示：who's + 过去分词 = who has done（已经做过某事的人），不要误听成 who is。"
+        "tip": "听法提示：who's + 过去分词 = who has done（已经做过某事的人），不要误听成 who is。",
+        "audioStart": 41.76,
+        "audioEnd": 46.14
       },
       {
         "time": 46,
         "tag": "缩读 + 意识形态长词",
         "title": "probably an atheist ... claim to be an anarcho-capitalist",
         "desc": "'probably an' 快速缩读成 /ˈprɑːbliən/；'atheist' 读作 /ˈeɪθiɪst/（注意中间是 /θ/）；'anarcho-capitalist'（无政府资本主义者）前面连着 'be an'，三个 an/a 音节紧挨在一起 /biən əˈnɑːrkoʊ/。",
-        "tip": "听法提示：遇到长复合词（anarcho-capitalist）时先抓后半截熟悉的 capitalist，再结合转折 'but you work here and pay taxes' 就能秒懂笑点。"
+        "tip": "听法提示：遇到长复合词（anarcho-capitalist）时先抓后半截熟悉的 capitalist，再结合转折 'but you work here and pay taxes' 就能秒懂笑点。",
+        "audioStart": 48.67,
+        "audioEnd": 52.92
       },
       {
         "time": 105,
@@ -2941,42 +3011,54 @@
         "tag": "喉塞音 + 缩读",
         "title": "I'm not mad. I just want to know.",
         "desc": "not 的 t 变成喉塞音，听起来像 /nɑːʔ/；just 的 t 夹在辅音之间被吞掉，读作 /dʒʌs/；want to 缩读成 /ˈwɑːnə/。整句像 /aɪm nɑːʔ mæd. aɪ dʒʌs ˈwɑːnə noʊ/。",
-        "tip": "听法提示：美式口语里 mad 常等于 angry；听到 wanna 要自动还原成 want to。"
+        "tip": "听法提示：美式口语里 mad 常等于 angry；听到 wanna 要自动还原成 want to。",
+        "audioStart": 4.05,
+        "audioEnd": 7.41
       },
       {
         "time": 17,
         "tag": "同化",
         "title": "How'd you even know it was broken?",
         "desc": "How'd you = How did you，d 和 you 的 y 同化成 /dʒ/，整体读作 /haʊdʒə/；it was 弱读成 /ɪtwəz/；broken 的 -en 很轻 /ˈbroʊkən/。",
-        "tip": "听法提示：did you / would you / could you 常变成 /dʒə/ 的音，比如 /ˈdɪdʒə/、/ˈwʊdʒə/，先抓住后面的动词 know。"
+        "tip": "听法提示：did you / would you / could you 常变成 /dʒə/ 的音，比如 /ˈdɪdʒə/、/ˈwʊdʒə/，先抓住后面的动词 know。",
+        "audioStart": 18.1,
+        "audioEnd": 20.52
       },
       {
         "time": 20,
         "tag": "闪音 + 连读",
         "title": "it's sitting right in front of us",
         "desc": "sitting 中的 tt 在美式发音里闪音化成 /ˈsɪɾɪŋ/，像“西停”；right in 连读成 /raɪɾɪn/；front of us 中 t 吞掉，连成 /ˈfrʌnəvəs/。",
-        "tip": "听法提示：t 夹在两个元音之间，美式常变成轻轻的 /ɾ/，和中文的“d/l”有点像。"
+        "tip": "听法提示：t 夹在两个元音之间，美式常变成轻轻的 /ɾ/，和中文的“d/l”有点像。",
+        "audioStart": 19.87,
+        "audioEnd": 22.08
       },
       {
         "time": 25,
         "tag": "吞音 + 插入语",
         "title": "If it matters—probably not.",
         "desc": "matters 闪音化成 /ˈmæɾərz/；probably 口语中常从三个音节缩成 /ˈprɑːbli/；last one 中 t 吞掉，像 /ˈlæswʌn/。“If it matters—probably not” 是自问自答的插入语：如果有用的话——大概没用。",
-        "tip": "听法提示：说话人插入的小短语常语速更快、音调更低，听懂主句 April was the last one to use it 就抓住了重点。"
+        "tip": "听法提示：说话人插入的小短语常语速更快、音调更低，听懂主句 April was the last one to use it 就抓住了重点。",
+        "audioStart": 24.88,
+        "audioEnd": 27.18
       },
       {
         "time": 35,
         "tag": "弱读",
         "title": "Let me pay for it, Ron.",
         "desc": "Let me 口语常读成 /ˈlemi/，t 完全消失；for 弱读成 /fər/；pay for it 连成 /ˈpeɪfərɪt/。",
-        "tip": "听法提示：let me 听起来像 lemme，gimme = give me，都是高频口语缩读。"
+        "tip": "听法提示：let me 听起来像 lemme，gimme = give me，都是高频口语缩读。",
+        "audioStart": 36.25,
+        "audioEnd": 37.68
       },
       {
         "time": 53,
         "tag": "习语 + 文化梗",
         "title": "at each other's throats ... a pig head on a stick",
         "desc": "be at each other's throats 字面是“掐着对方的喉咙”，意思是吵得不可开交；each other's 连读成 /iːtʃˈʌðərz/。war paint 和 a pig head on a stick 都在调侃小说《蝇王》（Lord of the Flies）里孩子们变得野蛮内斗的场面。",
-        "tip": "听法提示：罗恩的独白语速平稳、几乎没有情绪，冷幽默藏在内容里——先抓 predict、throats、pig head 这几个重读的实词。"
+        "tip": "听法提示：罗恩的独白语速平稳、几乎没有情绪，冷幽默藏在内容里——先抓 predict、throats、pig head 这几个重读的实词。",
+        "audioStart": 56.95,
+        "audioEnd": 60.39
       }
     ],
     "transcript": [
@@ -3513,42 +3595,54 @@
         "tag": "缩读 + 连读",
         "title": "so you're gonna call me out in front of everyone",
         "desc": "you're gonna 缩读成 /jərˈɡʌnə/；call me out 三个词连成 /ˈkɔːlmiˈaʊt/；front of 中 t 吞掉，读作 /ˈfrʌnəv/。整句语速很快，只有 late、call out、everyone 被重读。",
-        "tip": "听法提示：gonna = going to，后面紧跟动词；抓住 call ... out 这个短语动词，就知道他在抱怨被当众批评。"
+        "tip": "听法提示：gonna = going to，后面紧跟动词；抓住 call ... out 这个短语动词，就知道他在抱怨被当众批评。",
+        "audioStart": 1.45,
+        "audioEnd": 3.84
       },
       {
         "time": 17,
         "tag": "闪音 + h 脱落",
         "title": "I got him to confess in 20 minutes",
         "desc": "got him 中 him 的 h 脱落，t 在两元音间闪音化，听起来像 /ˈɡɑːɾɪm/；to 弱读 /tə/；twenty 美式口语常省略 t，读作 /ˈtwɛni/。",
-        "tip": "听法提示：him / her / his 在句中常丢掉 h，听到 'gotim'、'toldim' 要自动还原成 got him、told him。"
+        "tip": "听法提示：him / her / his 在句中常丢掉 h，听到 'gotim'、'toldim' 要自动还原成 got him、told him。",
+        "audioStart": 17.44,
+        "audioEnd": 19.59
       },
       {
         "time": 19,
         "tag": "同化 + 虚拟语气",
         "title": "if the sergeant hadn't caught your mistake",
         "desc": "caught your 中 t + y 同化成 /tʃ/，读作 /ˈkɑːtʃər/；hadn't 的 t 吞掉，像 /ˈhædən/。'if ... hadn't done' 是与过去事实相反的虚拟语气：意思是警司其实发现了错误。",
-        "tip": "听法提示：t/d 后接 you/your 时常变成 /tʃ/ /dʒ/，如 caught you /ˈkɑːtʃu/、did you /ˈdɪdʒu/。"
+        "tip": "听法提示：t/d 后接 you/your 时常变成 /tʃ/ /dʒ/，如 caught you /ˈkɑːtʃu/、did you /ˈdɪdʒu/。",
+        "audioStart": 21.52,
+        "audioEnd": 24.06
       },
       {
         "time": 32,
         "tag": "连读 + 习语",
         "title": "Can you tell which is which?",
         "desc": "Can you 弱读成 /kənjə/；which is which 三词连成一个节奏单元 /ˈwɪtʃɪzˈwɪtʃ/，两个 which 重读，is 几乎只剩 /ɪz/。tell 在这里是“分辨”的意思。",
-        "tip": "听法提示：tell A from B / tell which is which 中的 tell 不是“告诉”，而是“区分”。"
+        "tip": "听法提示：tell A from B / tell which is which 中的 tell 不是“告诉”，而是“区分”。",
+        "audioStart": 32.11,
+        "audioEnd": 35.76
       },
       {
         "time": 41,
         "tag": "幽默 + 弱读",
         "title": "undies, comma, dirty ... undies, comma, clean",
         "desc": "霍尔特面无表情地把杰克文件夹上的标签连标点一起念出来，comma /ˈkɑːmə/ 就是“逗号”。won't /woʊnt/ 要和 want /wɑːnt/ 区分；confuse it with 连读成 /kənˈfjuːzɪtwɪð/。",
-        "tip": "听法提示：霍尔特语调平直、几乎没有起伏，笑点藏在内容里，不在语气里——听冷面幽默要专注于字面意思。"
+        "tip": "听法提示：霍尔特语调平直、几乎没有起伏，笑点藏在内容里，不在语气里——听冷面幽默要专注于字面意思。",
+        "audioStart": 42.63,
+        "audioEnd": 45.96
       },
       {
         "time": 59,
         "tag": "喉塞音 + 同化",
         "title": "Get rid of the mouse and get your act together. Now.",
         "desc": "第一个 get 的 t 变成喉塞音，get rid of 像 /ɡeʔˈrɪdəv/；get your 同化成 /ˈɡetʃər/；act together 中 ct 后的 t 与 together 的 t 合并，几乎不爆破。最后单独的 Now 重读、下降调，表示命令。",
-        "tip": "听法提示：get your act together 是高频习语，整体记成 /ˈɡetʃərˈæktəˈɡeðər/。"
+        "tip": "听法提示：get your act together 是高频习语，整体记成 /ˈɡetʃərˈæktəˈɡeðər/。",
+        "audioStart": 59.53,
+        "audioEnd": 64
       }
     ],
     "transcript": [
@@ -4019,42 +4113,54 @@
         "tag": "正式用语 + 弱读",
         "title": "in order to expedite these negotiations",
         "desc": "'in order to' 中 to 弱读成 /tə/，整体像 /ɪnˈɔːrdərtə/；expedite /ˈekspədaɪt/ 重音在首音节，后面 negotiations 是长词，重音在 /ˈeɪ/。",
-        "tip": "听法提示：商务谈判开场常用正式词，先抓住 expedite（加快）和 offer 两个关键词即可听懂意图。"
+        "tip": "听法提示：商务谈判开场常用正式词，先抓住 expedite（加快）和 offer 两个关键词即可听懂意图。",
+        "audioStart": 0.25,
+        "audioEnd": 3.99
       },
       {
         "time": 9,
         "tag": "耳语 / 低音量",
         "title": "Never accept their first offer",
         "desc": "压低声音的耳语缺少声带振动，元音变弱，但每个实词都被重读：NEVER / ACCEPT / FIRST / OFFER。first offer 连读成 /fɜːrstɔːfər/。",
-        "tip": "听法提示：耳语时别找语调，靠重读的实词拼出意思。"
+        "tip": "听法提示：耳语时别找语调，靠重读的实词拼出意思。",
+        "audioStart": 10.54,
+        "audioEnd": 12.99
       },
       {
         "time": 16,
         "tag": "连读 + 缩读",
         "title": "Are you kidding me? ... I don't even wanna hear",
         "desc": "'Are you' 连成 /ɑːrjə/；kidding 的 dd 闪音化成 /ˈkɪɾɪŋ/；'want to' 缩读成 wanna /ˈwɑːnə/；don't even 中 t 吞掉。",
-        "tip": "听法提示：Are you kidding me? 是高频整句，当作一个词 /ɑːrjəˈkɪɾɪŋmi/ 来记。"
+        "tip": "听法提示：Are you kidding me? 是高频整句，当作一个词 /ɑːrjəˈkɪɾɪŋmi/ 来记。",
+        "audioStart": 16.29,
+        "audioEnd": 20.39
       },
       {
         "time": 44,
         "tag": "习语 / 扑克术语",
         "title": "I'll see your situation and I'll raise you a situation",
         "desc": "'see' 在扑克里是“跟注”，'raise' 是“加注”。I'll 读成很轻的 /aɪl/，raise you a 连读成 /reɪzjuə/。迈克尔借用对方的 situation 一词反击。",
-        "tip": "听法提示：听到 'I'll see your ... and raise you ...' 就知道对方在“你来我往、加码回击”。"
+        "tip": "听法提示：听到 'I'll see your ... and raise you ...' 就知道对方在“你来我往、加码回击”。",
+        "audioStart": 44.98,
+        "audioEnd": 48.99
       },
       {
         "time": 53,
         "tag": "清化 + 连读",
         "title": "you're going to have to explain to them",
         "desc": "'have to' 中 v 受后面清辅音影响清化成 /f/，读作 /ˈhæftə/；going to 这里没缩成 gonna，但 to 弱读 /tə/；them 弱读成 /ðəm/ 甚至 /əm/。",
-        "tip": "听法提示：have to 几乎永远读 /ˈhæftə/，has to 读 /ˈhæstə/。"
+        "tip": "听法提示：have to 几乎永远读 /ˈhæftə/，has to 读 /ˈhæstə/。",
+        "audioStart": 54.58,
+        "audioEnd": 56.61
       },
       {
         "time": 62,
         "tag": "闪音 + 重读对比",
         "title": "I don't need to wait out Dunder Mifflin. I think I just have to wait out you.",
         "desc": "wait out 中 t 在两元音间闪音化，听起来像 /weɪdaʊt/；need to 中 d 与 t 合并成一个 /niːtə/；句尾 you 重读，与前句 Dunder Mifflin 形成对比。",
-        "tip": "听法提示：英语靠重读表达对比，句尾突然加重的词往往就是说话人真正的重点。"
+        "tip": "听法提示：英语靠重读表达对比，句尾突然加重的词往往就是说话人真正的重点。",
+        "audioStart": 64.24,
+        "audioEnd": 68
       }
     ],
     "transcript": [
@@ -4434,42 +4540,54 @@
         "tag": "介词弱读 + 连读",
         "title": "first in my radar class in the Navy, and that was a class of 20",
         "desc": "'first in' 连读，'was a' 弱读连成 /wəzə/，'class of 20' 中 of 弱读成极轻的 /ə/，听起来像 /klæsə ˈtwenti/。",
-        "tip": "听法提示：英语中 'a class of + 数字' 表示“一个多少人的班”，of 几乎听不到 /v/ 音。"
+        "tip": "听法提示：英语中 'a class of + 数字' 表示“一个多少人的班”，of 几乎听不到 /v/ 音。",
+        "audioStart": 117.37,
+        "audioEnd": 122.28
       },
       {
         "time": 131,
         "tag": "口语缩读 + 节奏停顿",
         "title": "I'm the type of person... I'm gonna tell you that I don't know",
         "desc": "威尔·史密斯先举手缓和气氛，'type of' 弱读成 /taɪpə/；'going to' 缩读成 gonna /ˈɡʌnə/；'that I' 连读闪音化成 /ðædaɪ/。",
-        "tip": "听法提示：美剧里 'going to' 几乎 90% 都会读成 gonna，'tell you' 常连读成 /ˈteljə/。"
+        "tip": "听法提示：美剧里 'going to' 几乎 90% 都会读成 gonna，'tell you' 常连读成 /ˈteljə/。",
+        "audioStart": 131.91,
+        "audioEnd": 135.56
       },
       {
         "time": 135,
         "tag": "美式同化连读",
         "title": "But I bet you what: I know how to find the answer",
         "desc": "'bet you' 发生 t + y 同化，读作 /ˈbetʃə/；'how to' 弱读成 /haʊdə/；接着他故意放慢并重读 'And I WILL find the answer' 表达决心。",
-        "tip": "听法提示：把 'bet you' (/ˈbetʃə/) 当成一个整体听，常用于强调接下来的承诺。"
+        "tip": "听法提示：把 'bet you' (/ˈbetʃə/) 当成一个整体听，常用于强调接下来的承诺。",
+        "audioStart": 135.79,
+        "audioEnd": 139.68
       },
       {
         "time": 143,
         "tag": "高频职场收尾问句",
         "title": "Is that fair enough?",
         "desc": "句首 Is that 读得很轻快，'fair enough' 连读成 /ˌferɪˈnʌf/，用来在阐述完观点后征求对方认同。",
-        "tip": "听法提示：这是欧美职场和日常谈判极常用的收尾句，记熟它的连读节奏 /ferɪˈnʌf/。"
+        "tip": "听法提示：这是欧美职场和日常谈判极常用的收尾句，记熟它的连读节奏 /ferɪˈnʌf/。",
+        "audioStart": 143.65,
+        "audioEnd": 145.16
       },
       {
         "time": 149,
         "tag": "虚拟语气 + 连读吞音",
         "title": "What would you say if a guy walked in for an interview without a shirt on, and I hired him?",
         "desc": "老高管语速沉稳但连读很密：'would you' 同化成 /ˈwʊdʒə/，'walked in' 连读 /wɔːktɪn/，'without a shirt on' 连读 /wɪˈðaʊdə ʃɜːrdɑːn/，'hired him' 中 h 脱落成 /ˈhaɪərdɪm/。",
-        "tip": "听法提示：注意 'hired him' 的 h 击穿脱落，听到 /ˈhaɪərdɪm/ 要立刻反应是 hired him。"
+        "tip": "听法提示：注意 'hired him' 的 h 击穿脱落，听到 /ˈhaɪərdɪm/ 要立刻反应是 hired him。",
+        "audioStart": 149.11,
+        "audioEnd": 157.22
       },
       {
         "time": 162,
         "tag": "情态动词完成式缩读（神回复）",
         "title": "He must've had on some really nice pants.",
         "desc": "'must have' 缩读成 must've /ˈmʌstəv/（甚至轻到像 /ˈmʌstə/），后面紧跟 'had on'（穿着，连读 /hædɑːn/）。整句靠机智幽默化解了没穿正装的尴尬。",
-        "tip": "听法提示：'must have + 过去分词' 在口语里永远缩读成 /ˈmʌstəv/，表示“他当时肯定……”。"
+        "tip": "听法提示：'must have + 过去分词' 在口语里永远缩读成 /ˈmʌstəv/，表示“他当时肯定……”。",
+        "audioStart": 162.81,
+        "audioEnd": 165.7
       }
     ],
     "transcript": [
@@ -4664,42 +4782,54 @@
         "tag": "快速列举 + 弱读连读",
         "title": "sawing, hammering, eating out of a lunch pail",
         "desc": "谢尔顿兴致勃勃一口气连说三个动名词，'eating out of a' 读得极快，out of a 常缩读成 /ˈaʊdəvə/，容易漏掉介词。",
-        "tip": "听法提示：听到 'out of a' 整块直接对应 /ˈaʊdəvə/，不要逐词拆分。"
+        "tip": "听法提示：听到 'out of a' 整块直接对应 /ˈaʊdəvə/，不要逐词拆分。",
+        "audioStart": 60.17,
+        "audioEnd": 64.26
       },
       {
         "time": 62,
         "tag": "书面高级词密集轰炸",
         "title": "perched precariously on a girder high above the metropolis",
         "desc": "谢尔顿故意用文学化大词形容工地吃午饭（precariously 危险地、girder 钢梁、metropolis 大都市），属于典型“用词书卷气 + 语速快”的听力难点。",
-        "tip": "听法提示：遇到生僻修饰词别卡住，先抓核心画面 sit ... high above。"
+        "tip": "听法提示：遇到生僻修饰词别卡住，先抓核心画面 sit ... high above。",
+        "audioStart": 65.69,
+        "audioEnd": 71.74
       },
       {
         "time": 68,
         "tag": "美式生活/装修行业词",
         "title": "putting up sheetrock at a housing project in Rosemead",
         "desc": "中介大姐立刻泼冷水，'putting up'（安装/钉上）中 t 闪音化成 /ˈpʊdɪŋʌp/，紧接装修词 sheetrock（石膏板）和加州地名 Rosemead。",
-        "tip": "听法提示：下一句谢尔顿自己反问 'What's sheetrock?'，刚好帮我们把生词重点标出来。"
+        "tip": "听法提示：下一句谢尔顿自己反问 'What's sheetrock?'，刚好帮我们把生词重点标出来。",
+        "audioStart": 72.13,
+        "audioEnd": 77.58
       },
       {
         "time": 82,
         "tag": "职场过渡短语 + 连续弱读",
         "title": "Moving on. How about doing deliveries for a florist?",
         "desc": "'Moving on' 干净利落表示“算了换下一个”；'How about' 常缩读成 /haʊbaʊt/，'for a' 弱读成 /fərə/。",
-        "tip": "听法提示：美剧面试或开会中听到 Moving on，马上知道话题要切换了。"
+        "tip": "听法提示：美剧面试或开会中听到 Moving on，马上知道话题要切换了。",
+        "audioStart": 82.45,
+        "audioEnd": 88.78
       },
       {
         "time": 95,
         "tag": "口语高频连读吞音",
         "title": "let me just ask you a question",
         "desc": "'let me' 缩读成 lemme /ˈlemi/，'just ask' 中 t 失爆，'ask you a' 连读成 /ˈæskjuə/，整句语速很顺滑。",
-        "tip": "听法提示：把 'let me just ask you' 记成固定节奏块 /lemi dʒəs ˈæskju/。"
+        "tip": "听法提示：把 'let me just ask you' 记成固定节奏块 /lemi dʒəs ˈæskju/。",
+        "audioStart": 96.73,
+        "audioEnd": 99.54
       },
       {
         "time": 100,
         "tag": "超长专业头衔 + 傲娇反差",
         "title": "senior theoretical particle physicist ... in layman's terms, string theory",
         "desc": "谢尔顿一口气报出五个词的学术头衔，又用 'in layman's terms'（通俗来说）假装降维解释成“弦理论”，学术词多且重音密集。",
-        "tip": "听法提示：'in layman's terms' 是欧美职场和播客里极其好用的高频表达，值得整组背下来。"
+        "tip": "听法提示：'in layman's terms' 是欧美职场和播客里极其好用的高频表达，值得整组背下来。",
+        "audioStart": 100.33,
+        "audioEnd": 104.46
       }
     ],
     "transcript": [
@@ -4967,42 +5097,54 @@
         "tag": "反讽重复 + 冷场停顿",
         "title": "\"This stuff\"? Oh, okay, I see.",
         "desc": "Miranda 轻声重复 Andy 说错的 'this stuff'（这些玩意儿），紧接着用极轻的 'Oh, okay, I see' 开启整段封神独白。表面客气，实则暴风雨前夕。",
-        "tip": "听法提示：英美职场里，老板说 'Oh, okay, I see' 往往不是理解你，而是准备教育你了。"
+        "tip": "听法提示：英美职场里，老板说 'Oh, okay, I see' 往往不是理解你，而是准备教育你了。",
+        "audioStart": 81.33,
+        "audioEnd": 87.7
       },
       {
         "time": 88,
         "tag": "轻快插入语 + 毒舌形容词",
         "title": "select, I don't know, that lumpy blue sweater, for instance",
         "desc": "插入语 'I don't know' 读得极轻极快（像 /aɪdəˈnoʊ/），用来营造漫不经心的轻蔑感，紧接着抛出尖锐形容词 lumpy（松垮鼓包）。",
-        "tip": "听法提示：听到快语速插入语 I don't know 时直接跨过去，接上后面的核心名词。"
+        "tip": "听法提示：听到快语速插入语 I don't know 时直接跨过去，接上后面的核心名词。",
+        "audioStart": 93.77,
+        "audioEnd": 97.82
       },
       {
         "time": 96,
         "tag": "抽象长句表达",
         "title": "take yourself too seriously to care about what you put on your back",
         "desc": "用了 'too ... to ...'（太……以至于不……）结构，加上地道表达 'take yourself seriously'（把自己当回事）和 'put on your back'（穿在身上）。",
-        "tip": "听法提示：听到 too ... to ... 就立刻预判后面是否定含义“懒得去管……”。"
+        "tip": "听法提示：听到 too ... to ... 就立刻预判后面是否定含义“懒得去管……”。",
+        "audioStart": 99.49,
+        "audioEnd": 103.18
       },
       {
         "time": 105,
         "tag": "颜色专有名词连击",
         "title": "not turquoise, not lapis, it's actually cerulean",
         "desc": "连续抛出三个生僻颜色词：turquoise (/ˈtɜːrkwɔɪz/ 松石绿)、lapis (/ˈlæpɪs/ 青金石蓝)、cerulean (/səˈruːliən/ 蔚蓝)，盲听极易瞬间懵掉。",
-        "tip": "听法提示：遇到不认识的并列专有名词，通过 'not A, not B, it's actually C' 句型瞬间判断它们全是某种“蓝色”。"
+        "tip": "听法提示：遇到不认识的并列专有名词，通过 'not A, not B, it's actually C' 句型瞬间判断它们全是某种“蓝色”。",
+        "audioStart": 107.21,
+        "audioEnd": 111.62
       },
       {
         "time": 112,
         "tag": "法语时尚品牌发音",
         "title": "Oscar de la Renta / Yves Saint Laurent",
         "desc": "夹杂法语/西语设计师名，尤其是 Yves Saint Laurent 读作 /iːv sæ̃ lɔːˈrɒ̃/，按英文拼写根本听不出来，还穿插了 'wasn't it?' 的反问确认。",
-        "tip": "听法提示：遇到人名/品牌名别停下来纠结拼写，直接当成“设计师 X”跳过，保住主线理解。"
+        "tip": "听法提示：遇到人名/品牌名别停下来纠结拼写，直接当成“设计师 X”跳过，保住主线理解。",
+        "audioStart": 114.85,
+        "audioEnd": 117.78
       },
       {
         "time": 129,
         "tag": "高级动词画面感 + 密集连读",
         "title": "trickled on down / fished it out of some clearance bin",
         "desc": "连用三个极具画面感的动词短语形容潮流下沉：filter down（逐层渗透）、trickle down（涓滴下沉）、fish it out of（翻找出来），fished it out of 连读极紧。",
-        "tip": "听法提示：注意小品词 down 和 out，它们往往承担着整个短语的方向感和核心画面。"
+        "tip": "听法提示：注意小品词 down 和 out，它们往往承担着整个短语的方向感和核心画面。",
+        "audioStart": 136.69,
+        "audioEnd": 140.46
       }
     ],
     "transcript": [
@@ -5296,42 +5438,54 @@
         "tag": "语音双关梗",
         "title": "soup called pho (/fʌ/) → You told me not to say that word!",
         "desc": "越南河粉 pho 的标准读音是 /fʌ/（不是 /foʊ/），小女孩 Lily 以为大人在说 f-word 脏话，所以脱口而出“你以前不让我说那个词”。",
-        "tip": "听法提示：遇到外来食物词时，注意按原语言发音，不要按拼写脑补。"
+        "tip": "听法提示：遇到外来食物词时，注意按原语言发音，不要按拼写脑补。",
+        "audioStart": 3.41,
+        "audioEnd": 7.86
       },
       {
         "time": 12,
         "tag": "长插入语 + 尴尬急促语速",
         "title": "and as I'm saying that, I'm hoping you're from Vietnam",
         "desc": "Mitchell 意识到自己默认亚裔服务员是越南人可能失礼，语速突然加快，'as I'm saying that' 连读成 /æzaɪmˈseɪɪŋðæt/。",
-        "tip": "听法提示：人物尴尬时的“快速找补”往往信息密度高，抓主句 hoping you're from Vietnam。"
+        "tip": "听法提示：人物尴尬时的“快速找补”往往信息密度高，抓主句 hoping you're from Vietnam。",
+        "audioStart": 15.73,
+        "audioEnd": 18.54
       },
       {
         "time": 23,
         "tag": "多人重叠抢话",
         "title": "I hate Vietnam! — Lily, honey, we don't hate...",
         "desc": "孩子大喊、大人急着压低声音打断，几个人声音叠在一起，句子只说一半就被截断。",
-        "tip": "听法提示：抢话时不用听清每个人的半截话，抓声量最大的核心冲突句。"
+        "tip": "听法提示：抢话时不用听清每个人的半截话，抓声量最大的核心冲突句。",
+        "audioStart": 23.33,
+        "audioEnd": 27.14
       },
       {
         "time": 34,
         "tag": "西语口音特征",
         "title": "Gloria: celebrate the culture of your ancestors",
         "desc": "Gloria 带有浓重哥伦比亚西班牙语口音，重音更饱满、辅音 /v/ 常接近 /b/，而且情绪上来后几乎不停顿。",
-        "tip": "听法提示：适应非母语口音是真实英文听力的关键，别纠结单个音素，抓关键词 culture / ancestors。"
+        "tip": "听法提示：适应非母语口音是真实英文听力的关键，别纠结单个音素，抓关键词 culture / ancestors。",
+        "audioStart": 36.45,
+        "audioEnd": 39.98
       },
       {
         "time": 53,
         "tag": "重音强调 + 语速紧凑",
         "title": "Nobody's going anywhere until she finishes the whole soup",
         "desc": "'going anywhere' 连读紧凑，Gloria 把重音全压在 nobody 和 whole soup 上，语气斩钉截铁。",
-        "tip": "听法提示：'nobody's going anywhere' 是美剧高频固搭，意为“谁都不准走”。"
+        "tip": "听法提示：'nobody's going anywhere' 是美剧高频固搭，意为“谁都不准走”。",
+        "audioStart": 54.89,
+        "audioEnd": 58.1
       },
       {
         "time": 58,
         "tag": "高语速连珠炮 + 情绪爆发",
         "title": "That's the problem with this country: nobody cares where they come from...",
         "desc": "Gloria 借题发挥，一口气连说四个分句，没有换气停顿，语速达到全段峰值。",
-        "tip": "听法提示：听情绪爆发段时，顺着逻辑词（nobody / they just / and they）切块理解。"
+        "tip": "听法提示：听情绪爆发段时，顺着逻辑词（nobody / they just / and they）切块理解。",
+        "audioStart": 59.77,
+        "audioEnd": 63.82
       }
     ],
     "transcript": [
@@ -5573,42 +5727,54 @@
         "tag": "口语反讽 + 快速起句",
         "title": "So I have a flaw, big deal!",
         "desc": "Chandler 刚被大家吐槽抽烟，一开口就用 'So...' 表示“那又怎样”，接着用 'big deal'（有什么大不了）反讽，语速急促。",
-        "tip": "听法提示：遇到句首 'So + 陈述句'，多半带防卫/反驳语气，不是“所以”。"
+        "tip": "听法提示：遇到句首 'So + 陈述句'，多半带防卫/反驳语气，不是“所以”。",
+        "audioStart": 10,
+        "audioEnd": 13.32
       },
       {
         "time": 13,
         "tag": "复合词与辅音连缀",
         "title": "constant knuckle cracking isn't annoying",
         "desc": "knuckle 的 k 不发音（读 /ˈnʌkəl/），紧接着 cracking 的 /kr/ 爆破，再加上 isn't 弱读并和 annoying 连读成 /ˈɪzənəˈnɔɪɪŋ/。",
-        "tip": "听法提示：先抓主干词 cracking 和 annoying，中间的 isn't 往往只剩一个轻鼻音。"
+        "tip": "听法提示：先抓主干词 cracking 和 annoying，中间的 isn't 往往只剩一个轻鼻音。",
+        "audioStart": 14.05,
+        "audioEnd": 16.56
       },
       {
         "time": 16,
         "tag": "合成词 + 夸张重读",
         "title": "overpronouncing every single word",
         "desc": "over- + pronounce 组合成超长词 overpronouncing，Chandler 故意把节奏拉得很紧凑来吐槽 Ross。",
-        "tip": "听法提示：记住前缀 over- 表示“过度”，听到 over + 动词就能猜出是“太过了”。"
+        "tip": "听法提示：记住前缀 over- 表示“过度”，听到 over + 动词就能猜出是“太过了”。",
+        "audioStart": 16.93,
+        "audioEnd": 19.02
       },
       {
         "time": 25,
         "tag": "高频同化连读",
         "title": "why can't you accept me for this",
         "desc": "美语中 t + y 极易发生同化，'can't you' 听起来像 /ˈkæntʃə/，you 弱读成 /jə/；'for this' 中的 for 弱读成 /fər/。",
-        "tip": "听法提示：把 'can't you'、'don't you' 当成固定音块 /kæntʃə/、/doʊntʃə/ 来记。"
+        "tip": "听法提示：把 'can't you'、'don't you' 当成固定音块 /kæntʃə/、/doʊntʃə/ 来记。",
+        "audioStart": 26.53,
+        "audioEnd": 29.7
       },
       {
         "time": 41,
         "tag": "委婉表达 + 连续连读",
         "title": "I could live without it",
         "desc": "Rachel 用美剧高频委婉句 'I could live without it'（其实挺烦的）。without it 连读且 t 闪音化成 /wɪˈðaʊdɪt/。",
-        "tip": "听法提示：美式英语里夹在两个元音间的 t（如 without it）常读成轻快的 d 音。"
+        "tip": "听法提示：美式英语里夹在两个元音间的 t（如 without it）常读成轻快的 d 音。",
+        "audioStart": 43.09,
+        "audioEnd": 45.66
       },
       {
         "time": 58,
         "tag": "反问句语调陷阱",
         "title": "Oh, you do, do you?",
         "desc": "Joey 模仿 Ross 的腔调说 'Oh, you do, do you?'，全靠助动词 do 重复 + 拖长尾音来表达阴阳怪气。",
-        "tip": "听法提示：听力里遇到 'You do, do you?' 几乎都是质疑或调侃。"
+        "tip": "听法提示：听力里遇到 'You do, do you?' 几乎都是质疑或调侃。",
+        "audioStart": 57.97,
+        "audioEnd": 61.8
       }
     ],
     "transcript": [

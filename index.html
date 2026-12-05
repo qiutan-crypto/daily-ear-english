@@ -342,6 +342,10 @@
     .t-loop { background: var(--accent-soft); color: var(--accent); border: 1px solid transparent; border-radius: 8px; padding: 4px 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .t-loop.speaking { border-color: var(--accent); animation: kwPulse 1s ease-in-out infinite; }
     /* 整张句卡 / 盲听区 = 大按钮：点一下循环，再点停止（开车时不用找小按钮） */
+    .diff-item[data-loop] { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; transition: all .15s ease; }
+    .diff-item[data-loop]:active { transform: scale(0.99); }
+    .diff-item.speaking { border-color: var(--accent); border-width: 2px; background: linear-gradient(180deg, rgba(56,189,248,.16), #0f172a); box-shadow: 0 0 0 3px rgba(56,189,248,.18); }
+    .diff-item .t-loop-pill { display: inline-block; margin: 2px 0 8px; }
     .t-card[data-loop] { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
     .t-card[data-loop]:active { transform: scale(0.99); }
     .t-card.speaking { border-color: var(--accent); border-width: 2px; background: linear-gradient(180deg, rgba(56,189,248,.16), #0f172a); box-shadow: 0 0 0 3px rgba(56,189,248,.18); }
@@ -1421,7 +1425,7 @@
 
       const diffList = document.getElementById("diff-list");
       diffList.innerHTML = l.difficulties.map((d, idx) => `
-        <div class="diff-item">
+        <div class="diff-item" data-loop="d-${idx}" onclick="diffTap(event, ${idx})">
           <div class="diff-header">
             <span class="diff-tag">难点 ${idx + 1} · ${d.tag}</span>
             ${d.time !== undefined ? `
@@ -1431,6 +1435,7 @@
               </div>
             ` : ""}
           </div>
+          <span class="t-loop-pill" data-loop="d-${idx}"><span class="off">👆 点卡片循环${d.audioStart != null ? "这个短语 🎬" : "所在整句 🎬"}</span><span class="on">🔁 循环中 · 点卡片停止</span></span>
           <h4>${d.title}</h4>
           <p>${d.desc}</p>
           ${d.tip ? `<div class="diff-tip">💡 ${d.tip}</div>` : ""}
@@ -1817,6 +1822,19 @@
         const r = getClipRange(l);
         return { label: "整段盲听", text: "", start: r.start, end: r.end, gap: 2000, videoOnly: true };
       }
+      if (type === "d") {
+        const d = (l.difficulties || [])[+a];
+        if (!d) return null;
+        if (d.audioStart != null && d.audioEnd > d.audioStart)
+          return { label: `难点 ${+a + 1}：${d.title}`, text: d.title, start: d.audioStart, end: d.audioEnd, gap: 1000, videoOnly: true };
+        // 没有短语时间：循环难点所在的整句
+        const tr = l.transcript || [];
+        let k = tr.findIndex((t, i) => d.time >= t.time - 0.5 && d.time < getSentenceEnd(l, i));
+        if (k < 0) k = tr.reduce((best, t, i) => Math.abs(t.time - d.time) < Math.abs(tr[best].time - d.time) ? i : best, 0);
+        const t = tr[k];
+        return t ? { label: `难点 ${+a + 1}（第 ${k + 1} 句）`, text: t.en, start: t.time, end: getSentenceEnd(l, k), gap: 1200, videoOnly: true }
+                 : { label: `难点 ${+a + 1}`, text: d.title, start: d.time, end: d.time + 4, gap: 1200, videoOnly: true };
+      }
       if (type === "s") {
         const t = l.transcript[+a];
         return t && { label: `第 ${+a + 1} 句`, text: t.en, start: t.time, end: getSentenceEnd(l, +a), gap: 1200, videoOnly: true };
@@ -1848,6 +1866,14 @@
       const sel = window.getSelection && String(window.getSelection());
       if (sel && sel.trim()) return;
       toggleLoop("s-" + idx, ev);
+    }
+
+    // 深度难点卡片：整张卡 = 循环按钮
+    function diffTap(ev, idx) {
+      if (ev.target.closest("button, a, input, textarea")) return;
+      const sel = window.getSelection && String(window.getSelection());
+      if (sel && sel.trim()) return;
+      toggleLoop("d-" + idx, ev);
     }
 
     // 盲听遮罩整块：点一下循环整段，再点停止（拖进度条不算）
