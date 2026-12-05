@@ -357,6 +357,23 @@
     .blind-curtain { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
     .blind-curtain.speaking { box-shadow: inset 0 0 0 3px var(--accent); }
     .blind-curtain.speaking .pulse-ring { animation: kwPulse 1s ease-in-out infinite; }
+    /* 主框「正在循环」面板：词 / 难点 / 句子大字显示 */
+    .now-card { display: none; position: absolute; inset: 0; z-index: 12; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 16px 18px 12px; text-align: center; background: radial-gradient(circle at center, #1e293b 0%, #020617 100%); cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; box-shadow: inset 0 0 0 3px var(--accent); }
+    .player-wrapper.now-on .now-card { display: flex; }
+    .player-wrapper.now-on { min-height: 330px; transition: height .2s; }
+    .now-kind { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .04em; }
+    .now-big { font-size: 30px; font-weight: 800; color: var(--text); line-height: 1.25; max-width: 100%; overflow-wrap: anywhere; }
+    .now-big.sentence { font-size: 21px; font-weight: 700; }
+    .now-ipa { font-size: 15px; color: var(--text-muted); font-family: monospace; }
+    .now-sub { font-size: 15px; color: var(--text); opacity: .85; max-width: 100%; }
+    .now-round { font-size: 14px; font-weight: 700; color: #0f172a; background: var(--accent); border-radius: 999px; padding: 4px 14px; animation: kwPulse 1.2s ease-in-out infinite; }
+    .now-nav { display: flex; gap: 10px; width: 100%; max-width: 420px; margin-top: 4px; }
+    .now-nav button { flex: 1; padding: 12px 8px; font-size: 15px; font-weight: 700; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font-family: inherit; }
+    .now-hint { font-size: 11px; color: var(--text-muted); }
+    .repeat-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    .repeat-bar .lbl { font-size: 12px; color: var(--text-muted); }
+    .rep-btn { min-width: 42px; justify-content: center; }
+    .rep-btn.active, #auto-next-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 700; }
     .big-loop-card { display: flex; align-items: center; gap: 14px; width: 100%; margin: 12px 0 16px; padding: 22px 18px; border-radius: 14px; border: 2px dashed var(--accent); background: var(--accent-soft); color: var(--text); cursor: pointer; text-align: left; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; font-family: inherit; }
     .big-loop-card .ic { font-size: 34px; line-height: 1; }
     .big-loop-card .tt { font-size: 18px; font-weight: 700; }
@@ -610,6 +627,8 @@
 
       /* 保证 16:9 盲听遮罩在窄屏手机上不溢出、不截断按钮 */
       .player-wrapper { min-height: 225px; }
+      .player-wrapper.now-on { aspect-ratio: auto; height: 330px; }
+      .repeat-bar #auto-next-btn { flex-basis: 100%; }
       .blind-curtain { padding: 14px 16px; gap: 7px; }
       .blind-curtain h3 { font-size: 15px; }
       .blind-curtain p { display: none; }
@@ -646,6 +665,13 @@
       .kw-card { padding: 14px 14px 12px; }
       .kw-word { font-size: 17px; }
       .kw-toolbar { font-size: 12px; }
+      .now-big { font-size: 25px; }
+      .now-big.sentence { font-size: 17px; }
+      .now-sub { font-size: 13px; }
+      .now-ipa { font-size: 13px; }
+      .now-nav button { padding: 10px 6px; font-size: 14px; }
+      .repeat-bar .btn { flex: 1; min-height: 38px; padding: 8px 4px; font-size: 13px; }
+      .repeat-bar .lbl { width: 100%; }
       #loop-stop-btn { right: 12px; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 20px; font-size: 15px; border-radius: 14px; }
       .speed-btn { min-height: 38px; }
 
@@ -714,6 +740,18 @@
             </div>
             <button class="btn btn-primary" id="curtain-play-btn">🔁 点这里循环盲听整段</button>
           </div>
+          <div class="now-card" id="now-card" onclick="nowCardTap(event)">
+            <div class="now-kind" id="now-kind"></div>
+            <div class="now-big" id="now-big"></div>
+            <div class="now-ipa" id="now-ipa"></div>
+            <div class="now-sub" id="now-sub"></div>
+            <div class="now-round" id="now-round"></div>
+            <div class="now-nav">
+              <button onclick="loopStep(-1, event)">⏮ 上一个</button>
+              <button onclick="loopStep(1, event)">下一个 ⏭</button>
+            </div>
+            <div class="now-hint">点这块任意处停止</div>
+          </div>
         </div>
 
         <div class="controls-bar">
@@ -730,6 +768,15 @@
             <button class="btn speed-btn active" data-rate="1" onclick="setSpeed(1)">1.0x</button>
             <button class="btn speed-btn" data-rate="1.15" onclick="setSpeed(1.15)">1.15x</button>
           </div>
+        </div>
+        <div class="repeat-bar">
+          <span class="lbl">词 / 难点 / 句子 每个循环：</span>
+          <button class="btn rep-btn" data-rep="1" onclick="setRepeat(1)">1遍</button>
+          <button class="btn rep-btn" data-rep="3" onclick="setRepeat(3)">3遍</button>
+          <button class="btn rep-btn" data-rep="5" onclick="setRepeat(5)">5遍</button>
+          <button class="btn rep-btn" data-rep="10" onclick="setRepeat(10)">10遍</button>
+          <button class="btn rep-btn" data-rep="0" onclick="setRepeat(0)">∞</button>
+          <button class="btn" id="auto-next-btn" onclick="toggleAutoNext()">⏭ 自动下一个</button>
         </div>
       </section>
 
@@ -1371,6 +1418,7 @@
     }
 
     function selectLesson(id) {
+      if (typeof stopWordLoop === "function") stopWordLoop();
       currentLessonId = id;
       transcriptUnlocked = false;
       segmentStopTime = null;
@@ -1852,7 +1900,97 @@
       const btn = document.getElementById("loop-stop-btn");
       if (btn) btn.style.display = key ? "" : "none";
       updateCurtainLabel();
+      showNowCard(key);
       if (key) keepScreenOn(); else releaseScreen();
+    }
+
+    // ===== 自动循环设置：每项几遍 + 自动下一个 =====
+    let loopPrefs = { repeat: 3, autoNext: true };
+    try { Object.assign(loopPrefs, JSON.parse(localStorage.getItem("dailyear_loop_prefs") || "{}")); } catch (e) {}
+    function saveLoopPrefs() { try { localStorage.setItem("dailyear_loop_prefs", JSON.stringify(loopPrefs)); } catch (e) {} renderLoopPrefs(); }
+    function renderLoopPrefs() {
+      document.querySelectorAll(".rep-btn").forEach(b => b.classList.toggle("active", +b.dataset.rep === loopPrefs.repeat));
+      const a = document.getElementById("auto-next-btn");
+      if (a) { a.classList.toggle("active", loopPrefs.autoNext); a.textContent = loopPrefs.autoNext ? "⏭ 自动下一个：开" : "⏭ 自动下一个：关"; }
+      if (wordLoopIdx) updateNowRound(currentRound);
+    }
+    function setRepeat(n) { loopPrefs.repeat = n; saveLoopPrefs(); }
+    function toggleAutoNext() { loopPrefs.autoNext = !loopPrefs.autoNext; saveLoopPrefs(); }
+    function repeatLimit(key) { return key === "clip" || !loopPrefs.repeat ? Infinity : loopPrefs.repeat; }
+    setTimeout(renderLoopPrefs, 0);
+
+    // 同一类内容的播放顺序：关键词 / 难点 / 句子 / 句内难词
+    function loopSiblings(key) {
+      const l = getLesson();
+      const type = key.split("-")[0];
+      if (type === "kw") return l.keywords.map((_, i) => "kw-" + i);
+      if (type === "d") return (l.difficulties || []).map((_, i) => "d-" + i);
+      if (type === "s") return l.transcript.map((_, i) => "s-" + i);
+      if (type === "v") {
+        const out = [];
+        l.transcript.forEach((t, i) => (t.vocab || []).forEach((_, j) => out.push(`v-${i}-${j}`)));
+        return out;
+      }
+      return [key];
+    }
+    function nextLoopKey(key, dir) {
+      const list = loopSiblings(key);
+      const i = list.indexOf(key);
+      return i >= 0 ? list[i + dir] || null : null;
+    }
+    function loopStep(dir, ev) {
+      if (ev) ev.stopPropagation();
+      const key = wordLoopIdx;
+      if (!key) return;
+      const nk = nextLoopKey(key, dir);
+      if (!nk) { setStatus(dir > 0 ? "已经是最后一个" : "已经是第一个"); return; }
+      toggleLoop(nk);
+    }
+    // 一项循环够次数后：自动进下一项，或停止
+    function finishLoopItem(key) {
+      const nk = loopPrefs.autoNext ? nextLoopKey(key, 1) : null;
+      if (nk) { toggleLoop(nk); return; }
+      stopWordLoop();
+      setStatus(loopPrefs.autoNext ? "🎉 这一组全部循环完了" : "✅ 本项循环完成");
+    }
+
+    let currentRound = 0;
+    function nowInfo(key) {
+      const l = getLesson();
+      const [type, a, b] = key.split("-");
+      const list = loopSiblings(key);
+      const pos = `${list.indexOf(key) + 1}/${list.length}`;
+      if (type === "kw") { const k = l.keywords[+a]; return { kind: `🔑 关键词 ${pos}`, big: k.word, ipa: k.ipa, sub: k.meaning }; }
+      if (type === "d") { const d = l.difficulties[+a]; return { kind: `⚡ 难点 ${pos} · ${d.tag || ""}`, big: d.title, sentence: d.title.length > 28, ipa: "", sub: "" }; }
+      if (type === "s") { const t = l.transcript[+a]; return { kind: `📜 第 ${+a + 1} 句（${pos}）`, big: t.en, sentence: true, ipa: "", sub: showZh ? (t.zh || "") : "" }; }
+      if (type === "v") { const v = l.transcript[+a].vocab[+b]; return { kind: `🧩 难词 ${pos} · 第 ${+a + 1} 句`, big: v.word, ipa: v.ipa, sub: v.mean }; }
+      return null;
+    }
+    function showNowCard(key) {
+      const wrap = document.querySelector(".player-wrapper");
+      const info = key && key !== "clip" ? nowInfo(key) : null;
+      wrap.classList.toggle("now-on", !!info);
+      if (!info) return;
+      document.getElementById("now-kind").textContent = info.kind;
+      const big = document.getElementById("now-big");
+      big.textContent = info.big;
+      big.classList.toggle("sentence", !!info.sentence);
+      document.getElementById("now-ipa").textContent = info.ipa || "";
+      document.getElementById("now-sub").textContent = info.sub || "";
+      updateNowRound(currentRound);
+      // 主框不在屏幕里时（例如在下面点了卡片），滚回主框
+      const r = wrap.getBoundingClientRect();
+      if (r.bottom < 60 || r.top > window.innerHeight - 60) wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    function updateNowRound(round) {
+      const el = document.getElementById("now-round");
+      if (!el || !wordLoopIdx) return;
+      const lim = repeatLimit(wordLoopIdx);
+      el.textContent = `第 ${Math.max(1, round)} ${lim === Infinity ? "遍 · 无限循环" : "/ " + lim + " 遍"}${lim !== Infinity && loopPrefs.autoNext ? " · 然后自动下一个" : ""}`;
+    }
+    function nowCardTap(ev) {
+      if (ev.target.closest("button")) return;
+      stopWordLoop();
     }
 
     function updateCurtainLabel() {
@@ -1917,19 +2055,28 @@
       try {
         if (player && player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING) player.pauseVideo();
       } catch (e) {}
+      currentRound = 1;
       wordLoopIdx = key;
       const token = ++wordLoopToken;
       setLoopUI(key);
       const text = t.text.replace(/[\/…]+/g, " ").replace(/\s+/g, " ").trim();
+      let round = 0;
       const speakOnce = () => {
         if (token !== wordLoopToken) return;
+        round++;
+        currentRound = round;
+        updateNowRound(round);
         const u = new SpeechSynthesisUtterance(text);
         u.lang = "en-US";
         if (enVoice) u.voice = enVoice;
         u.rate = 0.85;
         u.onend = () => {
           if (token !== wordLoopToken) return;
-          wordLoopTimer = setTimeout(speakOnce, t.gap);
+          const done = round >= repeatLimit(key);
+          wordLoopTimer = setTimeout(() => {
+            if (token !== wordLoopToken) return;
+            if (done) finishLoopItem(key); else speakOnce();
+          }, t.gap);
         };
         u.onerror = (ev) => {
           if (token !== wordLoopToken) return;
@@ -1943,6 +2090,7 @@
 
     // 用视频原声循环：反复播放这一小段（关键词 / 难词 / 整句）
     function startVideoLoop(key, t) {
+      currentRound = 1;
       wordLoopIdx = key;
       const token = ++wordLoopToken;
       wordLoopVideo = true;
@@ -1953,6 +2101,8 @@
       const playOnce = () => {
         if (token !== wordLoopToken) return;
         round++;
+        currentRound = round;
+        updateNowRound(round);
         setStatus(`🔁 循环原声：${t.label} · 第 ${round} 遍（再点一次停止）`);
         const cnt = document.getElementById("clip-loop-count");
         if (cnt && key === "clip") cnt.textContent = `第 ${round} 遍`;
@@ -1972,7 +2122,11 @@
           if (cur >= t.end) {
             clearInterval(wordLoopPoll);
             player.pauseVideo();
-            wordLoopTimer = setTimeout(playOnce, t.gap);
+            const done = round >= repeatLimit(key);
+            wordLoopTimer = setTimeout(() => {
+              if (token !== wordLoopToken) return;
+              if (done) finishLoopItem(key); else playOnce();
+            }, t.gap);
           }
         }, 40);
       };
