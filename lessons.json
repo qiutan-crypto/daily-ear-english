@@ -1,5 +1,478 @@
 [
   {
+    "id": "day-15",
+    "day": "Day 15",
+    "title": "I'm Not Supposed to Be Here (向灵魂伴侣坦白)",
+    "show": "The Good Place《善地》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:07",
+    "clipStart": 41,
+    "clipEnd": 108,
+    "videoId": "TY36D6qc0dw",
+    "keywords": [
+      {
+        "word": "translates",
+        "ipa": "/trænzˈleɪts/",
+        "meaning": "translate：翻译",
+        "example": "This place just translates whatever you say into a language the other person can understand.",
+        "audioStart": 47.44,
+        "audioEnd": 48.16,
+        "audioKind": "word"
+      },
+      {
+        "word": "pursuit",
+        "ipa": "/pərˈsuːt/",
+        "meaning": "追求、追寻（in pursuit of …）",
+        "example": "I have spent my entire life in pursuit of fundamental truths about the universe.",
+        "audioStart": 60.08,
+        "audioEnd": 60.92,
+        "audioKind": "word"
+      },
+      {
+        "word": "fundamental",
+        "ipa": "/ˌfʌndəˈmentl/",
+        "meaning": "根本的、基础的",
+        "example": "...in pursuit of fundamental truths about the universe.",
+        "audioStart": 61.0,
+        "audioEnd": 61.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "soulmates",
+        "ipa": "/ˈsoʊlmeɪts/",
+        "meaning": "soulmate：灵魂伴侣",
+        "example": "And now we can actually learn about them together as soulmates.",
+        "audioStart": 68.28,
+        "audioEnd": 69.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "overwhelming",
+        "ipa": "/ˌoʊvərˈwelmɪŋ/",
+        "meaning": "令人难以招架的、情绪强烈到不知所措的",
+        "example": "It's overwhelming.",
+        "audioStart": 71.32,
+        "audioEnd": 72.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "betray",
+        "ipa": "/bɪˈtreɪ/",
+        "meaning": "背叛、出卖",
+        "example": "Say, \"I promise I will never betray you for any reason.\"",
+        "audioStart": 81.56,
+        "audioEnd": 82.2,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 46,
+        "tag": "语速 + 连读",
+        "title": "This place just translates whatever you say",
+        "desc": "just translates 中 just 的 t 吞掉 /dʒʌs trænzˈleɪts/；whatever you 闪音化连读 /wəˈɾevərju/；整句一口气说完，几乎没有停顿。",
+        "tip": "听法提示：先抓住主干 This place translates，whatever 引导的部分当作宾语整体去听。",
+        "audioStart": 46.69,
+        "audioEnd": 49.22
+      },
+      {
+        "time": 59,
+        "tag": "弱读 + 正式表达",
+        "title": "in pursuit of fundamental truths",
+        "desc": "in pursuit of 连成 /ɪnpərˈsuːɾəv/，pur 弱读 /pər/，of 只剩 /əv/；fundamental 读 /ˌfʌndəˈmentl/，结尾 tal 是成节辅音，没有元音。Chidi 是哲学教授，用词偏书面。",
+        "tip": "听法提示：in pursuit of 是固定搭配，听到 pursuit 就预判后面跟 of + 名词。",
+        "audioStart": 59.65,
+        "audioEnd": 62.46
+      },
+      {
+        "time": 64,
+        "tag": "弱读 them",
+        "title": "learn about them together",
+        "desc": "them 在句中弱读成 /əm/，about them 听起来像 /əˈbaʊɾəm/，t 还闪音化成轻 d；很多学习者会以为是 about 'em 或 a bottom。",
+        "tip": "听法提示：动词或介词后面的 /əm/ 多半是 them。",
+        "audioStart": 63.97,
+        "audioEnd": 66.9
+      },
+      {
+        "time": 74,
+        "tag": "闪音 + 语调",
+        "title": "no matter what, right?",
+        "desc": "matter 的 tt 闪音化 /ˈmæɾər/；no matter what 三个词连成一个节奏单位 /noʊˈmæɾərwʌt/；right? 句尾上扬，是在向对方讨要肯定答复。",
+        "tip": "听法提示：陈述句后面加 right? 上扬，等于“你说是不是？”，不是“右边”。",
+        "audioStart": 74.73,
+        "audioEnd": 77.02
+      },
+      {
+        "time": 89,
+        "tag": "同化",
+        "title": "cause you any harm",
+        "desc": "cause you 中 /z/ + /j/ 同化成 /ʒ/，读 /kɔːʒu/；you any 连读 /juˈeni/；harm 的 r 是美式卷舌 /hɑːrm/，说得又慢又重以示郑重。",
+        "tip": "听法提示：s/z 后面接 you 时常变成“shu/zhu”音，比如 miss you、cause you。",
+        "audioStart": 89.01,
+        "audioEnd": 91.78
+      },
+      {
+        "time": 98,
+        "tag": "连读 + 停顿",
+        "title": "There's been a big mistake. I'm not supposed to be here.",
+        "desc": "there's been 连成 /ðerzbɪn/；supposed to 中 d 与 t 合并读 /səˈpoʊstə/；be 和 here 之间停了好几秒——这是演员故意制造的戏剧停顿，也是整集的笑点核心。",
+        "tip": "听法提示：be supposed to 表示“本该”，听到 supposed 立即准备接一个动词原形。",
+        "audioStart": 98.17,
+        "audioEnd": 108
+      }
+    ],
+    "transcript": [
+      {
+        "time": 41,
+        "end": 45,
+        "en": "Your English is amazing.",
+        "zh": "你的英语太棒了。",
+        "vocab": [
+          {
+            "word": "amazing",
+            "ipa": "/əˈmeɪzɪŋ/",
+            "mean": "惊人的、太棒的",
+            "audioStart": 42.6,
+            "audioEnd": 44.0
+          }
+        ],
+        "note": "Eleanor 真心惊叹；your English 连读 /jərˈɪŋɡlɪʃ/，your 弱读成 /jər/；重音落在 amazing 的第二音节。"
+      },
+      {
+        "time": 43,
+        "end": 48,
+        "en": "Oh, I'm actually speaking French.",
+        "zh": "哦，其实我说的是法语。",
+        "vocab": [
+          {
+            "word": "actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "其实、实际上",
+            "audioStart": 45.2,
+            "audioEnd": 46.08
+          },
+          {
+            "word": "speaking",
+            "ipa": "/ˈspiːkɪŋ/",
+            "mean": "说（某种语言）",
+            "audioStart": 45.88,
+            "audioEnd": 46.44
+          }
+        ],
+        "note": "actually 口语里常缩成 /ˈækʃli/，中间音节几乎吞掉；Chidi 语气平和，带点学者式的解释口吻。"
+      },
+      {
+        "time": 46,
+        "end": 52,
+        "en": "This place just translates whatever you say into a language the other person can understand.",
+        "zh": "这个地方会把你说的任何话翻译成对方能听懂的语言。",
+        "vocab": [
+          {
+            "word": "translates",
+            "ipa": "/trænzˈleɪts/",
+            "mean": "翻译",
+            "audioStart": 47.44,
+            "audioEnd": 48.16
+          },
+          {
+            "word": "whatever",
+            "ipa": "/wətˈevər/",
+            "mean": "无论什么",
+            "audioStart": 47.96,
+            "audioEnd": 48.44
+          },
+          {
+            "word": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "mean": "理解、听懂",
+            "audioStart": 50.52,
+            "audioEnd": 51.2
+          }
+        ],
+        "note": "长句一口气说完；whatever you 连读 /wəˈɾevərju/，t 闪音化；other person 连成 /ʌðərˈpɜːrsn/；can 弱读 /kən/。"
+      },
+      {
+        "time": 50,
+        "end": 53,
+        "en": "So it's incredible. Whoa.",
+        "zh": "所以真是不可思议。哇哦。",
+        "vocab": [
+          {
+            "word": "incredible",
+            "ipa": "/ɪnˈkredəbl/",
+            "mean": "难以置信的、了不起的",
+            "audioStart": 51.48,
+            "audioEnd": 52.32
+          }
+        ],
+        "note": "so it's 连读 /soʊɪts/；incredible 重音在 cred；Whoa 只发出半截，是惊叹的语气词。"
+      },
+      {
+        "time": 52,
+        "end": 56,
+        "en": "And now I want to say this.",
+        "zh": "那现在我想说这个。",
+        "vocab": [
+          {
+            "word": "want to",
+            "ipa": "/ˈwɑːnə/",
+            "mean": "想要（口语 wanna）",
+            "audioStart": 54.08,
+            "audioEnd": 54.6
+          }
+        ],
+        "note": "want to 读成 wanna /ˈwɑːnə/；say this 中 this 稍重读，表示“接下来是重点”。"
+      },
+      {
+        "time": 55,
+        "end": 64,
+        "en": "Okay. Eleanor, I have spent my entire life in pursuit of fundamental truths about the universe,",
+        "zh": "好。Eleanor，我这一辈子都在追寻宇宙的根本真理，",
+        "vocab": [
+          {
+            "word": "entire",
+            "ipa": "/ɪnˈtaɪər/",
+            "mean": "整个的",
+            "audioStart": 58.84,
+            "audioEnd": 59.52
+          },
+          {
+            "word": "pursuit",
+            "ipa": "/pərˈsuːt/",
+            "mean": "追求、追寻",
+            "audioStart": 60.08,
+            "audioEnd": 60.92
+          },
+          {
+            "word": "fundamental",
+            "ipa": "/ˌfʌndəˈmentl/",
+            "mean": "根本的、基础的",
+            "audioStart": 61.0,
+            "audioEnd": 61.84
+          }
+        ],
+        "note": "have spent 中 have 弱读 /əv/；in pursuit of 连读 /ɪnpərˈsuːɾəv/，of 只剩 /əv/；truths about 连成 /truːθsəˈbaʊt/。"
+      },
+      {
+        "time": 63,
+        "end": 70,
+        "en": "and now we can actually learn about them together as soulmates.",
+        "zh": "而现在我们可以作为灵魂伴侣一起去了解它们了。",
+        "vocab": [
+          {
+            "word": "learn",
+            "ipa": "/lɜːrn/",
+            "mean": "学习、了解",
+            "audioStart": 64.2,
+            "audioEnd": 64.76
+          },
+          {
+            "word": "together",
+            "ipa": "/təˈɡeðər/",
+            "mean": "一起",
+            "audioStart": 65.6,
+            "audioEnd": 66.68
+          },
+          {
+            "word": "soulmates",
+            "ipa": "/ˈsoʊlmeɪts/",
+            "mean": "灵魂伴侣",
+            "audioStart": 68.28,
+            "audioEnd": 69.48
+          }
+        ],
+        "note": "about them 中 them 弱读成 /əm/，听起来像 /əˈbaʊɾəm/；Chidi 越说越激动，soulmates 拖长。"
+      },
+      {
+        "time": 69,
+        "end": 73,
+        "en": "It's overwhelming.",
+        "zh": "简直让人激动得不知所措。",
+        "vocab": [
+          {
+            "word": "overwhelming",
+            "ipa": "/ˌoʊvərˈwelmɪŋ/",
+            "mean": "令人难以招架的、强烈的",
+            "audioStart": 71.32,
+            "audioEnd": 72.72
+          }
+        ],
+        "note": "it's 很轻 /ɪts/；overwhelming 的 h 不发音，读 /ˌoʊvərˈwelmɪŋ/；中间有明显停顿，表达情绪满溢。"
+      },
+      {
+        "time": 73,
+        "end": 77,
+        "en": "Chidi, you'll stand by my side no matter what, right?",
+        "zh": "Chidi，不管发生什么你都会站在我这边，对吧？",
+        "vocab": [
+          {
+            "word": "stand by",
+            "ipa": "/stænd baɪ/",
+            "mean": "支持、站在…一边",
+            "audioStart": 73.92,
+            "audioEnd": 74.68
+          },
+          {
+            "word": "no matter what",
+            "ipa": "/noʊ ˈmæɾər wʌt/",
+            "mean": "无论如何",
+            "audioStart": 74.96,
+            "audioEnd": 76.12
+          }
+        ],
+        "note": "you'll 读 /jəl/；stand by 中 d 不完全爆破；matter 的 t 闪音化 /ˈmæɾər/；结尾 right? 上扬，是在讨保证。"
+      },
+      {
+        "time": 76,
+        "end": 79,
+        "en": "Of course I will.",
+        "zh": "当然会。",
+        "vocab": [
+          {
+            "word": "of course",
+            "ipa": "/əv ˈkɔːrs/",
+            "mean": "当然",
+            "audioStart": 76.6,
+            "audioEnd": 77.44
+          }
+        ],
+        "note": "of course 连成 /əfˈkɔːrs/，of 几乎只剩一个 /ə/；I will 不缩成 I'll，表示郑重。"
+      },
+      {
+        "time": 77,
+        "end": 84,
+        "en": "Promise me. Say, \"I promise I will never betray you for any reason.\"",
+        "zh": "答应我。说：“我保证无论如何都不会背叛你。”",
+        "vocab": [
+          {
+            "word": "promise",
+            "ipa": "/ˈprɑːmɪs/",
+            "mean": "承诺、保证",
+            "audioStart": 77.92,
+            "audioEnd": 78.48
+          },
+          {
+            "word": "betray",
+            "ipa": "/bɪˈtreɪ/",
+            "mean": "背叛",
+            "audioStart": 81.56,
+            "audioEnd": 82.2
+          },
+          {
+            "word": "reason",
+            "ipa": "/ˈriːzn/",
+            "mean": "理由",
+            "audioStart": 82.88,
+            "audioEnd": 83.76
+          }
+        ],
+        "note": "Eleanor 抢着替他把誓词说出来；promise me 连读 /ˈprɑːmɪsmi/；for any 连成 /fərˈeni/；betray 重音在第二音节。"
+      },
+      {
+        "time": 84,
+        "end": 92,
+        "en": "Eleanor, I swear that I will never say or do anything to cause you any harm.",
+        "zh": "Eleanor，我发誓绝不会说或做任何伤害你的事。",
+        "vocab": [
+          {
+            "word": "swear",
+            "ipa": "/swer/",
+            "mean": "发誓",
+            "audioStart": 84.44,
+            "audioEnd": 85.24
+          },
+          {
+            "word": "cause",
+            "ipa": "/kɔːz/",
+            "mean": "造成",
+            "audioStart": 89.24,
+            "audioEnd": 89.68
+          },
+          {
+            "word": "harm",
+            "ipa": "/hɑːrm/",
+            "mean": "伤害",
+            "audioStart": 90.4,
+            "audioEnd": 91.56
+          }
+        ],
+        "note": "that 弱读 /ðət/；say or do 中间停顿；cause you 连读 /kɔːʒu/（z+j 同化）；any harm 慢而重，语气庄重。"
+      },
+      {
+        "time": 91,
+        "end": 95,
+        "en": "Good, because those aren't my memories.",
+        "zh": "很好，因为那些不是我的记忆。",
+        "vocab": [
+          {
+            "word": "memories",
+            "ipa": "/ˈmeməriz/",
+            "mean": "记忆",
+            "audioStart": 93.2,
+            "audioEnd": 94.04
+          }
+        ],
+        "note": "because 口语里缩成 /bɪˈkəz/ 甚至 /kəz/；aren't my 中 t 吞掉 /ɑːrn maɪ/；Eleanor 一拿到保证立刻摊牌。"
+      },
+      {
+        "time": 93,
+        "end": 99,
+        "en": "I wasn't a lawyer. I never went to the Ukraine. I hate clowns.",
+        "zh": "我不是律师。我从没去过乌克兰。我讨厌小丑。",
+        "vocab": [
+          {
+            "word": "lawyer",
+            "ipa": "/ˈlɔːjər/",
+            "mean": "律师",
+            "audioStart": 94.36,
+            "audioEnd": 95.04
+          },
+          {
+            "word": "clowns",
+            "ipa": "/klaʊnz/",
+            "mean": "小丑",
+            "audioStart": 97.4,
+            "audioEnd": 98.6
+          }
+        ],
+        "note": "wasn't a 连成 /ˈwʌznə/，t 吞掉；went to the 中 t 不完全爆破 /wentəðə/；三个短句节奏越来越快。"
+      },
+      {
+        "time": 98,
+        "end": 102,
+        "en": "There's been a big mistake.",
+        "zh": "出了个大错。",
+        "vocab": [
+          {
+            "word": "mistake",
+            "ipa": "/mɪˈsteɪk/",
+            "mean": "错误",
+            "audioStart": 100.36,
+            "audioEnd": 101.56
+          }
+        ],
+        "note": "there's been 连读 /ðerzbɪn/，been 弱读成 /bɪn/；a big 连读 /əbɪɡ/；mistake 前有停顿，故意加重。"
+      },
+      {
+        "time": 101,
+        "end": 108,
+        "en": "I'm not supposed to be here.",
+        "zh": "我本来不该在这儿的。",
+        "vocab": [
+          {
+            "word": "supposed to",
+            "ipa": "/səˈpoʊstə/",
+            "mean": "应该、本该",
+            "audioStart": 101.92,
+            "audioEnd": 102.76
+          }
+        ],
+        "note": "supposed to 读成 /səˈpoʊstə/，d 和 t 合并；be 后面拖了好几秒才说出 here，制造戏剧性停顿。"
+      }
+    ]
+  },
+  {
     "id": "day-14",
     "day": "Day 14",
     "title": "You Get Murdered First (抢床大战)",
