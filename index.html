@@ -272,6 +272,17 @@
     .control-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .speed-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 
+    .mode-bar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+    .mode-btn { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 4px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 20px; line-height: 1.1; cursor: pointer; font-family: inherit; -webkit-tap-highlight-color: transparent; min-width: 0; }
+    .mode-btn span { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+    .mode-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .mode-btn.gear span { color: var(--text-muted); }
+    .mode-btn.gear.open { border-color: var(--accent); }
+    .settings-panel { margin-top: 10px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: #0f172a; }
+    .settings-panel[hidden] { display: none; }
+    .settings-panel .controls-bar { margin-top: 0; padding-top: 0; border-top: 0; }
+    .settings-done { width: 100%; margin-top: 12px; justify-content: center; }
+    .now-round.idle { animation: none; background: var(--surface); color: var(--accent); border: 1px solid var(--accent); }
     .steps-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 
 
@@ -629,6 +640,9 @@
       .player-wrapper { min-height: 225px; }
       .player-wrapper.now-on { aspect-ratio: auto; height: 330px; }
       .repeat-bar #auto-next-btn { flex-basis: 100%; }
+      .mode-bar { gap: 5px; margin-top: 10px; }
+      .mode-btn { padding: 9px 2px; font-size: 19px; }
+      .mode-btn span { font-size: 11px; }
       .blind-curtain { padding: 14px 16px; gap: 7px; }
       .blind-curtain h3 { font-size: 15px; }
       .blind-curtain p { display: none; }
@@ -754,6 +768,15 @@
           </div>
         </div>
 
+        <div class="mode-bar" id="mode-bar">
+          <button class="mode-btn" data-mode="clip" onclick="setPlayMode('clip')">🎧<span>盲听</span></button>
+          <button class="mode-btn" data-mode="kw" onclick="setPlayMode('kw')">🔑<span>关键词</span></button>
+          <button class="mode-btn" data-mode="d" onclick="setPlayMode('d')">⚡<span>难点</span></button>
+          <button class="mode-btn" data-mode="s" onclick="setPlayMode('s')">📜<span>逐句</span></button>
+          <button class="mode-btn" data-mode="v" onclick="setPlayMode('v')">🧩<span>难词</span></button>
+          <button class="mode-btn gear" id="settings-toggle" onclick="toggleSettings()">⚙️<span id="settings-summary">设置</span></button>
+        </div>
+        <div class="settings-panel" id="settings-panel" hidden>
         <div class="controls-bar">
           <div class="control-group">
             <button class="btn" id="bar-play-btn" onclick="playPauseVideo()">▶ 播放</button>
@@ -778,22 +801,24 @@
           <button class="btn rep-btn" data-rep="0" onclick="setRepeat(0)">∞</button>
           <button class="btn" id="auto-next-btn" onclick="toggleAutoNext()">⏭ 自动下一个</button>
         </div>
+          <button class="btn btn-primary settings-done" onclick="toggleSettings(false)">✓ 设好了，收起</button>
+        </div>
       </section>
 
       <nav class="steps-nav">
-        <button class="step-tab active" onclick="switchStep(1)">
+        <button class="step-tab active" onclick="switchStep(1); stepModeSync(1)">
           <div class="step-num">Step 1</div>
           <div class="step-label">🎧 盲听<span class="long">记录</span></div>
         </button>
-        <button class="step-tab" onclick="switchStep(2)">
+        <button class="step-tab" onclick="switchStep(2); stepModeSync(2)">
           <div class="step-num">Step 2</div>
           <div class="step-label">🔑 <span class="long">核心</span>关键词</div>
         </button>
-        <button class="step-tab" onclick="switchStep(3)">
+        <button class="step-tab" onclick="switchStep(3); stepModeSync(3)">
           <div class="step-num">Step 3</div>
           <div class="step-label">⚡ <span class="long">深度</span>难点<span class="long"> (<span id="diff-count">0</span>)</span></div>
         </button>
-        <button class="step-tab" onclick="switchStep(4)">
+        <button class="step-tab" onclick="switchStep(4); stepModeSync(4)">
           <div class="step-num">Step 4</div>
           <div class="step-label">📜 逐句<span class="long">精析 (<span id="sent-count">0</span>)</span></div>
         </button>
@@ -1419,6 +1444,7 @@
 
     function selectLesson(id) {
       if (typeof stopWordLoop === "function") stopWordLoop();
+      modeCursor = {};
       currentLessonId = id;
       transcriptUnlocked = false;
       segmentStopTime = null;
@@ -1491,6 +1517,8 @@
       `).join("");
 
       renderTranscript();
+      renderModeBar();
+      renderFrame();
     }
 
     function renderTranscript() {
@@ -1912,7 +1940,9 @@
       document.querySelectorAll(".rep-btn").forEach(b => b.classList.toggle("active", +b.dataset.rep === loopPrefs.repeat));
       const a = document.getElementById("auto-next-btn");
       if (a) { a.classList.toggle("active", loopPrefs.autoNext); a.textContent = loopPrefs.autoNext ? "⏭ 自动下一个：开" : "⏭ 自动下一个：关"; }
-      if (wordLoopIdx) updateNowRound(currentRound);
+      const sum = document.getElementById("settings-summary");
+      if (sum) sum.textContent = `${loopPrefs.repeat || "∞"}遍`;
+      renderFrame();
     }
     function setRepeat(n) { loopPrefs.repeat = n; saveLoopPrefs(); }
     function toggleAutoNext() { loopPrefs.autoNext = !loopPrefs.autoNext; saveLoopPrefs(); }
@@ -1940,18 +1970,22 @@
     }
     function loopStep(dir, ev) {
       if (ev) ev.stopPropagation();
-      const key = wordLoopIdx;
-      if (!key) return;
+      const key = wordLoopIdx || cursorKey(playMode);
+      if (!key || key === "clip") return;
       const nk = nextLoopKey(key, dir);
       if (!nk) { setStatus(dir > 0 ? "已经是最后一个" : "已经是第一个"); return; }
-      toggleLoop(nk);
+      if (wordLoopIdx) { toggleLoop(nk); return; }
+      modeCursor[playMode] = nk;
+      renderFrame();
     }
     // 一项循环够次数后：自动进下一项，或停止
     function finishLoopItem(key) {
       const nk = loopPrefs.autoNext ? nextLoopKey(key, 1) : null;
       if (nk) { toggleLoop(nk); return; }
+      const type = key.split("-")[0];
+      if (loopPrefs.autoNext) delete modeCursor[type];  // 整组播完，下次从第一个开始
       stopWordLoop();
-      setStatus(loopPrefs.autoNext ? "🎉 这一组全部循环完了" : "✅ 本项循环完成");
+      setStatus(loopPrefs.autoNext ? "🎉 这一组全部循环完了，点主框可从头再来" : "✅ 本项循环完成");
     }
 
     let currentRound = 0;
@@ -1966,9 +2000,50 @@
       if (type === "v") { const v = l.transcript[+a].vocab[+b]; return { kind: `🧩 难词 ${pos} · 第 ${+a + 1} 句`, big: v.word, ipa: v.ipa, sub: v.mean }; }
       return null;
     }
-    function showNowCard(key) {
+    // ===== 播放模式：主框显示哪一类（盲听整段 / 关键词 / 难点 / 逐句 / 难词） =====
+    var playMode = "clip";
+    try { playMode = localStorage.getItem("dailyear_play_mode") || "clip"; } catch (e) {}
+    var modeCursor = {};
+    const MODE_STEP = { clip: 1, kw: 2, d: 3, s: 4, v: 4 };
+    function modeList(mode) { return mode === "clip" ? [] : loopSiblings(mode + "-0"); }
+    function cursorKey(mode) {
+      const list = modeList(mode);
+      return list.includes(modeCursor[mode]) ? modeCursor[mode] : (list[0] || null);
+    }
+    function renderModeBar() {
+      document.querySelectorAll(".mode-btn[data-mode]").forEach(b => b.classList.toggle("active", b.dataset.mode === playMode));
+    }
+    function setPlayMode(mode, opts) {
+      opts = opts || {};
+      if (wordLoopIdx && (wordLoopIdx === "clip" ? "clip" : wordLoopIdx.split("-")[0]) !== mode) stopWordLoop();
+      playMode = mode;
+      try { localStorage.setItem("dailyear_play_mode", mode); } catch (e) {}
+      if ((mode === "s" || mode === "v") && !transcriptUnlocked && !opts.noUnlock) { transcriptUnlocked = true; renderTranscript(); }
+      if (!opts.noStep) switchStep(MODE_STEP[mode]);
+      renderModeBar();
+      renderFrame();
+    }
+    // 点下面的步骤标签时，主框跟着换模式（正在循环时不打断）
+    function stepModeSync(n) {
+      if (wordLoopIdx) return;
+      const m = { 1: "clip", 2: "kw", 3: "d", 4: "s" }[n];
+      if (m === "s" && !transcriptUnlocked) return;
+      setPlayMode(m, { noStep: true, noUnlock: true });
+    }
+    function toggleSettings(force) {
+      const p = document.getElementById("settings-panel");
+      const open = force === undefined ? p.hidden : force;
+      p.hidden = !open;
+      document.getElementById("settings-toggle").classList.toggle("open", open);
+    }
+
+    // 主框：正在循环的那一项，或（没在循环时）本模式下一个要播的那一项
+    function renderFrame(scroll) {
       const wrap = document.querySelector(".player-wrapper");
-      const info = key && key !== "clip" ? nowInfo(key) : null;
+      if (!wrap || typeof loopPrefs === "undefined") return;
+      const active = wordLoopIdx && wordLoopIdx !== "clip" ? wordLoopIdx : null;
+      const key = active || (playMode === "clip" || wordLoopIdx === "clip" ? null : cursorKey(playMode));
+      const info = key ? nowInfo(key) : null;
       wrap.classList.toggle("now-on", !!info);
       if (!info) return;
       document.getElementById("now-kind").textContent = info.kind;
@@ -1977,10 +2052,28 @@
       big.classList.toggle("sentence", !!info.sentence);
       document.getElementById("now-ipa").textContent = info.ipa || "";
       document.getElementById("now-sub").textContent = info.sub || "";
-      updateNowRound(currentRound);
-      // 主框不在屏幕里时（例如在下面点了卡片），滚回主框
-      const r = wrap.getBoundingClientRect();
-      if (r.bottom < 60 || r.top > window.innerHeight - 60) wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+      const roundEl = document.getElementById("now-round");
+      roundEl.classList.toggle("idle", !active);
+      if (active) updateNowRound(currentRound);
+      else {
+        const lim = repeatLimit(key);
+        roundEl.textContent = `👆 点这里开始 · 每个 ${lim === Infinity ? "无限" : lim + " "}遍${lim !== Infinity && loopPrefs.autoNext ? " · 自动下一个" : ""}`;
+      }
+      document.querySelector(".now-hint").textContent = active ? "点这块任意处停止" : "点这块开始循环播放";
+      if (scroll) {
+        const r = wrap.getBoundingClientRect();
+        if (r.bottom < 60 || r.top > window.innerHeight - 60) wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+    function showNowCard(key) {
+      if (key) {
+        const type = key === "clip" ? "clip" : key.split("-")[0];
+        playMode = type;
+        if (type !== "clip") modeCursor[type] = key;
+        try { localStorage.setItem("dailyear_play_mode", type); } catch (e) {}
+        renderModeBar();
+      }
+      renderFrame(!!key);
     }
     function updateNowRound(round) {
       const el = document.getElementById("now-round");
@@ -1990,7 +2083,9 @@
     }
     function nowCardTap(ev) {
       if (ev.target.closest("button")) return;
-      stopWordLoop();
+      if (wordLoopIdx) { stopWordLoop(); return; }
+      const k = cursorKey(playMode);
+      if (k) toggleLoop(k);
     }
 
     function updateCurtainLabel() {
