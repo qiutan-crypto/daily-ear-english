@@ -1,5 +1,483 @@
 [
   {
+    "id": "day-16",
+    "day": "Day 16",
+    "title": "Life Is a Box of Chocolates (妈妈的临终告别)",
+    "show": "Forrest Gump《阿甘正传》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:10",
+    "clipStart": 42,
+    "clipEnd": 112,
+    "videoId": "m6rXRAmaQiE",
+    "keywords": [
+      {
+        "word": "destined",
+        "ipa": "/ˈdestɪnd/",
+        "meaning": "be destined to：注定要……",
+        "example": "I didn't know it, but I was destined to be your mama.",
+        "audioStart": 48.0,
+        "audioEnd": 48.74,
+        "audioKind": "word"
+      },
+      {
+        "word": "destiny",
+        "ipa": "/ˈdestəni/",
+        "meaning": "命运、天命",
+        "example": "Well, but I happen to believe you make your own destiny.",
+        "audioStart": 65.58,
+        "audioEnd": 66.98,
+        "audioKind": "word"
+      },
+      {
+        "word": "figure that out",
+        "ipa": "/ˈfɪɡjər ðæt aʊt/",
+        "meaning": "figure out：想明白、弄清楚",
+        "example": "You're gonna have to figure that out for yourself.",
+        "audioStart": 79.86,
+        "audioEnd": 80.66,
+        "audioKind": "word"
+      },
+      {
+        "word": "chocolates",
+        "ipa": "/ˈtʃɑːkləts/",
+        "meaning": "chocolate：巧克力（可数，指一颗颗的）",
+        "example": "Life is a box of chocolates, Forrest.",
+        "audioStart": 84.66,
+        "audioEnd": 85.22,
+        "audioKind": "word"
+      },
+      {
+        "word": "explaining",
+        "ipa": "/ɪkˈspleɪnɪŋ/",
+        "meaning": "explain：解释、说明",
+        "example": "Mama always had a way of explaining things so I could understand them.",
+        "audioStart": 90.66,
+        "audioEnd": 91.34,
+        "audioKind": "word"
+      },
+      {
+        "word": "cancer",
+        "ipa": "/ˈkænsər/",
+        "meaning": "癌症",
+        "example": "She had got the cancer and died on a Tuesday.",
+        "audioStart": 98.52,
+        "audioEnd": 99.92,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 51,
+        "tag": "连读/闪音",
+        "title": "I didn't know it, but I was destined",
+        "desc": "didn't 的 t 吞掉成 /ˈdɪdn/；know it 加滑音连读 /noʊwɪt/；but I 闪音 /bəɾaɪ/；destined 中 -ned 只剩轻轻的 /nd/。",
+        "tip": "听法提示：抓 know 和 destined 两个重读词，弱读的 didn't / but I 一带而过。",
+        "audioStart": 51.01,
+        "audioEnd": 54.78
+      },
+      {
+        "time": 63,
+        "tag": "弱读/固定搭配",
+        "title": "I happen to believe you make your own destiny",
+        "desc": "happen to 连读 /ˈhæpəntə/，to 弱读成 /tə/；make your 连读 /meɪkjər/；happen to believe 是委婉表达“我倒认为”，不是“碰巧相信”。",
+        "tip": "听法提示：把 happen to believe 当成一个整体词块记住。",
+        "audioStart": 63.85,
+        "audioEnd": 67.2
+      },
+      {
+        "time": 78,
+        "tag": "弱读/清化",
+        "title": "You're gonna have to figure that out",
+        "desc": "gonna = going to /ˈɡʌnə/；have to 中 v 受后面 t 影响清化成 /ˈhæftə/；that out 闪音连读 /ðæɾaʊt/，听起来像 “tha-dout”。",
+        "tip": "听法提示：gonna have to ≈ “gunna haffta”，提前熟悉这个口语节奏。",
+        "audioStart": 78.67,
+        "audioEnd": 80.88
+      },
+      {
+        "time": 83,
+        "tag": "吞音/连读",
+        "title": "Life is a box of chocolates",
+        "desc": "life is a 连成 /laɪfɪzə/；box of 连读 /bɑːksəv/；chocolates 在美式里只读两个音节 /ˈtʃɑːk.ləts/，中间的 o 被吞掉。",
+        "tip": "听法提示：别等 “cho-co-lates” 三个音节，美国人只说 “chock-lits”。",
+        "audioStart": 83.41,
+        "audioEnd": 85.44
+      },
+      {
+        "time": 86,
+        "tag": "同化",
+        "title": "You never know what you're gonna get",
+        "desc": "what you're 中 t + y 同化成 /tʃ/ → /wʌtʃər/；gonna 弱读成 /ɡənə/；句尾 get 的 t 不爆破，只做口型。",
+        "tip": "听法提示：听到 “wotcher” 就是 what you're。",
+        "audioStart": 86.35,
+        "audioEnd": 89.22
+      },
+      {
+        "time": 109,
+        "tag": "口音/口头禅",
+        "title": "And that's all I had to say about that",
+        "desc": "阿甘的南方口音缓慢拖长；that's all I 连读 /ðætsɔːlaɪ/；had to 中 d 和 t 合并成 /hætə/；about that 两个 t 都不爆破 /əˈbaʊʔ ðæʔ/。",
+        "tip": "听法提示：这是阿甘结束话题的口头禅，节奏慢、重音在 all 和 say。",
+        "audioStart": 109.03,
+        "audioEnd": 112
+      }
+    ],
+    "transcript": [
+      {
+        "time": 42,
+        "end": 47,
+        "en": "Death is just a part of life.",
+        "zh": "死亡只是生命的一部分。",
+        "vocab": [
+          {
+            "word": "death",
+            "ipa": "/deθ/",
+            "mean": "死亡"
+          },
+          {
+            "word": "part",
+            "ipa": "/pɑːrt/",
+            "mean": "部分",
+            "audioStart": 44.34,
+            "audioEnd": 45.14
+          }
+        ],
+        "note": "妈妈语气平静温柔；just a 连读 /dʒʌstə/，a 弱读成 /ə/；part of 连读 /pɑːrɾəv/，of 弱读。"
+      },
+      {
+        "time": 47,
+        "end": 51,
+        "en": "Something we're all destined to do.",
+        "zh": "是我们每个人注定要经历的事。",
+        "vocab": [
+          {
+            "word": "destined",
+            "ipa": "/ˈdestɪnd/",
+            "mean": "注定的",
+            "audioStart": 48.0,
+            "audioEnd": 48.74
+          }
+        ],
+        "note": "we're all 连读 /wɪrɔːl/；destined to 中 d 与 t 相邻，d 几乎不爆破 /ˈdestɪn tə/，to 弱读。"
+      },
+      {
+        "time": 51,
+        "end": 57,
+        "en": "I didn't know it, but I was destined to be your mama.",
+        "zh": "我当时不知道，但我注定要成为你的妈妈。",
+        "vocab": [
+          {
+            "word": "know",
+            "ipa": "/noʊ/",
+            "mean": "知道",
+            "audioStart": 51.96,
+            "audioEnd": 52.34
+          },
+          {
+            "word": "destined",
+            "ipa": "/ˈdestɪnd/",
+            "mean": "注定的",
+            "audioStart": 54.0,
+            "audioEnd": 54.56
+          },
+          {
+            "word": "mama",
+            "ipa": "/ˈmɑːmə/",
+            "mean": "妈妈（美国南方口语）",
+            "audioStart": 54.96,
+            "audioEnd": 56.24
+          }
+        ],
+        "note": "didn't 的 t 吞掉 /ˈdɪdn/；know it 连读 /noʊwɪt/；but I 闪音 /bəɾaɪ/；was 弱读 /wəz/。"
+      },
+      {
+        "time": 56,
+        "end": 60,
+        "en": "I did the best I could.",
+        "zh": "我已经尽力了。",
+        "vocab": [
+          {
+            "word": "best",
+            "ipa": "/best/",
+            "mean": "最好的",
+            "audioStart": 57.24,
+            "audioEnd": 57.62
+          }
+        ],
+        "note": "best I 连读 /besˈtaɪ/；could 的 d 轻到几乎听不见；句尾下降，带着欣慰。"
+      },
+      {
+        "time": 59,
+        "end": 61,
+        "en": "Mom.",
+        "zh": "妈妈。",
+        "vocab": [
+          {
+            "word": "mom",
+            "ipa": "/mɑːm/",
+            "mean": "妈妈",
+            "audioStart": 59.04,
+            "audioEnd": 60.44
+          }
+        ],
+        "note": "Forrest 轻声叫一声，语调低沉，情绪哽在喉咙里。"
+      },
+      {
+        "time": 60,
+        "end": 67,
+        "en": "Well, but I happen to believe you make your own destiny.",
+        "zh": "嗯，不过我一直相信，命运是自己创造的。",
+        "vocab": [
+          {
+            "word": "happen",
+            "ipa": "/ˈhæpən/",
+            "mean": "恰好",
+            "audioStart": 64.26,
+            "audioEnd": 64.64
+          },
+          {
+            "word": "believe",
+            "ipa": "/bɪˈliːv/",
+            "mean": "相信",
+            "audioStart": 64.62,
+            "audioEnd": 65.0
+          },
+          {
+            "word": "destiny",
+            "ipa": "/ˈdestəni/",
+            "mean": "命运",
+            "audioStart": 65.58,
+            "audioEnd": 66.98
+          }
+        ],
+        "note": "happen to believe 是“我倒是认为”的委婉说法；happen to 连读 /ˈhæpəntə/；make your 连读 /meɪkjər/，your 弱读。"
+      },
+      {
+        "time": 68,
+        "end": 72,
+        "en": "Do the best with what God gave you.",
+        "zh": "用上帝给你的一切，尽力做到最好。",
+        "vocab": [
+          {
+            "word": "best",
+            "ipa": "/best/",
+            "mean": "最好的",
+            "audioStart": 68.94,
+            "audioEnd": 69.38
+          },
+          {
+            "word": "gave",
+            "ipa": "/ɡeɪv/",
+            "mean": "给（give 的过去式）",
+            "audioStart": 70.08,
+            "audioEnd": 70.58
+          }
+        ],
+        "note": "with what 中 th 弱化 /wɪ wʌt/；what God 的 t 吞掉 /wʌʔ ɡɑːd/；gave you 连读 /ɡeɪvjə/。"
+      },
+      {
+        "time": 74,
+        "end": 78,
+        "en": "What's my destiny, Mom?",
+        "zh": "我的命运是什么，妈妈？",
+        "vocab": [
+          {
+            "word": "destiny",
+            "ipa": "/ˈdestəni/",
+            "mean": "命运",
+            "audioStart": 75.66,
+            "audioEnd": 76.52
+          }
+        ],
+        "note": "what's my 中 ts 与 m 相连 /wʌtsmaɪ/；Forrest 语速慢、发音清楚，是一个真诚的疑问，句尾上扬。"
+      },
+      {
+        "time": 78,
+        "end": 83,
+        "en": "You're gonna have to figure that out for yourself.",
+        "zh": "这得你自己去弄明白。",
+        "vocab": [
+          {
+            "word": "gonna",
+            "ipa": "/ˈɡʌnə/",
+            "mean": "= going to，将要",
+            "audioStart": 79.38,
+            "audioEnd": 79.7
+          },
+          {
+            "word": "figure",
+            "ipa": "/ˈfɪɡjər/",
+            "mean": "figure out 想明白",
+            "audioStart": 79.86,
+            "audioEnd": 80.24
+          },
+          {
+            "word": "yourself",
+            "ipa": "/jərˈself/",
+            "mean": "你自己",
+            "audioStart": 80.7,
+            "audioEnd": 82.1
+          }
+        ],
+        "note": "gonna have to 连成 /ˈɡʌnə hæftə/，have to 的 v 清化成 f；figure that out 中 that out 闪音连读 /ðæɾaʊt/。"
+      },
+      {
+        "time": 83,
+        "end": 86,
+        "en": "Life is a box of chocolates, Forrest.",
+        "zh": "人生就像一盒巧克力，阿甘。",
+        "vocab": [
+          {
+            "word": "box",
+            "ipa": "/bɑːks/",
+            "mean": "盒子",
+            "audioStart": 84.3,
+            "audioEnd": 84.62
+          },
+          {
+            "word": "chocolates",
+            "ipa": "/ˈtʃɑːkləts/",
+            "mean": "巧克力",
+            "audioStart": 84.66,
+            "audioEnd": 85.22
+          }
+        ],
+        "note": "life is a 连读 /laɪfɪzə/；box of 连读 /bɑːksəv/；chocolates 美式只读两个音节 /ˈtʃɑːk.ləts/，中间的 o 被吞掉。"
+      },
+      {
+        "time": 86,
+        "end": 90,
+        "en": "You never know what you're gonna get.",
+        "zh": "你永远不知道下一颗是什么味道。",
+        "vocab": [
+          {
+            "word": "never",
+            "ipa": "/ˈnevər/",
+            "mean": "从不",
+            "audioStart": 87.0,
+            "audioEnd": 87.32
+          },
+          {
+            "word": "get",
+            "ipa": "/ɡet/",
+            "mean": "得到",
+            "audioStart": 87.78,
+            "audioEnd": 89.0
+          }
+        ],
+        "note": "what you're 中 t 与 y 同化成 /wʌtʃər/；gonna 弱读 /ɡənə/；get 的 t 不爆破。"
+      },
+      {
+        "time": 88,
+        "end": 94,
+        "en": "Mama always had a way of explaining things so I could understand them.",
+        "zh": "妈妈总有办法把事情解释得让我听懂。",
+        "vocab": [
+          {
+            "word": "explaining",
+            "ipa": "/ɪkˈspleɪnɪŋ/",
+            "mean": "解释",
+            "audioStart": 90.66,
+            "audioEnd": 91.34
+          },
+          {
+            "word": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "mean": "理解",
+            "audioStart": 91.92,
+            "audioEnd": 92.3
+          }
+        ],
+        "note": "had a 闪音连读 /hæɾə/；way of 连读 /weɪjəv/；understand them 中 them 弱读成 /əm/，d 与 ð 合并。"
+      },
+      {
+        "time": 93,
+        "end": 96,
+        "en": "I will miss you, Forrest.",
+        "zh": "我会想你的，阿甘。",
+        "vocab": [
+          {
+            "word": "miss",
+            "ipa": "/mɪs/",
+            "mean": "想念",
+            "audioStart": 94.32,
+            "audioEnd": 94.82
+          }
+        ],
+        "note": "miss you 中 s 与 y 同化成 /ˈmɪʃu/；妈妈声音很轻，几乎是耳语。"
+      },
+      {
+        "time": 97,
+        "end": 103,
+        "en": "She had got the cancer and died on a Tuesday.",
+        "zh": "她得了癌症，在一个星期二去世了。",
+        "vocab": [
+          {
+            "word": "cancer",
+            "ipa": "/ˈkænsər/",
+            "mean": "癌症",
+            "audioStart": 98.52,
+            "audioEnd": 99.92
+          },
+          {
+            "word": "died",
+            "ipa": "/daɪd/",
+            "mean": "去世",
+            "audioStart": 100.44,
+            "audioEnd": 100.76
+          },
+          {
+            "word": "Tuesday",
+            "ipa": "/ˈtuːzdeɪ/",
+            "mean": "星期二",
+            "audioStart": 100.98,
+            "audioEnd": 102.38
+          }
+        ],
+        "note": "had got the cancer 是南方口语的不规范说法（标准是 got cancer）；got the 中 t 不爆破；died on a 连读 /daɪdɑːnə/。"
+      },
+      {
+        "time": 102,
+        "end": 108,
+        "en": "I bought her a new hat with little flowers on it.",
+        "zh": "我给她买了一顶新帽子，上面有小花。",
+        "vocab": [
+          {
+            "word": "bought",
+            "ipa": "/bɔːt/",
+            "mean": "买（buy 的过去式）",
+            "audioStart": 103.5,
+            "audioEnd": 103.82
+          },
+          {
+            "word": "flowers",
+            "ipa": "/ˈflaʊərz/",
+            "mean": "花",
+            "audioStart": 105.12,
+            "audioEnd": 105.62
+          }
+        ],
+        "note": "bought her a 中 her 弱读 h 脱落 /bɔːɾərə/；little 闪音 /ˈlɪɾl/；flowers on it 连读 /ˈflaʊərzɑːnɪt/。"
+      },
+      {
+        "time": 109,
+        "end": 112,
+        "en": "And that's all I had to say about that.",
+        "zh": "关于这件事，我要说的就这么多。",
+        "vocab": [
+          {
+            "word": "say",
+            "ipa": "/seɪ/",
+            "mean": "说",
+            "audioStart": 110.46,
+            "audioEnd": 110.78
+          }
+        ],
+        "note": "阿甘标志性的收尾句；that's all I 连读 /ðætsɔːlaɪ/；had to 中 d 与 t 合并 /hætə/；about that 的两个 t 都不爆破。"
+      }
+    ]
+  },
+  {
     "id": "day-15",
     "day": "Day 15",
     "title": "I'm Not Supposed to Be Here (向灵魂伴侣坦白)",
