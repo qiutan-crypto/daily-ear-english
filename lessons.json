@@ -1,5 +1,704 @@
 [
   {
+    "id": "day-17",
+    "day": "Day 17",
+    "title": "Rory Leaves for College (妈妈非要拍“抓拍”照)",
+    "show": "Gilmore Girls《吉尔莫女孩》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:08",
+    "clipStart": 20,
+    "clipEnd": 88,
+    "videoId": "5dv1_EvzKBk",
+    "keywords": [
+      {
+        "word": "prerogative",
+        "ipa": "/prɪˈrɑːɡətɪv/",
+        "meaning": "n. 特权，特有的权利",
+        "example": "It's my prerogative as your mother to record any event in my daughter's life that I so choose.",
+        "audioStart": 27.16,
+        "audioEnd": 27.96,
+        "audioKind": "word"
+      },
+      {
+        "word": "drive a stick",
+        "ipa": "/draɪv ə stɪk/",
+        "meaning": "开手动挡车（stick = stick shift 手动挡）",
+        "example": "Does Luke know that you can't drive a stick?",
+        "audioStart": 34.0,
+        "audioEnd": 35.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "in one piece",
+        "ipa": "/ɪn wʌn piːs/",
+        "meaning": "完好无损地，平平安安地",
+        "example": "I just want you to get there in one piece.",
+        "audioStart": 47.72,
+        "audioEnd": 48.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "hit the road",
+        "ipa": "/hɪt ðə roʊd/",
+        "meaning": "出发，上路",
+        "example": "Let's hit the road.",
+        "audioStart": 50.12,
+        "audioEnd": 51.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "candid",
+        "ipa": "/ˈkændɪd/",
+        "meaning": "adj. （照片）抓拍的、不摆拍的；坦率的",
+        "example": "See, the very definition of candid means that the subject doesn't know the picture's being taken.",
+        "audioStart": 62.28,
+        "audioEnd": 63.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "posed",
+        "ipa": "/poʊzd/",
+        "meaning": "adj. 摆拍的，做作的",
+        "example": "It looks posed.",
+        "audioStart": 75.12,
+        "audioEnd": 76.52,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 21,
+        "tag": "弱读/吞音",
+        "title": "I'm looking for the camera",
+        "desc": "for the 弱读成 /fərðə/，几乎听不到；camera 中间的 e 吞掉，读成 /ˈkæmrə/，整句像 /aɪmˈlʊkɪŋfərðəˈkæmrə/。",
+        "tip": "听法提示：只抓 looking 和 camera 两个重读词，中间的 for the 是一个轻快的“滑过”。",
+        "audioStart": 21.17,
+        "audioEnd": 23.1
+      },
+      {
+        "time": 26,
+        "tag": "弱读/大词",
+        "title": "It's my prerogative",
+        "desc": "prerogative 重音在第二音节，首音节常弱化成 /pə/ 或 /prɪ/，实际听感 /pəˈrɑːɡətɪv/；It's my 连读成 /ɪtsmaɪ/。Lorelai 故意用正式大词，制造夸张喜感。",
+        "tip": "听法提示：听到 /ˈrɑːɡə/ 这个重读核心就能锁定 prerogative。",
+        "audioStart": 26.57,
+        "audioEnd": 28.18
+      },
+      {
+        "time": 33,
+        "tag": "can't 辨音",
+        "title": "you can't drive a stick",
+        "desc": "美式 can't 的 t 常不爆破 /kæn(t)/，和 can 的区别在于：can't 重读、元音饱满 /æ/；can 弱读成 /kən/。drive a 连读 /draɪvə/。",
+        "tip": "听法提示：对比后面 “I can drive a stick” 的 /kən/，元音长而重的就是 can't。",
+        "audioStart": 33.49,
+        "audioEnd": 35.22
+      },
+      {
+        "time": 46,
+        "tag": "同化/连读",
+        "title": "I just want you to get there in one piece",
+        "desc": "want you 同化成 /ˈwɑːntʃu/（“万丘”）；just 的 t 吞掉；get there 的 t 不爆破 /ɡet̚ðer/；in one 连读 /ɪnwʌn/。",
+        "tip": "听法提示：in one piece 是固定短语“平安无事”，听成一个整块 /ɪnwʌnpiːs/。",
+        "audioStart": 46.65,
+        "audioEnd": 49.06
+      },
+      {
+        "time": 49,
+        "tag": "俚语/不完全爆破",
+        "title": "Let's hit the road",
+        "desc": "hit the road = 出发；hit 的 t 只做口型不发声 /hɪt̚ðə/，Let's 的 t 与 s 合成 /ts/，整句 /lɛtsˈhɪt̚ðəˈroʊd/。",
+        "tip": "听法提示：听到 hit…road 两个重音就知道是“出发吧”。",
+        "audioStart": 49.81,
+        "audioEnd": 51.94
+      },
+      {
+        "time": 81,
+        "tag": "文化梗/语速",
+        "title": "You're having serious Annie Leibovitz delusions here",
+        "desc": "Annie Leibovitz /ˈæni ˈliːbəvɪts/ 是美国顶级人像摄影师，Rory 讽刺妈妈“自以为是大摄影师”。You're 弱读 /jər/；delusions /dɪˈluːʒənz/ 中 s 读 /ʒ/。Gilmore Girls 以语速快著称，这句一口气说完。",
+        "tip": "听法提示：先抓人名 Leibovitz 和 delusions，再回补前面的 serious。",
+        "audioStart": 81.17,
+        "audioEnd": 83.86
+      }
+    ],
+    "transcript": [
+      {
+        "time": 20,
+        "end": 22,
+        "en": "We're late.",
+        "zh": "我们要迟到了。",
+        "vocab": [
+          {
+            "word": "late",
+            "ipa": "/leɪt/",
+            "mean": "迟到的",
+            "audioStart": 20.76,
+            "audioEnd": 21.6
+          }
+        ],
+        "note": "Rory 催促；We're 弱读成 /wɪr/，重音落在 late。"
+      },
+      {
+        "time": 21,
+        "end": 23,
+        "en": "I'm looking for the camera.",
+        "zh": "我在找相机。",
+        "vocab": [
+          {
+            "word": "camera",
+            "ipa": "/ˈkæmrə/",
+            "mean": "相机",
+            "audioStart": 22.0,
+            "audioEnd": 22.88
+          }
+        ],
+        "note": "looking for the 连成一串 /ˈlʊkɪŋfərðə/，for 弱读 /fər/；camera 中间的 e 吞掉，读成两个半音节 /ˈkæmrə/。"
+      },
+      {
+        "time": 22,
+        "end": 25,
+        "en": "Oh, she's looking for the camera.",
+        "zh": "哦，她在找相机呢。",
+        "vocab": [
+          {
+            "word": "looking for",
+            "ipa": "/ˈlʊkɪŋ fər/",
+            "mean": "寻找",
+            "audioStart": 21.56,
+            "audioEnd": 22.08
+          }
+        ],
+        "note": "Rory 用第三人称自言自语式吐槽，语气无奈；重复妈妈的话表示“又来了”。"
+      },
+      {
+        "time": 24,
+        "end": 26,
+        "en": "I heard that.",
+        "zh": "我听见了。",
+        "vocab": [
+          {
+            "word": "heard",
+            "ipa": "/hɝːd/",
+            "mean": "听见（hear 的过去式）",
+            "audioStart": 24.64,
+            "audioEnd": 25.12
+          }
+        ],
+        "note": "heard that 中 d 不爆破，直接接 that /hɝːd̚ ðæt/。"
+      },
+      {
+        "time": 25,
+        "end": 28,
+        "en": "That she hears.",
+        "zh": "这句她倒听得见。",
+        "vocab": [
+          {
+            "word": "hears",
+            "ipa": "/hɪrz/",
+            "mean": "听见",
+            "audioStart": 26.0,
+            "audioEnd": 27.0
+          }
+        ],
+        "note": "倒装强调：把 That 提前，讽刺妈妈“只听得见对自己有利的话”。"
+      },
+      {
+        "time": 26,
+        "end": 32,
+        "en": "It's my prerogative as your mother to record any event in my daughter's life that I so choose.",
+        "zh": "作为你的母亲，记录我女儿人生中我想记录的任何事件，是我的特权。",
+        "vocab": [
+          {
+            "word": "prerogative",
+            "ipa": "/prɪˈrɑːɡətɪv/",
+            "mean": "特权，权利",
+            "audioStart": 27.16,
+            "audioEnd": 27.96
+          },
+          {
+            "word": "record",
+            "ipa": "/rɪˈkɔːrd/",
+            "mean": "记录（动词）",
+            "audioStart": 28.48,
+            "audioEnd": 29.2
+          }
+        ],
+        "note": "Lorelai 故意用正式大词装腔作势；prerogative 第一个音节常弱化成 /pə/；that I so choose 是古雅说法“我所选择的”。"
+      },
+      {
+        "time": 31,
+        "end": 34,
+        "en": "It's in the mother's handbook.",
+        "zh": "妈妈手册里写着呢。",
+        "vocab": [
+          {
+            "word": "handbook",
+            "ipa": "/ˈhændbʊk/",
+            "mean": "手册",
+            "audioStart": 32.24,
+            "audioEnd": 33.16
+          }
+        ],
+        "note": "in the 连读 /ɪnðə/；handbook 中 d 几乎吞掉 /ˈhæn(d)bʊk/。"
+      },
+      {
+        "time": 32,
+        "end": 36,
+        "en": "Does Luke know that you can't drive a stick?",
+        "zh": "Luke 知道你不会开手动挡吗？",
+        "vocab": [
+          {
+            "word": "drive a stick",
+            "ipa": "/draɪv ə stɪk/",
+            "mean": "开手动挡车",
+            "audioStart": 34.0,
+            "audioEnd": 35.0
+          },
+          {
+            "word": "can't",
+            "ipa": "/kænt/",
+            "mean": "不能",
+            "audioStart": 33.8,
+            "audioEnd": 34.2
+          }
+        ],
+        "note": "Does 弱读成 /dəz/；can't 的 t 常不爆破，要靠元音更长更重来区分 can 和 can't；drive a 连读 /draɪvə/。"
+      },
+      {
+        "time": 34,
+        "end": 39,
+        "en": "Why? Because you borrowed his truck and it's a stick.",
+        "zh": "怎么了？——因为你借了他的卡车，而那是辆手动挡。",
+        "vocab": [
+          {
+            "word": "borrowed",
+            "ipa": "/ˈbɑːroʊd/",
+            "mean": "借（过去式）",
+            "audioStart": 36.04,
+            "audioEnd": 36.56
+          },
+          {
+            "word": "truck",
+            "ipa": "/trʌk/",
+            "mean": "卡车",
+            "audioStart": 36.56,
+            "audioEnd": 37.0
+          }
+        ],
+        "note": "Why 是 Lorelai 问，后半句是 Rory 答；Because 口语缩成 /bɪkəz/；it's a 连读 /ɪtsə/。"
+      },
+      {
+        "time": 38,
+        "end": 40,
+        "en": "I can drive a stick.",
+        "zh": "我会开手动挡。",
+        "vocab": [
+          {
+            "word": "can",
+            "ipa": "/kən/",
+            "mean": "会，能",
+            "audioStart": 38.12,
+            "audioEnd": 38.44
+          }
+        ],
+        "note": "这里 can 是肯定，弱读成 /kən/，与上一句的 can't /kænt/ 对比。"
+      },
+      {
+        "time": 39,
+        "end": 43,
+        "en": "You can stir coffee with a stick, but you can't drive a stick.",
+        "zh": "你能用棍子搅咖啡，但你开不了手动挡。",
+        "vocab": [
+          {
+            "word": "stir",
+            "ipa": "/stɝː/",
+            "mean": "搅拌",
+            "audioStart": 39.28,
+            "audioEnd": 39.68
+          },
+          {
+            "word": "stick",
+            "ipa": "/stɪk/",
+            "mean": "棍子；手动挡",
+            "audioStart": 38.44,
+            "audioEnd": 39.24
+          }
+        ],
+        "note": "双关：stick 既指“棍子”又指“手动挡”；can 弱、can't 强，节奏对比明显；with a 连读 /wɪðə/。"
+      },
+      {
+        "time": 41,
+        "end": 48,
+        "en": "Okay. I'm glad I did not choose to record that particular moment in my daughter's life, because that was just ugly.",
+        "zh": "好吧。幸好我没选择记录我女儿人生中的这一刻，因为那太难看了。",
+        "vocab": [
+          {
+            "word": "particular",
+            "ipa": "/pərˈtɪkjələr/",
+            "mean": "特定的",
+            "audioStart": 44.48,
+            "audioEnd": 45.08
+          },
+          {
+            "word": "ugly",
+            "ipa": "/ˈʌɡli/",
+            "mean": "难看的",
+            "audioStart": 46.44,
+            "audioEnd": 47.08
+          }
+        ],
+        "note": "Lorelai 自嘲换挡失败；did not 刻意不缩写，带喜剧强调；particular 快读成 /pəˈtɪkjələr/。"
+      },
+      {
+        "time": 46,
+        "end": 49,
+        "en": "I just want you to get there in one piece.",
+        "zh": "我只想让你平安到达。",
+        "vocab": [
+          {
+            "word": "in one piece",
+            "ipa": "/ɪn wʌn piːs/",
+            "mean": "完好无损，平安",
+            "audioStart": 47.72,
+            "audioEnd": 48.84
+          }
+        ],
+        "note": "want you 同化成 /ˈwɑːntʃu/；get there 的 t 不爆破；in one 连读 /ɪnwʌn/。"
+      },
+      {
+        "time": 48,
+        "end": 51,
+        "en": "You look out for me.",
+        "zh": "你照顾好我就行。",
+        "vocab": [
+          {
+            "word": "look out for",
+            "ipa": "/lʊk aʊt fɔːr/",
+            "mean": "照看，关照",
+            "audioStart": 48.92,
+            "audioEnd": 49.56
+          }
+        ],
+        "note": "look out 连读 /lʊkaʊt/；Rory 反将一军：你照顾我（别把车开坏）。"
+      },
+      {
+        "time": 50,
+        "end": 52,
+        "en": "Let's hit the road.",
+        "zh": "我们出发吧。",
+        "vocab": [
+          {
+            "word": "hit the road",
+            "ipa": "/hɪt ðə roʊd/",
+            "mean": "上路，出发",
+            "audioStart": 50.12,
+            "audioEnd": 51.72
+          }
+        ],
+        "note": "hit 的 t 不爆破 /hɪt̚/；地道口语“出发吧”。"
+      },
+      {
+        "time": 52,
+        "end": 54,
+        "en": "Oh, wait. Wait.",
+        "zh": "哦，等等。等等。",
+        "vocab": [
+          {
+            "word": "wait",
+            "ipa": "/weɪt/",
+            "mean": "等",
+            "audioStart": 52.88,
+            "audioEnd": 53.44
+          }
+        ],
+        "note": "Lorelai 突然叫停，语调上扬，t 不爆破。"
+      },
+      {
+        "time": 53,
+        "end": 60,
+        "en": "This is it. This is the precise moment that I've been looking for. This is my daughter going off to college. This is my shot.",
+        "zh": "就是这个。这就是我一直在等的那一刻。我女儿去上大学了。这是我的最佳镜头。",
+        "vocab": [
+          {
+            "word": "precise",
+            "ipa": "/prɪˈsaɪs/",
+            "mean": "准确的，恰好的",
+            "audioStart": 54.64,
+            "audioEnd": 55.2
+          },
+          {
+            "word": "going off to",
+            "ipa": "/ˈɡoʊɪŋ ɔːf tə/",
+            "mean": "动身前往",
+            "audioStart": 56.96,
+            "audioEnd": 57.6
+          },
+          {
+            "word": "shot",
+            "ipa": "/ʃɑːt/",
+            "mean": "镜头，拍摄",
+            "audioStart": 58.08,
+            "audioEnd": 59.28
+          }
+        ],
+        "note": "This is it 连成 /ðɪsɪzɪt/；I've been 弱读 /aɪvbɪn/；排比 This is... 语气越来越激动。"
+      },
+      {
+        "time": 59,
+        "end": 61,
+        "en": "Okay, fine.",
+        "zh": "好吧，行。",
+        "vocab": [
+          {
+            "word": "fine",
+            "ipa": "/faɪn/",
+            "mean": "行，好吧",
+            "audioStart": 59.32,
+            "audioEnd": 60.72
+          }
+        ],
+        "note": "Rory 无可奈何的妥协语气，fine 降调。"
+      },
+      {
+        "time": 61,
+        "end": 64,
+        "en": "Okay, I'm lining you up now. Look. Candid.",
+        "zh": "好，我在给你对焦构图了。看。要自然抓拍的感觉。",
+        "vocab": [
+          {
+            "word": "lining you up",
+            "ipa": "/ˈlaɪnɪŋ ju ʌp/",
+            "mean": "（拍照）对准你",
+            "audioStart": 61.56,
+            "audioEnd": 62.24
+          },
+          {
+            "word": "candid",
+            "ipa": "/ˈkændɪd/",
+            "mean": "抓拍的，自然的",
+            "audioStart": 62.28,
+            "audioEnd": 63.0
+          }
+        ],
+        "note": "lining you up 连读 /ˈlaɪnɪŋjʊʌp/；Candid 单独一个词作指令。"
+      },
+      {
+        "time": 62,
+        "end": 67,
+        "en": "Okay. See, the very definition of candid means that the subject doesn't know the picture's being taken.",
+        "zh": "好吧。你看，“抓拍”的定义就是被拍的人不知道自己在被拍。",
+        "vocab": [
+          {
+            "word": "definition",
+            "ipa": "/ˌdefɪˈnɪʃn/",
+            "mean": "定义",
+            "audioStart": 63.44,
+            "audioEnd": 64.12
+          },
+          {
+            "word": "subject",
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "mean": "（拍摄）对象",
+            "audioStart": 64.84,
+            "audioEnd": 65.4
+          }
+        ],
+        "note": "Rory 吐槽；the very 中 very 表强调“恰恰”；doesn't 的 t 吞掉 /ˈdʌzn/；picture's being 连读。"
+      },
+      {
+        "time": 66,
+        "end": 69,
+        "en": "So forget the camera's there.",
+        "zh": "那就当相机不存在。",
+        "vocab": [
+          {
+            "word": "forget",
+            "ipa": "/fərˈɡet/",
+            "mean": "忘记",
+            "audioStart": 66.48,
+            "audioEnd": 66.92
+          }
+        ],
+        "note": "Lorelai 接话；forget 第一个音节弱读 /fər/；camera's 吞音 /ˈkæmrəz/。"
+      },
+      {
+        "time": 67,
+        "end": 69,
+        "en": "I'll try.",
+        "zh": "我尽量。",
+        "vocab": [
+          {
+            "word": "try",
+            "ipa": "/traɪ/",
+            "mean": "尝试",
+            "audioStart": 68.0,
+            "audioEnd": 68.84
+          }
+        ],
+        "note": "I'll 弱读 /aɪl/，一带而过。"
+      },
+      {
+        "time": 68,
+        "end": 71,
+        "en": "And smile.",
+        "zh": "笑一个。",
+        "vocab": [
+          {
+            "word": "smile",
+            "ipa": "/smaɪl/",
+            "mean": "微笑",
+            "audioStart": 68.8,
+            "audioEnd": 70.0
+          }
+        ],
+        "note": "And 弱读成 /ən/。"
+      },
+      {
+        "time": 69,
+        "end": 72,
+        "en": "Okay? Okay.",
+        "zh": "好了吗？好了。",
+        "vocab": [
+          {
+            "word": "okay",
+            "ipa": "/oʊˈkeɪ/",
+            "mean": "好的",
+            "audioStart": 69.8,
+            "audioEnd": 70.2
+          }
+        ],
+        "note": "一问一答，前升调后降调。"
+      },
+      {
+        "time": 73,
+        "end": 75,
+        "en": "I'm not happy.",
+        "zh": "我不满意。",
+        "vocab": [
+          {
+            "word": "happy",
+            "ipa": "/ˈhæpi/",
+            "mean": "满意的，高兴的",
+            "audioStart": 73.64,
+            "audioEnd": 74.36
+          }
+        ],
+        "note": "not 的 t 不爆破；happy 在这里是“满意”。"
+      },
+      {
+        "time": 74,
+        "end": 75,
+        "en": "Why?",
+        "zh": "为什么？",
+        "vocab": [
+          {
+            "word": "why",
+            "ipa": "/waɪ/",
+            "mean": "为什么",
+            "audioStart": 74.16,
+            "audioEnd": 74.92
+          }
+        ],
+        "note": "Rory 短促反问。"
+      },
+      {
+        "time": 74,
+        "end": 77,
+        "en": "It looks posed.",
+        "zh": "看起来太摆拍了。",
+        "vocab": [
+          {
+            "word": "posed",
+            "ipa": "/poʊzd/",
+            "mean": "摆拍的，做作的",
+            "audioStart": 75.12,
+            "audioEnd": 76.52
+          }
+        ],
+        "note": "looks posed 中 -ks 与 p 连在一起；posed 结尾 /zd/ 很轻。"
+      },
+      {
+        "time": 76,
+        "end": 78,
+        "en": "How about this?",
+        "zh": "这样呢？",
+        "vocab": [
+          {
+            "word": "how about",
+            "ipa": "/haʊ əˈbaʊt/",
+            "mean": "……怎么样",
+            "audioStart": 76.4,
+            "audioEnd": 76.88
+          }
+        ],
+        "note": "How about 连读 /haʊəbaʊt/，about 首音弱。"
+      },
+      {
+        "time": 77,
+        "end": 82,
+        "en": "Yeah. You know the stick we were talking about before? It looks like it's somewhere else now.",
+        "zh": "嗯。还记得我们刚才说的那根“棍子”吗？现在它好像跑到别的地方去了。",
+        "vocab": [
+          {
+            "word": "somewhere else",
+            "ipa": "/ˈsʌmwer els/",
+            "mean": "别的地方",
+            "audioStart": 80.44,
+            "audioEnd": 81.2
+          }
+        ],
+        "note": "暗讽 Rory 浑身僵硬（像身上插了根棍子）；we were 弱读 /wiwər/；talking about 连读；somewhere else 连读 /sʌmwerels/。"
+      },
+      {
+        "time": 81,
+        "end": 84,
+        "en": "You're having serious Annie Leibovitz delusions here.",
+        "zh": "你这是严重的安妮·莱博维茨妄想症。",
+        "vocab": [
+          {
+            "word": "serious",
+            "ipa": "/ˈsɪriəs/",
+            "mean": "严重的",
+            "audioStart": 81.72,
+            "audioEnd": 82.48
+          },
+          {
+            "word": "delusions",
+            "ipa": "/dɪˈluːʒənz/",
+            "mean": "妄想，错觉",
+            "audioStart": 82.84,
+            "audioEnd": 83.4
+          }
+        ],
+        "note": "Annie Leibovitz 是美国著名人像摄影师；You're 弱读 /jər/；delusions 中 s 读 /ʒ/。"
+      },
+      {
+        "time": 83,
+        "end": 88,
+        "en": "But it just looks like you're standing in the house. No one will know that you're going off to college.",
+        "zh": "可这看起来就像你站在家里。没人会知道你要去上大学了。",
+        "vocab": [
+          {
+            "word": "standing",
+            "ipa": "/ˈstændɪŋ/",
+            "mean": "站着",
+            "audioStart": 84.24,
+            "audioEnd": 84.8
+          },
+          {
+            "word": "going off",
+            "ipa": "/ˈɡoʊɪŋ ɔːf/",
+            "mean": "离开，出发",
+            "audioStart": 85.84,
+            "audioEnd": 86.44
+          }
+        ],
+        "note": "it just 中 t 吞掉 /ɪdʒʌs/；looks like 连读；No one will 连读 /noʊwʌnwəl/。"
+      }
+    ]
+  },
+  {
     "id": "day-16",
     "day": "Day 16",
     "title": "Life Is a Box of Chocolates (妈妈的临终告别)",
