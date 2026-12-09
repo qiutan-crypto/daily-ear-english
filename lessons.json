@@ -1,5 +1,597 @@
 [
   {
+    "id": "day-19",
+    "day": "Day 19",
+    "title": "Taking Paddington Home (布朗一家在车站遇见帕丁顿)",
+    "show": "Paddington《帕丁顿熊》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:06",
+    "clipStart": 0,
+    "clipEnd": 66,
+    "videoId": "CPBi1zcXk_Q",
+    "keywords": [
+      {
+        "word": "don't mind",
+        "ipa": "/dəʊnt maɪnd/",
+        "meaning": "不介意（I hope you don't mind me asking = 希望你不介意我问）",
+        "example": "I hope you don't mind me asking, but shouldn't you be at home?",
+        "audioStart": 1.14,
+        "audioEnd": 1.7,
+        "audioKind": "word"
+      },
+      {
+        "word": "worked out",
+        "ipa": "/wɜːkt aʊt/",
+        "meaning": "phr. 弄明白，想出办法",
+        "example": "But I haven't quite worked out how to find one.",
+        "audioStart": 7.56,
+        "audioEnd": 8.3,
+        "audioKind": "word"
+      },
+      {
+        "word": "marmalade",
+        "ipa": "/ˈmɑːməleɪd/",
+        "meaning": "n. 橘子酱（带果皮的柑橘果酱）",
+        "example": "Did you know bears like marmalade?",
+        "audioStart": 23.76,
+        "audioEnd": 24.5,
+        "audioKind": "word"
+      },
+      {
+        "word": "rare",
+        "ipa": "/reə/",
+        "meaning": "adj. 稀有的，罕见的",
+        "example": "Oh, well, I'm a very rare bear.",
+        "audioStart": 29.28,
+        "audioEnd": 29.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "that's the spirit",
+        "ipa": "/ðæts ðə ˈspɪrɪt/",
+        "meaning": "就是这个劲头（鼓励语，此处带反讽）",
+        "example": "That's the spirit.",
+        "audioStart": 37.8,
+        "audioEnd": 39.02,
+        "audioKind": "word"
+      },
+      {
+        "word": "no trouble",
+        "ipa": "/nəʊ ˈtrʌbl/",
+        "meaning": "不麻烦（it's no trouble = 不费事）",
+        "example": "If you're sure it's no trouble.",
+        "audioStart": 45.54,
+        "audioEnd": 46.16,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 0,
+        "tag": "吞音",
+        "title": "don't mind me asking",
+        "desc": "don't 的 t 和 mind 的 d 都被吞掉，实际听到 /dəʊn maɪn mi ˈɑːskɪŋ/；英音 asking 的 a 读长音 /ɑː/。",
+        "tip": "听法提示：这是礼貌开场白的固定说法，听到 /dəʊnmaɪnmi/ 就知道后面要问问题了。",
+        "audioStart": 0.91,
+        "audioEnd": 2.46
+      },
+      {
+        "time": 2,
+        "tag": "同化",
+        "title": "shouldn't you",
+        "desc": "shouldn't 末尾的 t 和 you 的 /j/ 融合成 /tʃ/，整体像 /ˈʃʊdntʃu/；be at home 连成 /biːəthəʊm/。",
+        "tip": "听法提示：/tʃu/ 往往就是 t + you，不是新单词。",
+        "audioStart": 2.53,
+        "audioEnd": 3.84
+      },
+      {
+        "time": 6,
+        "tag": "连读/不完全爆破",
+        "title": "I haven't quite worked out",
+        "desc": "haven't 和 quite 的 t 都只做口型不爆破 /ˈhævn̩ kwaɪ/；worked out 的 /t/ 连到 out 上，变成 /wɜːkˈtaʊt/。",
+        "tip": "听法提示：抓住重读的 quite 和 out，中间的小词会被压得很快。",
+        "audioStart": 6.25,
+        "audioEnd": 8.52
+      },
+      {
+        "time": 12,
+        "tag": "口音",
+        "title": "All I have left is my aunt",
+        "desc": "All I 连读 /ɔːlaɪ/；英式 aunt 读 /ɑːnt/（像 aren't），美式读 /ænt/（像 ant）。",
+        "tip": "听法提示：英国片里听到 /ɑːnt/ 先想 aunt，再根据语境判断。",
+        "audioStart": 12.91,
+        "audioEnd": 15.18
+      },
+      {
+        "time": 29,
+        "tag": "吞音/连读",
+        "title": "There aren't many of us left",
+        "desc": "英音 aren't 读 /ɑːnt/，t 几乎吞掉；many of us 连成 /ˈmeniəvəs/，of 弱读 /əv/。",
+        "tip": "听法提示：many of us 听起来像一个词 /meniəvəs/，抓住重音 MAny。",
+        "audioStart": 29.65,
+        "audioEnd": 32.52
+      },
+      {
+        "time": 37,
+        "tag": "习语",
+        "title": "That's the spirit",
+        "desc": "字面是“就是这种精神”，常用来鼓励别人；这里 Brown 先生是在讽刺地附和“睡垃圾桶”。That's the 连读 /ðætsðə/。",
+        "tip": "听法提示：注意说话人的语气，同一句习语可以是真心鼓励，也可以是反话。",
+        "audioStart": 37.57,
+        "audioEnd": 39.24
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 5,
+        "en": "I hope you don't mind me asking, but shouldn't you be at home?",
+        "zh": "希望你不介意我问一句，你不是应该待在家里吗？",
+        "vocab": [
+          {
+            "word": "mind",
+            "ipa": "/maɪnd/",
+            "mean": "介意",
+            "audioStart": 1.26,
+            "audioEnd": 1.7
+          },
+          {
+            "word": "asking",
+            "ipa": "/ˈɑːskɪŋ/",
+            "mean": "问",
+            "audioStart": 1.68,
+            "audioEnd": 2.24
+          }
+        ],
+        "note": "Brown 太太（英音）客气地开口。don't mind me 中 t、d 都被吞掉，听起来像 /dəʊn maɪn mi/；shouldn't you 同化成 /ˈʃʊdntʃu/。"
+      },
+      {
+        "time": 3,
+        "end": 10,
+        "en": "Oh, yes, I should. But I haven't quite worked out how to find one.",
+        "zh": "哦，是的，我应该。可我还没完全弄明白怎么找到一个（家）。",
+        "vocab": [
+          {
+            "word": "quite",
+            "ipa": "/kwaɪt/",
+            "mean": "完全，十分",
+            "audioStart": 7.08,
+            "audioEnd": 7.76
+          },
+          {
+            "word": "worked out",
+            "ipa": "/wɜːkt aʊt/",
+            "mean": "弄明白，想出",
+            "audioStart": 7.56,
+            "audioEnd": 8.3
+          }
+        ],
+        "note": "one 指代 a home。haven't quite 的 t 都不爆破；worked out 连读成 /wɜːktaʊt/。"
+      },
+      {
+        "time": 8,
+        "end": 11,
+        "en": "Well, where are your parents?",
+        "zh": "那么，你的父母在哪儿？",
+        "vocab": [
+          {
+            "word": "parents",
+            "ipa": "/ˈpeərənts/",
+            "mean": "父母",
+            "audioStart": 10.08,
+            "audioEnd": 10.7
+          }
+        ],
+        "note": "where are your 三个词一口气连读 /weərəjə/，your 弱读成 /jə/。"
+      },
+      {
+        "time": 10,
+        "end": 13,
+        "en": "Oh, they died when I was small.",
+        "zh": "哦，我很小的时候他们就去世了。",
+        "vocab": [
+          {
+            "word": "died",
+            "ipa": "/daɪd/",
+            "mean": "去世",
+            "audioStart": 11.34,
+            "audioEnd": 11.78
+          },
+          {
+            "word": "small",
+            "ipa": "/smɔːl/",
+            "mean": "小的，年幼的",
+            "audioStart": 12.12,
+            "audioEnd": 12.5
+          }
+        ],
+        "note": "died when 的 d 轻轻带过；was 弱读 /wəz/。语气平淡，反而更让人心疼。"
+      },
+      {
+        "time": 12,
+        "end": 14,
+        "en": "Here we go.",
+        "zh": "又来了。",
+        "vocab": [],
+        "note": "Brown 先生的小声嘀咕，带点无奈：here we go = 麻烦要来了。we 很轻。"
+      },
+      {
+        "time": 13,
+        "end": 15,
+        "en": "All I have left is my aunt.",
+        "zh": "我只剩下我姨妈了。",
+        "vocab": [
+          {
+            "word": "left",
+            "ipa": "/left/",
+            "mean": "剩下的",
+            "audioStart": 13.92,
+            "audioEnd": 14.3
+          },
+          {
+            "word": "aunt",
+            "ipa": "/ɑːnt/",
+            "mean": "姨妈，姑妈",
+            "audioStart": 14.58,
+            "audioEnd": 14.96
+          }
+        ],
+        "note": "All I 连读 /ɔːlaɪ/；英音 aunt 读 /ɑːnt/，美音是 /ænt/。"
+      },
+      {
+        "time": 14,
+        "end": 16,
+        "en": "And where's she?",
+        "zh": "那她在哪儿？",
+        "vocab": [],
+        "note": "where's she 中 s 和 sh 合并成一个 /ʃ/，听起来像 /weəʃi/。"
+      },
+      {
+        "time": 15,
+        "end": 20,
+        "en": "Darkest Peru. In the Home for Retired Bears.",
+        "zh": "秘鲁最深处。在退休熊之家。",
+        "vocab": [
+          {
+            "word": "darkest",
+            "ipa": "/ˈdɑːkɪst/",
+            "mean": "最偏远的（darkest Peru 秘鲁腹地）",
+            "audioStart": 15.72,
+            "audioEnd": 16.76
+          },
+          {
+            "word": "retired",
+            "ipa": "/rɪˈtaɪəd/",
+            "mean": "退休的",
+            "audioStart": 18.0,
+            "audioEnd": 18.74
+          }
+        ],
+        "note": "英音 darkest 的 r 不卷舌 /ˈdɑːkɪst/；for 弱读 /fə/。"
+      },
+      {
+        "time": 18,
+        "end": 21,
+        "en": "Yeah, of course she is.",
+        "zh": "是啊，那当然了。",
+        "vocab": [
+          {
+            "word": "of course",
+            "ipa": "/əv kɔːs/",
+            "mean": "当然",
+            "audioStart": 19.14,
+            "audioEnd": 19.7
+          }
+        ],
+        "note": "Brown 先生略带讽刺的附和。of 弱读成 /ə/，of course 像 /əˈkɔːs/。"
+      },
+      {
+        "time": 19,
+        "end": 22,
+        "en": "How did you get here?",
+        "zh": "你是怎么来到这儿的？",
+        "vocab": [
+          {
+            "word": "get here",
+            "ipa": "/ɡet hɪə/",
+            "mean": "到达这里",
+            "audioStart": 20.4,
+            "audioEnd": 21.56
+          }
+        ],
+        "note": "did you 同化成 /dɪdʒu/；get 的 t 不爆破。"
+      },
+      {
+        "time": 21,
+        "end": 23,
+        "en": "Stowed away in a lifeboat...",
+        "zh": "我偷偷藏在一艘救生艇上……",
+        "vocab": [
+          {
+            "word": "lifeboat",
+            "ipa": "/ˈlaɪfbəʊt/",
+            "mean": "救生艇",
+            "audioStart": 22.26,
+            "audioEnd": 22.94
+          }
+        ],
+        "note": "stowed away 连读 /stəʊdəˈweɪ/（自动字幕误识为 get away）；in a 连成 /ɪnə/。"
+      },
+      {
+        "time": 22,
+        "end": 24,
+        "en": "Cool.",
+        "zh": "酷。",
+        "vocab": [
+          {
+            "word": "cool",
+            "ipa": "/kuːl/",
+            "mean": "酷，厉害",
+            "audioStart": 22.74,
+            "audioEnd": 23.3
+          }
+        ],
+        "note": "弟弟 Jonathan 的一声赞叹，短促上扬。"
+      },
+      {
+        "time": 23,
+        "end": 27,
+        "en": "...and ate marmalade. Did you know bears like marmalade?",
+        "zh": "……还吃橘子酱。你知道熊喜欢橘子酱吗？",
+        "vocab": [
+          {
+            "word": "marmalade",
+            "ipa": "/ˈmɑːməleɪd/",
+            "mean": "橘子酱",
+            "audioStart": 23.76,
+            "audioEnd": 24.5
+          },
+          {
+            "word": "bears",
+            "ipa": "/beəz/",
+            "mean": "熊",
+            "audioStart": 25.02,
+            "audioEnd": 25.58
+          }
+        ],
+        "note": "and ate 连读 /ənˈeɪt/；Did you 同化 /dɪdʒə/；marmalade 重音在第一音节。"
+      },
+      {
+        "time": 26,
+        "end": 29,
+        "en": "I didn't even know bears could talk.",
+        "zh": "我都不知道熊会说话。",
+        "vocab": [
+          {
+            "word": "even",
+            "ipa": "/ˈiːvn/",
+            "mean": "甚至",
+            "audioStart": 26.76,
+            "audioEnd": 27.08
+          },
+          {
+            "word": "talk",
+            "ipa": "/tɔːk/",
+            "mean": "说话",
+            "audioStart": 27.72,
+            "audioEnd": 28.16
+          }
+        ],
+        "note": "姐姐 Judy 的吐槽。didn't 的 t 吞掉 /dɪdn/；重音落在 even 和 talk。"
+      },
+      {
+        "time": 27,
+        "end": 33,
+        "en": "Oh, well, I'm a very rare bear. There aren't many of us left.",
+        "zh": "哦，我是一只非常稀有的熊。我们这样的已经不多了。",
+        "vocab": [
+          {
+            "word": "rare",
+            "ipa": "/reə/",
+            "mean": "稀有的",
+            "audioStart": 29.28,
+            "audioEnd": 29.84
+          },
+          {
+            "word": "many",
+            "ipa": "/ˈmeni/",
+            "mean": "许多",
+            "audioStart": 30.72,
+            "audioEnd": 31.1
+          }
+        ],
+        "note": "rare bear 押韵，英音不卷舌 /reə beə/；aren't 的 t 吞掉，many of us 连读 /ˈmeniəvəs/。"
+      },
+      {
+        "time": 32,
+        "end": 34,
+        "en": "And what are you going to do now?",
+        "zh": "那你现在打算怎么办？",
+        "vocab": [
+          {
+            "word": "going to",
+            "ipa": "/ˈɡəʊɪŋ tə/",
+            "mean": "打算",
+            "audioStart": 32.94,
+            "audioEnd": 33.38
+          }
+        ],
+        "note": "what are you 连读成 /wɒtəjə/，t 弹成轻音；going to 的 to 弱读 /tə/。"
+      },
+      {
+        "time": 33,
+        "end": 39,
+        "en": "Well, I thought I would probably just sleep over there, in that bin.",
+        "zh": "嗯，我想我大概就睡在那边，那个垃圾桶里。",
+        "vocab": [
+          {
+            "word": "probably",
+            "ipa": "/ˈprɒbəbli/",
+            "mean": "大概",
+            "audioStart": 34.92,
+            "audioEnd": 35.24
+          },
+          {
+            "word": "sleep",
+            "ipa": "/sliːp/",
+            "mean": "睡觉",
+            "audioStart": 35.34,
+            "audioEnd": 35.84
+          },
+          {
+            "word": "bin",
+            "ipa": "/bɪn/",
+            "mean": "垃圾桶（英式）",
+            "audioStart": 36.72,
+            "audioEnd": 38.0
+          }
+        ],
+        "note": "英式说法：bin = 美式 trash can。thought I 连读 /θɔːtaɪ/；that bin 的 t 不爆破。"
+      },
+      {
+        "time": 37,
+        "end": 40,
+        "en": "That's the spirit. Anyway...",
+        "zh": "就是这个精神。总之……",
+        "vocab": [
+          {
+            "word": "spirit",
+            "ipa": "/ˈspɪrɪt/",
+            "mean": "精神，劲头",
+            "audioStart": 38.64,
+            "audioEnd": 39.02
+          },
+          {
+            "word": "anyway",
+            "ipa": "/ˈeniweɪ/",
+            "mean": "总之，好了",
+            "audioStart": 38.82,
+            "audioEnd": 39.86
+          }
+        ],
+        "note": "Brown 先生想就此结束对话。That's the 连读 /ðætsðə/，th 几乎被 s 吞掉。"
+      },
+      {
+        "time": 39,
+        "end": 42,
+        "en": "Dad!",
+        "zh": "爸！",
+        "vocab": [],
+        "note": "孩子们不满地喊爸爸，语调下降、加重。"
+      },
+      {
+        "time": 41,
+        "end": 43,
+        "en": "Why don't we find you some help?",
+        "zh": "我们不如帮你找点帮助吧？",
+        "vocab": [
+          {
+            "word": "find",
+            "ipa": "/faɪnd/",
+            "mean": "找到",
+            "audioStart": 42.0,
+            "audioEnd": 42.38
+          },
+          {
+            "word": "help",
+            "ipa": "/help/",
+            "mean": "帮助",
+            "audioStart": 42.54,
+            "audioEnd": 42.98
+          }
+        ],
+        "note": "Why don't we 是建议句型；don't 的 t 吞掉 /dəʊn wi/；find you 连读 /faɪndʒu/。"
+      },
+      {
+        "time": 42,
+        "end": 47,
+        "en": "Oh, yes, please. If you're sure it's no trouble.",
+        "zh": "哦，好的，麻烦了。如果你们确定不麻烦的话。",
+        "vocab": [
+          {
+            "word": "sure",
+            "ipa": "/ʃɔː/",
+            "mean": "确定的",
+            "audioStart": 45.24,
+            "audioEnd": 45.62
+          },
+          {
+            "word": "trouble",
+            "ipa": "/ˈtrʌbl/",
+            "mean": "麻烦",
+            "audioStart": 45.78,
+            "audioEnd": 46.16
+          }
+        ],
+        "note": "you're 弱读 /jə/；英音 sure 读 /ʃɔː/；it's no 中 t 轻带而过。很典型的英式客气。"
+      },
+      {
+        "time": 45,
+        "end": 50,
+        "en": "Of course it isn't. Is it, darling?",
+        "zh": "当然不麻烦。对吧，亲爱的？",
+        "vocab": [
+          {
+            "word": "darling",
+            "ipa": "/ˈdɑːlɪŋ/",
+            "mean": "亲爱的",
+            "audioStart": 48.42,
+            "audioEnd": 49.82
+          }
+        ],
+        "note": "Brown 太太用反义疑问句逼丈夫表态。Is it 连读 /ɪzɪt/，语调上扬。"
+      },
+      {
+        "time": 50,
+        "end": 53,
+        "en": "Not at all.",
+        "zh": "一点也不。",
+        "vocab": [
+          {
+            "word": "not at all",
+            "ipa": "/nɒt ət ɔːl/",
+            "mean": "一点也不",
+            "audioStart": 50.7,
+            "audioEnd": 52.64
+          }
+        ],
+        "note": "三个词连成 /nɒtəˈtɔːl/，英音 t 发得清楚；勉强说出口的语气。"
+      },
+      {
+        "time": 56,
+        "end": 60,
+        "en": "Oh, yes, that is good.",
+        "zh": "哦，是啊，这样很好。",
+        "vocab": [],
+        "note": "that is 没有缩成 that's，语气更刻意、更正式。"
+      },
+      {
+        "time": 61,
+        "end": 66,
+        "en": "What's your name? Do bears even have names?",
+        "zh": "你叫什么名字？熊有名字吗？",
+        "vocab": [
+          {
+            "word": "name",
+            "ipa": "/neɪm/",
+            "mean": "名字",
+            "audioStart": 61.86,
+            "audioEnd": 62.44
+          },
+          {
+            "word": "even",
+            "ipa": "/ˈiːvn/",
+            "mean": "甚至，究竟",
+            "audioStart": 63.66,
+            "audioEnd": 63.92
+          }
+        ],
+        "note": "What's your 同化成 /wɒtʃə/；Do bears 中 do 弱读 /də/；even 表示惊讶。"
+      }
+    ]
+  },
+  {
     "id": "day-18",
     "day": "Day 18",
     "title": "A Show About Nothing (宋飞和乔治构思“什么都不讲”的剧)",
