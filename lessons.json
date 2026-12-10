@@ -1,5 +1,623 @@
 [
   {
+    "id": "day-20",
+    "day": "Day 20",
+    "title": "Warner Breaks Up With Elle (Elle 以为会被求婚，却被分手)",
+    "show": "Legally Blonde《律政俏佳人》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:11",
+    "clipStart": 26,
+    "clipEnd": 97,
+    "videoId": "yfy4and2vPg",
+    "keywords": [
+      {
+        "word": "discuss",
+        "ipa": "/dɪˈskʌs/",
+        "meaning": "v. 讨论（discuss our future = 谈谈我们的未来）",
+        "example": "One of the reasons I wanted to come here tonight was to discuss our future.",
+        "audioStart": 29.72,
+        "audioEnd": 30.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "amendable",
+        "ipa": "/əˈmendəbl/",
+        "meaning": "adj. 可修正的；Elle 口误，本想说 amenable（乐意接受的）",
+        "example": "And I am fully amendable to that discussion.",
+        "audioStart": 32.52,
+        "audioEnd": 33.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "expects a lot",
+        "ipa": "/ɪkˈspekts ə lɑːt/",
+        "meaning": "对……期望很高",
+        "example": "I mean, my family expects a lot from me, right?",
+        "audioStart": 49.64,
+        "audioEnd": 50.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "running for office",
+        "ipa": "/ˈrʌnɪŋ fər ˈɔːfɪs/",
+        "meaning": "竞选公职",
+        "example": "I plan on running for office someday.",
+        "audioStart": 54.52,
+        "audioEnd": 55.44,
+        "audioKind": "word"
+      },
+      {
+        "word": "break up",
+        "ipa": "/breɪk ʌp/",
+        "meaning": "phr. 分手",
+        "example": "I think we should break up.",
+        "audioStart": 81.08,
+        "audioEnd": 82.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "proposing",
+        "ipa": "/prəˈpoʊzɪŋ/",
+        "meaning": "v. 求婚（propose 的现在分词）",
+        "example": "I thought you were proposing.",
+        "audioStart": 94.76,
+        "audioEnd": 96.16,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 26,
+        "tag": "弱读/连读",
+        "title": "One of the reasons",
+        "desc": "of 弱读成 /əv/ 甚至 /ə/，和 One、the 连成一串 /ˈwʌnəvðəˈriːznz/；重音落在 reasons 上。",
+        "tip": "听法提示：One of the… 是高频开头，听到 /wʌnəvðə/ 就等后面的名词。",
+        "audioStart": 26.77,
+        "audioEnd": 28.14
+      },
+      {
+        "time": 31,
+        "tag": "口误/词汇",
+        "title": "fully amendable",
+        "desc": "Elle 想显得正式，却把 amenable /əˈmiːnəbl/（乐意接受的）说成了 amendable /əˈmendəbl/（可修改的），是全片经典口误；fully 读 /ˈfʊli/。",
+        "tip": "听法提示：多一个 /d/ 就是另一个词，注意 /miː/ 和 /men/ 的区别。",
+        "audioStart": 31.89,
+        "audioEnd": 33.5
+      },
+      {
+        "time": 49,
+        "tag": "连读/不完全爆破",
+        "title": "expects a lot from me",
+        "desc": "expects 的 /ts/ 直接连到 a 上：/ɪkˈspektsəlɑːt/；lot 的 t 不爆破，紧接 from。",
+        "tip": "听法提示：辅音结尾 + a 时，a 几乎“粘”在前一个词上。",
+        "audioStart": 49.41,
+        "audioEnd": 51.58
+      },
+      {
+        "time": 60,
+        "tag": "闪音",
+        "title": "if I'm going to be a senator",
+        "desc": "美式发音中 senator 的 t 在两个元音间变成闪音，像 /ˈsenədər/；going to be 快速带过 /ˈɡoʊɪŋtəbi/。",
+        "tip": "听法提示：美剧里元音间的 t 常听起来像轻 d。",
+        "audioStart": 60.45,
+        "audioEnd": 62.3
+      },
+      {
+        "time": 64,
+        "tag": "俚语",
+        "title": "screwing around",
+        "desc": "screw around = 瞎混、不务正业（也可指到处乱搞关系），Warner 暗示 Elle 属于“玩乐”的那部分生活。实际读音 /skruːɪŋəˈraʊnd/，-ing 的 g 几乎不发。",
+        "tip": "听法提示：自动字幕常漏掉这类俚语词，耳朵要抓住 /skruː/ 这个音。",
+        "audioStart": 64.37,
+        "audioEnd": 66.86
+      },
+      {
+        "time": 88,
+        "tag": "连读/闪音",
+        "title": "thinking about it",
+        "desc": "三个词连成一个 /ˈθɪŋkɪŋəˈbaʊdɪt/：about 的 t 在元音前闪音化，it 的 t 不爆破。",
+        "tip": "听法提示：抓住重读的 THINK 和 BOUT，中间的弱音自动补全。",
+        "audioStart": 88.29,
+        "audioEnd": 89.42
+      }
+    ],
+    "transcript": [
+      {
+        "time": 26,
+        "end": 32,
+        "en": "One of the reasons I wanted to come here tonight was to discuss our future.",
+        "zh": "我今晚想来这儿的原因之一，是想谈谈我们的未来。",
+        "vocab": [
+          {
+            "word": "reasons",
+            "ipa": "/ˈriːznz/",
+            "mean": "原因",
+            "audioStart": 27.48,
+            "audioEnd": 27.92
+          },
+          {
+            "word": "discuss",
+            "ipa": "/dɪˈskʌs/",
+            "mean": "讨论",
+            "audioStart": 29.72,
+            "audioEnd": 30.24
+          },
+          {
+            "word": "future",
+            "ipa": "/ˈfjuːtʃər/",
+            "mean": "未来",
+            "audioStart": 30.36,
+            "audioEnd": 31.76
+          }
+        ],
+        "note": "Warner 郑重开场。One of the 连读成 /wʌnəvðə/，of 弱读 /əv/；wanted to 的 t 闪音化，像 /ˈwɑːnɪdə/；discuss our 连读 /dɪˈskʌsaʊr/。"
+      },
+      {
+        "time": 31,
+        "end": 35,
+        "en": "And I am fully amendable to that discussion.",
+        "zh": "那我完全“可修正”……呃，我完全愿意讨论这个。",
+        "vocab": [
+          {
+            "word": "fully",
+            "ipa": "/ˈfʊli/",
+            "mean": "完全地",
+            "audioStart": 32.12,
+            "audioEnd": 32.72
+          },
+          {
+            "word": "amendable",
+            "ipa": "/əˈmendəbl/",
+            "mean": "可修正的（Elle 口误，本想说 amenable）",
+            "audioStart": 32.52,
+            "audioEnd": 33.28
+          },
+          {
+            "word": "discussion",
+            "ipa": "/dɪˈskʌʃn/",
+            "mean": "讨论",
+            "audioStart": 29.72,
+            "audioEnd": 30.24
+          }
+        ],
+        "note": "Elle 以为要被求婚，兴奋地用了个“大词”却说错了：amenable（乐意接受的）被说成 amendable。And I am 连读 /ənaɪæm/，I am 刻意不缩写，显得很正式。"
+      },
+      {
+        "time": 34,
+        "end": 39,
+        "en": "Good. Well, you know how we've been having all kinds of fun lately.",
+        "zh": "很好。嗯，你知道我们最近一直玩得很开心。",
+        "vocab": [
+          {
+            "word": "kinds of",
+            "ipa": "/kaɪndz əv/",
+            "mean": "各种各样的",
+            "audioStart": 36.6,
+            "audioEnd": 37.2
+          },
+          {
+            "word": "lately",
+            "ipa": "/ˈleɪtli/",
+            "mean": "最近",
+            "audioStart": 37.16,
+            "audioEnd": 38.08
+          }
+        ],
+        "note": "you know how 是铺垫语，语速很快 /jənoʊhaʊ/；kinds of fun 连成 /kaɪnzəvfʌn/，d 被吞掉。"
+      },
+      {
+        "time": 37,
+        "end": 39,
+        "en": "Yeah.",
+        "zh": "是啊。",
+        "vocab": [
+          {
+            "word": "Yeah",
+            "ipa": "/jeə/",
+            "mean": "是啊",
+            "audioStart": 37.88,
+            "audioEnd": 38.72
+          }
+        ],
+        "note": "Elle 甜甜地附和，语调上扬，完全没察觉气氛不对。"
+      },
+      {
+        "time": 38,
+        "end": 43,
+        "en": "Well, Harvard is going to be different.",
+        "zh": "嗯，哈佛会不一样。",
+        "vocab": [
+          {
+            "word": "Harvard",
+            "ipa": "/ˈhɑːrvərd/",
+            "mean": "哈佛",
+            "audioStart": 39.72,
+            "audioEnd": 40.4
+          },
+          {
+            "word": "different",
+            "ipa": "/ˈdɪfrənt/",
+            "mean": "不同的",
+            "audioStart": 40.76,
+            "audioEnd": 42.16
+          }
+        ],
+        "note": "going to 在这里没缩成 gonna，但 to 弱读 /tə/；different 只读两个音节 /ˈdɪfrənt/。"
+      },
+      {
+        "time": 42,
+        "end": 47,
+        "en": "Law school is a completely different world and I need to be serious.",
+        "zh": "法学院是一个完全不同的世界，我得认真起来。",
+        "vocab": [
+          {
+            "word": "completely",
+            "ipa": "/kəmˈpliːtli/",
+            "mean": "完全地",
+            "audioStart": 43.4,
+            "audioEnd": 44.08
+          },
+          {
+            "word": "serious",
+            "ipa": "/ˈsɪriəs/",
+            "mean": "认真的",
+            "audioStart": 46.04,
+            "audioEnd": 46.8
+          }
+        ],
+        "note": "Law school is a 连读 /lɔːskuːlɪzə/；need to 的 d 和 t 合并，像 /niːtə/。"
+      },
+      {
+        "time": 46,
+        "end": 49,
+        "en": "Of course.",
+        "zh": "当然。",
+        "vocab": [
+          {
+            "word": "course",
+            "ipa": "/kɔːrs/",
+            "mean": "当然（of course）",
+            "audioStart": 46.84,
+            "audioEnd": 48.24
+          }
+        ],
+        "note": "Of course 连读 /əvkɔːrs/，of 弱到几乎只剩 /ə/。"
+      },
+      {
+        "time": 48,
+        "end": 52,
+        "en": "I mean, my family expects a lot from me, right?",
+        "zh": "我是说，我家里对我期望很高，对吧？",
+        "vocab": [
+          {
+            "word": "expects",
+            "ipa": "/ɪkˈspekts/",
+            "mean": "期望",
+            "audioStart": 49.64,
+            "audioEnd": 50.16
+          },
+          {
+            "word": "a lot",
+            "ipa": "/ə lɑːt/",
+            "mean": "很多",
+            "audioStart": 49.96,
+            "audioEnd": 50.48
+          }
+        ],
+        "note": "I mean 是口头禅 /aɪmiːn/；expects a lot 连读 /ɪkˈspektsəlɑːt/，lot 的 t 不爆破；right? 句尾上扬寻求认同。"
+      },
+      {
+        "time": 51,
+        "end": 55,
+        "en": "I expect a lot from me.",
+        "zh": "我对自己也期望很高。",
+        "vocab": [
+          {
+            "word": "expect",
+            "ipa": "/ɪkˈspekt/",
+            "mean": "期望",
+            "audioStart": 51.96,
+            "audioEnd": 52.48
+          }
+        ],
+        "note": "Warner 说 from me 而不是 from myself，口语化。expect a 连读 /ɪkˈspektə/。"
+      },
+      {
+        "time": 53,
+        "end": 57,
+        "en": "I plan on running for office someday.",
+        "zh": "我打算将来某天去竞选公职。",
+        "vocab": [
+          {
+            "word": "plan on",
+            "ipa": "/plæn ɑːn/",
+            "mean": "打算",
+            "audioStart": 54.12,
+            "audioEnd": 54.72
+          },
+          {
+            "word": "running",
+            "ipa": "/ˈrʌnɪŋ/",
+            "mean": "竞选",
+            "audioStart": 54.52,
+            "audioEnd": 54.88
+          },
+          {
+            "word": "office",
+            "ipa": "/ˈɔːfɪs/",
+            "mean": "公职",
+            "audioStart": 54.92,
+            "audioEnd": 55.44
+          }
+        ],
+        "note": "plan on 连读 /plænɑːn/；running for office 是固定搭配“竞选公职”，for 弱读 /fər/。"
+      },
+      {
+        "time": 56,
+        "end": 59,
+        "en": "And I fully support that, Warner. You know that, right?",
+        "zh": "我完全支持你，Warner。你知道的，对吧？",
+        "vocab": [
+          {
+            "word": "support",
+            "ipa": "/səˈpɔːrt/",
+            "mean": "支持",
+            "audioStart": 56.92,
+            "audioEnd": 57.36
+          }
+        ],
+        "note": "Elle 抢着表态。support that 的 t 不完全爆破；You know that, right? 连成一串 /jənoʊðæt raɪt/。"
+      },
+      {
+        "time": 58,
+        "end": 60,
+        "en": "Absolutely.",
+        "zh": "当然。",
+        "vocab": [
+          {
+            "word": "Absolutely",
+            "ipa": "/ˌæbsəˈluːtli/",
+            "mean": "绝对，当然",
+            "audioStart": 58.52,
+            "audioEnd": 59.68
+          }
+        ],
+        "note": "Absolutely 重音在 lu，第一个 t 常弱化成闪音 /ˌæbsəˈluːdli/。"
+      },
+      {
+        "time": 59,
+        "end": 63,
+        "en": "But the thing is, if I'm going to be a senator by the time I'm thirty,",
+        "zh": "但问题是，如果我要在三十岁前当上参议员，",
+        "vocab": [
+          {
+            "word": "the thing is",
+            "ipa": "/ðə θɪŋ ɪz/",
+            "mean": "问题是",
+            "audioStart": 59.64,
+            "audioEnd": 60.88
+          },
+          {
+            "word": "senator",
+            "ipa": "/ˈsenətər/",
+            "mean": "参议员",
+            "audioStart": 61.56,
+            "audioEnd": 62.08
+          },
+          {
+            "word": "by the time",
+            "ipa": "/baɪ ðə taɪm/",
+            "mean": "到……的时候",
+            "audioStart": 61.88,
+            "audioEnd": 62.56
+          }
+        ],
+        "note": "the thing is 是转折信号，后面才是重点；thing is 连读 /θɪŋɪz/；senator 中间 t 闪音化 /ˈsenədər/。"
+      },
+      {
+        "time": 64,
+        "end": 67,
+        "en": "I need to stop screwing around.",
+        "zh": "我就得收心，别再瞎混了。",
+        "vocab": [
+          {
+            "word": "stop",
+            "ipa": "/stɑːp/",
+            "mean": "停止",
+            "audioStart": 64.6,
+            "audioEnd": 65.44
+          },
+          {
+            "word": "around",
+            "ipa": "/əˈraʊnd/",
+            "mean": "（混日子）",
+            "audioStart": 65.24,
+            "audioEnd": 66.64
+          }
+        ],
+        "note": "screw around 是俚语“瞎混、不务正业”（也暗指乱搞关系）。自动字幕漏掉了 screwing，原声是 /skruːɪŋ əˈraʊnd/，连读成 /skruːɪŋəˈraʊnd/。"
+      },
+      {
+        "time": 66,
+        "end": 71,
+        "en": "Warner, I completely agree.",
+        "zh": "Warner，我完全同意。",
+        "vocab": [
+          {
+            "word": "completely",
+            "ipa": "/kəmˈpliːtli/",
+            "mean": "完全地",
+            "audioStart": 68.36,
+            "audioEnd": 69.28
+          },
+          {
+            "word": "agree",
+            "ipa": "/əˈɡriː/",
+            "mean": "同意",
+            "audioStart": 69.08,
+            "audioEnd": 70.48
+          }
+        ],
+        "note": "Elle 仍以为他在铺垫求婚，语气诚恳满怀期待；completely 拉长，agree 重读。"
+      },
+      {
+        "time": 71,
+        "end": 75,
+        "en": "Well, that's why I think it's time for us…",
+        "zh": "嗯，所以我觉得我们是时候……",
+        "vocab": [
+          {
+            "word": "that's why",
+            "ipa": "/ðæts waɪ/",
+            "mean": "这就是为什么",
+            "audioStart": 71.72,
+            "audioEnd": 72.4
+          },
+          {
+            "word": "time",
+            "ipa": "/taɪm/",
+            "mean": "时候",
+            "audioStart": 72.84,
+            "audioEnd": 73.28
+          }
+        ],
+        "note": "that's why 连读 /ðætswaɪ/；it's time for us 话没说完，用停顿制造悬念——Elle 以为下一句是“结婚”。"
+      },
+      {
+        "time": 74,
+        "end": 76,
+        "en": "Elle…",
+        "zh": "Elle……",
+        "vocab": [
+          {
+            "word": "Elle",
+            "ipa": "/el/",
+            "mean": "（人名）艾丽"
+          }
+        ],
+        "note": "Warner 叫她名字，欲言又止。Elle 读 /el/，和字母 L 同音，所以自动字幕写成 L。"
+      },
+      {
+        "time": 76,
+        "end": 79,
+        "en": "Pooh Bear… Yes?",
+        "zh": "小熊维尼……什么事？",
+        "vocab": [
+          {
+            "word": "Pooh Bear",
+            "ipa": "/puː ber/",
+            "mean": "（昵称）小熊宝贝",
+            "audioStart": 76.28,
+            "audioEnd": 77.6
+          }
+        ],
+        "note": "Pooh Bear 是情侣间的昵称；Yes? 尾音上扬，满心期待。"
+      },
+      {
+        "time": 80,
+        "end": 83,
+        "en": "I think we should break up.",
+        "zh": "我觉得我们应该分手。",
+        "vocab": [
+          {
+            "word": "should",
+            "ipa": "/ʃʊd/",
+            "mean": "应该",
+            "audioStart": 80.76,
+            "audioEnd": 81.28
+          },
+          {
+            "word": "break up",
+            "ipa": "/breɪk ʌp/",
+            "mean": "分手",
+            "audioStart": 81.08,
+            "audioEnd": 82.72
+          }
+        ],
+        "note": "全片转折点。should 弱读 /ʃəd/；break up 连读 /breɪkʌp/，up 是重音并拉长。"
+      },
+      {
+        "time": 86,
+        "end": 89,
+        "en": "What?",
+        "zh": "什么？",
+        "vocab": [
+          {
+            "word": "What",
+            "ipa": "/wʌt/",
+            "mean": "什么",
+            "audioStart": 86.92,
+            "audioEnd": 88.16
+          }
+        ],
+        "note": "Elle 震惊，What 的 t 几乎不爆破，只剩一个短促的 /wʌ/。"
+      },
+      {
+        "time": 87,
+        "end": 92,
+        "en": "Well, I've been thinking about it and I think it's the right thing to do.",
+        "zh": "嗯，我一直在考虑这件事，我觉得这么做是对的。",
+        "vocab": [
+          {
+            "word": "thinking",
+            "ipa": "/ˈθɪŋkɪŋ/",
+            "mean": "考虑",
+            "audioStart": 88.52,
+            "audioEnd": 88.88
+          },
+          {
+            "word": "right thing",
+            "ipa": "/raɪt θɪŋ/",
+            "mean": "正确的事",
+            "audioStart": 89.8,
+            "audioEnd": 90.24
+          }
+        ],
+        "note": "I've been 缩成 /aɪvbɪn/；thinking about it 连读 /ˈθɪŋkɪŋəˈbaʊdɪt/，about 的 t 闪音化；right thing 的 t 不爆破。"
+      },
+      {
+        "time": 90,
+        "end": 94,
+        "en": "You're breaking up with me?",
+        "zh": "你要跟我分手？",
+        "vocab": [
+          {
+            "word": "breaking up",
+            "ipa": "/ˈbreɪkɪŋ ʌp/",
+            "mean": "分手",
+            "audioStart": 91.24,
+            "audioEnd": 91.92
+          }
+        ],
+        "note": "陈述句语序 + 上扬语调表示难以置信。breaking up with me 连成 /ˈbreɪkɪŋʌpwɪðmi/。"
+      },
+      {
+        "time": 93,
+        "end": 97,
+        "en": "I thought you were proposing.",
+        "zh": "我还以为你要求婚呢。",
+        "vocab": [
+          {
+            "word": "thought",
+            "ipa": "/θɔːt/",
+            "mean": "以为",
+            "audioStart": 94.2,
+            "audioEnd": 94.56
+          },
+          {
+            "word": "proposing",
+            "ipa": "/prəˈpoʊzɪŋ/",
+            "mean": "求婚",
+            "audioStart": 94.76,
+            "audioEnd": 96.16
+          }
+        ],
+        "note": "全场笑点。you were 弱读成 /jəwər/；proposing 重读拉长，语气委屈又难以置信。"
+      }
+    ]
+  },
+  {
     "id": "day-19",
     "day": "Day 19",
     "title": "Taking Paddington Home (布朗一家在车站遇见帕丁顿)",
