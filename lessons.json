@@ -1,5 +1,733 @@
 [
   {
+    "id": "day-21",
+    "day": "Day 21",
+    "title": "Erica Breaks Up With Mark (Erica 当场甩了傲慢的 Mark)",
+    "show": "The Social Network《社交网络》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:06",
+    "clipStart": 58,
+    "clipEnd": 124,
+    "videoId": "VlSkPA60ujQ",
+    "keywords": [
+      {
+        "word": "straightforward",
+        "ipa": "/ˌstreɪtˈfɔːrwərd/",
+        "meaning": "adj. 坦率的；直截了当的（be straightforward with sb = 对某人直说）",
+        "example": "Okay, well, I want to try and be straightforward with you and let you know that we're not anymore.",
+        "audioStart": 65.84,
+        "audioEnd": 66.64,
+        "audioKind": "word"
+      },
+      {
+        "word": "breaking up",
+        "ipa": "/ˈbreɪkɪŋ ʌp/",
+        "meaning": "phr. 分手（break up with sb）",
+        "example": "You're breaking up with me?",
+        "audioStart": 73.52,
+        "audioEnd": 74.12,
+        "audioKind": "word"
+      },
+      {
+        "word": "supposed to",
+        "ipa": "/səˈpoʊstə/",
+        "meaning": "phr. What is that supposed to mean? = 你这话什么意思？（带不满）",
+        "example": "What is that supposed to mean?",
+        "audioStart": 78.72,
+        "audioEnd": 79.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "apologize",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "meaning": "v. 道歉",
+        "example": "Okay then, wait, I apologize.",
+        "audioStart": 100.52,
+        "audioEnd": 101.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "exhausting",
+        "ipa": "/ɪɡˈzɔːstɪŋ/",
+        "meaning": "adj. 令人筋疲力尽的",
+        "example": "Because it is exhausting. Dating you is like dating a StairMaster.",
+        "audioStart": 110.08,
+        "audioEnd": 110.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "stating a fact",
+        "ipa": "/ˈsteɪtɪŋ ə fækt/",
+        "meaning": "phr. 陈述事实（常用来为冒犯的话辩解）",
+        "example": "I was stating a fact, that's all,",
+        "audioStart": 117.32,
+        "audioEnd": 118.12,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 66,
+        "tag": "同化/连读",
+        "title": "let you know",
+        "desc": "let 的 /t/ 遇到 you 的 /j/ 同化成 /tʃ/：/letʃuˈnoʊ/；前面 want to 也缩成 /ˈwɑːnə/，整句语速快但很工整。",
+        "tip": "听法提示：听到 /tʃu/ 先想到 t + you，比如 let you、get you、bet you。",
+        "audioStart": 66.61,
+        "audioEnd": 67.7
+      },
+      {
+        "time": 78,
+        "tag": "连读/吞音",
+        "title": "What is that supposed to mean",
+        "desc": "supposed to 中 /d/ 和 /t/ 合并成一个 /t/：/səˈpoʊstə/；What is that 快读成 /wʌtsðæt/，整句像 /wʌtsðætsəˈpoʊstəˈmiːn/。",
+        "tip": "听法提示：这句是吵架高频句，抓住重读的 POSED 和 MEAN 即可。",
+        "audioStart": 78.09,
+        "audioEnd": 80.02
+      },
+      {
+        "time": 82,
+        "tag": "快语速/弱读",
+        "title": "'cause you used to sleep with the door guy",
+        "desc": "Mark 一口气说完：'cause /kəz/，used to /ˈjuːstə/（不是 /juːzd tuː/），sleep with 中 p 不爆破 /sliːpwɪð/。",
+        "tip": "听法提示：used to 一律读 /ˈjuːstə/，听到 /juːstə/ 就是“过去常常”。",
+        "audioStart": 82.41,
+        "audioEnd": 85.98
+      },
+      {
+        "time": 106,
+        "tag": "吞音",
+        "title": "you don't have to study",
+        "desc": "don't 的 t 完全消失，have to 清化成 /hæftə/：/juˈdoʊnˈhæftəˈstʌdi/，几乎听不到 don't 的尾音。",
+        "tip": "听法提示：靠 /doʊn/ 这个鼻音判断否定，别等 t。",
+        "audioStart": 106.09,
+        "audioEnd": 107.3
+      },
+      {
+        "time": 111,
+        "tag": "比喻/文化",
+        "title": "dating a StairMaster",
+        "desc": "StairMaster 是健身房的爬楼机，永远在爬、永远到不了顶。Erica 用它比喻和 Mark 交往：累、没完没了。dating 闪音化 /ˈdeɪdɪŋ/，StairMaster 读 /ˈsterˌmæstər/。",
+        "tip": "听法提示：品牌名常作比喻，重音落在 STAIR 上。",
+        "audioStart": 110.97,
+        "audioEnd": 112.34
+      },
+      {
+        "time": 122,
+        "tag": "缩写/口语",
+        "title": "'Cause you go to BU",
+        "desc": "BU = Boston University，按字母读 /ˌbiːˈjuː/。Mark 暗示她学校不如哈佛，这是全场最伤人的一句；'Cause 弱读 /kəz/。",
+        "tip": "听法提示：美国学校常用字母缩写（BU、MIT、NYU），听到两三个字母连读要想到校名。",
+        "audioStart": 122.13,
+        "audioEnd": 124
+      }
+    ],
+    "transcript": [
+      {
+        "time": 58,
+        "end": 61,
+        "en": "You would do that for me?",
+        "zh": "你会为我这么做？",
+        "vocab": [
+          {
+            "word": "would",
+            "ipa": "/wʊd/",
+            "mean": "会（虚拟/意愿）",
+            "audioStart": 58.52,
+            "audioEnd": 58.92
+          }
+        ],
+        "note": "Erica 语带讽刺。You would 连读 /juːwʊd/，would 的 d 几乎不爆破；重音落在 me 上，语调上扬，带着“你还真看得起自己”的味道。"
+      },
+      {
+        "time": 60,
+        "end": 63,
+        "en": "We're dating.",
+        "zh": "我们在交往啊。",
+        "vocab": [
+          {
+            "word": "dating",
+            "ipa": "/ˈdeɪtɪŋ/",
+            "mean": "约会；交往",
+            "audioStart": 61.52,
+            "audioEnd": 62.92
+          }
+        ],
+        "note": "Mark 理所当然的口气。We're 缩读成 /wɪr/，dating 的 t 闪音化，像 /ˈdeɪdɪŋ/。"
+      },
+      {
+        "time": 63,
+        "end": 69,
+        "en": "Okay, well, I want to try and be straightforward with you and let you know that we're not anymore.",
+        "zh": "好吧，那我想跟你直说，让你知道——我们已经不是了。",
+        "vocab": [
+          {
+            "word": "straightforward",
+            "ipa": "/ˌstreɪtˈfɔːrwərd/",
+            "mean": "坦率的；直截了当的",
+            "audioStart": 65.84,
+            "audioEnd": 66.64
+          },
+          {
+            "word": "anymore",
+            "ipa": "/ˌeniˈmɔːr/",
+            "mean": "不再",
+            "audioStart": 67.88,
+            "audioEnd": 68.8
+          }
+        ],
+        "note": "Erica 故意模仿 Mark 刚才的句式反击。want to 读成 /ˈwɑːnə/；try and be = try to be，口语常用；let you know 连读 /letʃuˈnoʊ/，t 和 y 同化成 /tʃ/。"
+      },
+      {
+        "time": 68,
+        "end": 71,
+        "en": "What do you mean we're not dating anymore?",
+        "zh": "什么叫我们不再交往了？",
+        "vocab": [
+          {
+            "word": "mean",
+            "ipa": "/miːn/",
+            "mean": "意思是",
+            "audioStart": 68.88,
+            "audioEnd": 69.6
+          }
+        ],
+        "note": "What do you 快读成 /ˈwʌdəjə/，几乎吞成一团；重音在 not 和 anymore 上，表示震惊。"
+      },
+      {
+        "time": 70,
+        "end": 73,
+        "en": "I'm sorry, is this a joke?",
+        "zh": "不好意思，这是开玩笑吗？",
+        "vocab": [
+          {
+            "word": "joke",
+            "ipa": "/dʒoʊk/",
+            "mean": "玩笑",
+            "audioStart": 71.6,
+            "audioEnd": 72.4
+          }
+        ],
+        "note": "is this a 连读 /ɪzðɪsə/，this 的 s 和 a 粘在一起；joke 的 k 收得很轻。"
+      },
+      {
+        "time": 72,
+        "end": 74,
+        "en": "No, it's not.",
+        "zh": "不是。",
+        "vocab": [],
+        "note": "it's not 中 t 不完全爆破：/ɪtsˈnɑːt/，尾音 t 只做口型。语气冷静坚决。"
+      },
+      {
+        "time": 73,
+        "end": 75,
+        "en": "You're breaking up with me?",
+        "zh": "你在跟我分手？",
+        "vocab": [
+          {
+            "word": "breaking up",
+            "ipa": "/ˈbreɪkɪŋ ʌp/",
+            "mean": "分手",
+            "audioStart": 73.52,
+            "audioEnd": 74.12
+          }
+        ],
+        "note": "breaking up with 连成 /ˈbreɪkɪŋʌpwɪð/，-ing 的 g 与 up 相连；升调疑问，表示难以置信。"
+      },
+      {
+        "time": 74,
+        "end": 78,
+        "en": "You are going to introduce me to people I wouldn't normally have the chance to meet?",
+        "zh": "你要把我介绍给我平时没机会认识的人？",
+        "vocab": [
+          {
+            "word": "introduce",
+            "ipa": "/ˌɪntrəˈduːs/",
+            "mean": "介绍",
+            "audioStart": 74.64,
+            "audioEnd": 75.36
+          },
+          {
+            "word": "normally",
+            "ipa": "/ˈnɔːrməli/",
+            "mean": "通常",
+            "audioStart": 76.16,
+            "audioEnd": 76.72
+          },
+          {
+            "word": "chance",
+            "ipa": "/tʃæns/",
+            "mean": "机会",
+            "audioStart": 76.84,
+            "audioEnd": 77.32
+          }
+        ],
+        "note": "Erica 一字一句复述 Mark 的话，强调他的傲慢。going to 没缩成 gonna，是故意放慢；wouldn't 的 t 吞音 /ˈwʊdn/。"
+      },
+      {
+        "time": 77,
+        "end": 80,
+        "en": "What the— What is that supposed to mean?",
+        "zh": "什么——你这话什么意思？",
+        "vocab": [
+          {
+            "word": "supposed",
+            "ipa": "/səˈpoʊzd/",
+            "mean": "应该；被认为",
+            "audioStart": 78.72,
+            "audioEnd": 79.2
+          }
+        ],
+        "note": "What the… 是脏话被咽回去。supposed to 中 d 和 t 合并，读成 /səˈpoʊstə/；What is that 快读 /wʌtsðæt/。"
+      },
+      {
+        "time": 79,
+        "end": 81,
+        "en": "Settle down.",
+        "zh": "冷静点。",
+        "vocab": [
+          {
+            "word": "settle",
+            "ipa": "/ˈsetl/",
+            "mean": "平静下来",
+            "audioStart": 79.6,
+            "audioEnd": 80.04
+          }
+        ],
+        "note": "settle 的 t 闪音化，像 /ˈsedl/；down 重读。"
+      },
+      {
+        "time": 79,
+        "end": 82,
+        "en": "What is it supposed to mean?",
+        "zh": "那是什么意思？",
+        "vocab": [
+          {
+            "word": "supposed",
+            "ipa": "/səˈpoʊzd/",
+            "mean": "应该；被认为",
+            "audioStart": 78.72,
+            "audioEnd": 79.2
+          }
+        ],
+        "note": "Mark 抢话反问，语速极快：What is it 连成 /wʌdɪzɪt/。"
+      },
+      {
+        "time": 81,
+        "end": 86,
+        "en": "Erica, the reason we're able to sit here and drink right now is 'cause you used to sleep with the door guy.",
+        "zh": "Erica，我们现在能坐在这儿喝酒，是因为你以前跟门卫睡过。",
+        "vocab": [
+          {
+            "word": "reason",
+            "ipa": "/ˈriːzn/",
+            "mean": "原因",
+            "audioStart": 81.24,
+            "audioEnd": 81.6
+          },
+          {
+            "word": "drink",
+            "ipa": "/drɪŋk/",
+            "mean": "喝酒",
+            "audioStart": 82.08,
+            "audioEnd": 82.52
+          },
+          {
+            "word": "sleep",
+            "ipa": "/sliːp/",
+            "mean": "睡（委婉指发生关系）",
+            "audioStart": 83.08,
+            "audioEnd": 83.48
+          }
+        ],
+        "note": "极快的一长句。'cause 是 because 的缩读 /kəz/；used to 读 /ˈjuːstə/；sit here and 连读 /sɪdhɪrən/。自动字幕把 Erica 听成 ER、you 听成 he，这里按原片更正。"
+      },
+      {
+        "time": 85,
+        "end": 88,
+        "en": "The door guy? His name is Bobby.",
+        "zh": "门卫？他叫 Bobby。",
+        "vocab": [
+          {
+            "word": "name",
+            "ipa": "/neɪm/",
+            "mean": "名字",
+            "audioStart": 86.72,
+            "audioEnd": 87.12
+          }
+        ],
+        "note": "Erica 被冒犯，强调人家有名字。His name is 连读 /hɪzneɪmɪz/，h 弱化。"
+      },
+      {
+        "time": 87,
+        "end": 90,
+        "en": "I have not slept with the door guy.",
+        "zh": "我没跟门卫睡过。",
+        "vocab": [
+          {
+            "word": "slept",
+            "ipa": "/slept/",
+            "mean": "睡（sleep 的过去分词）",
+            "audioStart": 88.08,
+            "audioEnd": 88.76
+          }
+        ],
+        "note": "I have not 不缩写，加重否定；slept with 中 t 不爆破 /slepwɪð/。"
+      },
+      {
+        "time": 89,
+        "end": 94,
+        "en": "The door guy is a friend of mine, and he's a perfectly good class of people.",
+        "zh": "那个门卫是我的朋友，而且他是个完全正派的人。",
+        "vocab": [
+          {
+            "word": "friend",
+            "ipa": "/frend/",
+            "mean": "朋友",
+            "audioStart": 89.92,
+            "audioEnd": 90.36
+          },
+          {
+            "word": "perfectly",
+            "ipa": "/ˈpɜːrfɪktli/",
+            "mean": "完全地",
+            "audioStart": 91.32,
+            "audioEnd": 91.92
+          },
+          {
+            "word": "class",
+            "ipa": "/klæs/",
+            "mean": "阶层；类别",
+            "audioStart": 91.96,
+            "audioEnd": 92.48
+          }
+        ],
+        "note": "friend of mine 连读 /frendəvmaɪn/，of 弱读 /əv/；perfectly 中间的 kt 几乎合并 /ˈpɜːrfɪkli/。a good class of people 本身是讽刺 Mark 的势利。"
+      },
+      {
+        "time": 93,
+        "end": 97,
+        "en": "And what part of Long Island are you from?",
+        "zh": "那你是长岛哪一块的？",
+        "vocab": [
+          {
+            "word": "Island",
+            "ipa": "/ˈaɪlənd/",
+            "mean": "岛",
+            "audioStart": 94.68,
+            "audioEnd": 95.16
+          }
+        ],
+        "note": "Mark 嘲讽式提问。part of 连读 /pɑːrdəv/，t 闪音化；Island 的 s 不发音；are you 弱读 /ərjə/。"
+      },
+      {
+        "time": 95,
+        "end": 97,
+        "en": "Wimbledon.",
+        "zh": "温布尔登。",
+        "vocab": [],
+        "note": "Erica 冷冷回答：她是英国人，根本不来自长岛。Wimbledon 读 /ˈwɪmbldən/，中间 e 不发音。"
+      },
+      {
+        "time": 96,
+        "end": 99,
+        "en": "Wait. I'm going back to my dorm.",
+        "zh": "等等。我要回宿舍了。",
+        "vocab": [
+          {
+            "word": "going",
+            "ipa": "/ˈɡoʊɪŋ/",
+            "mean": "去",
+            "audioStart": 97.36,
+            "audioEnd": 97.76
+          }
+        ],
+        "note": "Wait 的 t 只做口型；going back 中 g 被吞 /ˈɡoʊɪmbæk/（n 同化成 m）。字幕把 dorm 听成 door，这里按原片更正。"
+      },
+      {
+        "time": 98,
+        "end": 100,
+        "en": "Wait, wait, is this real?",
+        "zh": "等等等等，你是认真的？",
+        "vocab": [
+          {
+            "word": "real",
+            "ipa": "/riːl/",
+            "mean": "真的",
+            "audioStart": 99.0,
+            "audioEnd": 99.68
+          }
+        ],
+        "note": "is this real 连读 /ɪzðɪsˈriːl/；real 重读拖长，表示慌了。"
+      },
+      {
+        "time": 99,
+        "end": 101,
+        "en": "Yes.",
+        "zh": "是。",
+        "vocab": [],
+        "note": "短促干脆，降调收尾。"
+      },
+      {
+        "time": 99,
+        "end": 102,
+        "en": "Okay then, wait, I apologize.",
+        "zh": "好吧，那等等，我道歉。",
+        "vocab": [
+          {
+            "word": "apologize",
+            "ipa": "/əˈpɑːlədʒaɪz/",
+            "mean": "道歉",
+            "audioStart": 100.52,
+            "audioEnd": 101.32
+          }
+        ],
+        "note": "Okay then 连成 /oʊˈkeɪðen/；apologize 重音在第二音节 /əˈpɑː/。"
+      },
+      {
+        "time": 101,
+        "end": 103,
+        "en": "Okay. I have to go study.",
+        "zh": "好的。我得去学习了。",
+        "vocab": [
+          {
+            "word": "study",
+            "ipa": "/ˈstʌdi/",
+            "mean": "学习",
+            "audioStart": 101.84,
+            "audioEnd": 102.96
+          }
+        ],
+        "note": "have to 读成 /ˈhæftə/，v 清化成 f；go study 连读，Erica 想抽身。"
+      },
+      {
+        "time": 102,
+        "end": 105,
+        "en": "Yes. I'm sorry. I mean it.",
+        "zh": "是的。对不起。我是认真的。",
+        "vocab": [
+          {
+            "word": "mean",
+            "ipa": "/miːn/",
+            "mean": "是认真的（mean it）",
+            "audioStart": 104.2,
+            "audioEnd": 104.6
+          }
+        ],
+        "note": "I mean it 连读 /aɪˈmiːnɪt/，n 连到 it 上，t 不爆破。"
+      },
+      {
+        "time": 104,
+        "end": 107,
+        "en": "I appreciate that, but I have to go.",
+        "zh": "我很感激，但我得走了。",
+        "vocab": [
+          {
+            "word": "appreciate",
+            "ipa": "/əˈpriːʃieɪt/",
+            "mean": "感激",
+            "audioStart": 104.76,
+            "audioEnd": 105.44
+          }
+        ],
+        "note": "appreciate that 中 t 不完全爆破 /əˈpriːʃieɪðæt/；but I 闪音 /bʌdaɪ/。"
+      },
+      {
+        "time": 106,
+        "end": 109,
+        "en": "Come on, you don't have to study. You don't have to study. Let's just talk.",
+        "zh": "别这样，你不用去学习。你不用去学。我们就聊聊嘛。",
+        "vocab": [
+          {
+            "word": "study",
+            "ipa": "/ˈstʌdi/",
+            "mean": "学习",
+            "audioStart": 106.68,
+            "audioEnd": 107.08
+          },
+          {
+            "word": "talk",
+            "ipa": "/tɔːk/",
+            "mean": "聊天",
+            "audioStart": 107.92,
+            "audioEnd": 108.52
+          }
+        ],
+        "note": "Come on 连读 /kəˈmɑːn/；don't have to 吞成 /doʊnˈhæftə/，t 完全消失；Let's just 中 s 和 j 粘连 /letsdʒəs/。"
+      },
+      {
+        "time": 108,
+        "end": 110,
+        "en": "I can't.",
+        "zh": "我不能。",
+        "vocab": [],
+        "note": "can't 的 t 几乎不发，美音靠元音 /æ/ 和语气区分 can / can't。"
+      },
+      {
+        "time": 109,
+        "end": 110,
+        "en": "Why?",
+        "zh": "为什么？",
+        "vocab": [],
+        "note": "短促升调。"
+      },
+      {
+        "time": 109,
+        "end": 112,
+        "en": "Because it is exhausting. Dating you is like dating a StairMaster.",
+        "zh": "因为这太累人了。跟你交往就像在跟一台爬楼机交往。",
+        "vocab": [
+          {
+            "word": "exhausting",
+            "ipa": "/ɪɡˈzɔːstɪŋ/",
+            "mean": "令人筋疲力尽的",
+            "audioStart": 110.08,
+            "audioEnd": 110.8
+          },
+          {
+            "word": "dating",
+            "ipa": "/ˈdeɪtɪŋ/",
+            "mean": "约会；交往",
+            "audioStart": 110.6,
+            "audioEnd": 111.08
+          }
+        ],
+        "note": "全场名句。exhausting 的 x 读 /ɡz/；dating 两次重复都闪音化 /ˈdeɪdɪŋ/。StairMaster 是一种健身爬楼机，比喻和 Mark 相处没完没了、累得要命。"
+      },
+      {
+        "time": 112,
+        "end": 116,
+        "en": "All I meant is that you're not likely to... currently—",
+        "zh": "我的意思只是，你不太可能……目前——",
+        "vocab": [
+          {
+            "word": "meant",
+            "ipa": "/ment/",
+            "mean": "意思是（mean 的过去式）",
+            "audioStart": 112.52,
+            "audioEnd": 112.88
+          },
+          {
+            "word": "likely",
+            "ipa": "/ˈlaɪkli/",
+            "mean": "可能的",
+            "audioStart": 113.12,
+            "audioEnd": 113.56
+          }
+        ],
+        "note": "All I meant 连读 /ɔːlaɪˈment/；Mark 急着解释，句子没说完就被剪断。"
+      },
+      {
+        "time": 114,
+        "end": 119,
+        "en": "I wasn't making a comment on your parents. I was just saying that you go to BU. I was stating a fact, that's all,",
+        "zh": "我不是在评论你父母。我只是说你在读 BU（波士顿大学）。我只是陈述事实，就这样，",
+        "vocab": [
+          {
+            "word": "comment",
+            "ipa": "/ˈkɑːment/",
+            "mean": "评论",
+            "audioStart": 115.36,
+            "audioEnd": 115.76
+          },
+          {
+            "word": "parents",
+            "ipa": "/ˈperənts/",
+            "mean": "父母",
+            "audioStart": 115.8,
+            "audioEnd": 116.28
+          },
+          {
+            "word": "fact",
+            "ipa": "/fækt/",
+            "mean": "事实",
+            "audioStart": 117.68,
+            "audioEnd": 118.12
+          }
+        ],
+        "note": "Mark 越解释越伤人：暗示 BU 不如哈佛。wasn't 吞 t /ˈwʌzn/；stating a 连读 /ˈsteɪdɪŋə/；fact 的 t 不爆破。字幕把 BU 听成 be，这里按原片更正。"
+      },
+      {
+        "time": 118,
+        "end": 121,
+        "en": "and if it seemed rude, then of course I apologize.",
+        "zh": "如果听起来没礼貌，那我当然道歉。",
+        "vocab": [
+          {
+            "word": "seemed",
+            "ipa": "/siːmd/",
+            "mean": "看起来",
+            "audioStart": 118.4,
+            "audioEnd": 118.84
+          },
+          {
+            "word": "apologize",
+            "ipa": "/əˈpɑːlədʒaɪz/",
+            "mean": "道歉",
+            "audioStart": 119.28,
+            "audioEnd": 120.04
+          }
+        ],
+        "note": "if it 连读 /ɪfɪt/；of course 弱读 /əvˈkɔːrs/。字幕把 rude 听成 Rudd，这里按原片更正。"
+      },
+      {
+        "time": 119,
+        "end": 122,
+        "en": "—to go study. You don't have to study.",
+        "zh": "——去学习了。你不用去学习。",
+        "vocab": [
+          {
+            "word": "study",
+            "ipa": "/ˈstʌdi/",
+            "mean": "学习",
+            "audioStart": 120.08,
+            "audioEnd": 120.56
+          }
+        ],
+        "note": "剪辑处 Erica 的话被截断，Mark 又一次重复“你不用学习”。don't have to 依旧吞成 /doʊnˈhæftə/。"
+      },
+      {
+        "time": 121,
+        "end": 123,
+        "en": "Why do you keep saying I don't have to study?",
+        "zh": "你为什么一直说我不用学习？",
+        "vocab": [
+          {
+            "word": "keep",
+            "ipa": "/kiːp/",
+            "mean": "一直；不断",
+            "audioStart": 121.44,
+            "audioEnd": 121.76
+          },
+          {
+            "word": "saying",
+            "ipa": "/ˈseɪɪŋ/",
+            "mean": "说",
+            "audioStart": 121.56,
+            "audioEnd": 121.96
+          }
+        ],
+        "note": "keep saying 中 p 不爆破 /kiːˈseɪɪŋ/；Why do you 快读 /waɪdəjə/。"
+      },
+      {
+        "time": 122,
+        "end": 123,
+        "en": "'Cause you go to BU.",
+        "zh": "因为你读的是 BU 啊。",
+        "vocab": [
+          {
+            "word": "go",
+            "ipa": "/ɡoʊ/",
+            "mean": "上（学）",
+            "audioStart": 122.6,
+            "audioEnd": 122.88
+          }
+        ],
+        "note": "'Cause 读 /kəz/；BU 读字母 /ˌbiːˈjuː/。这句是压垮骆驼的最后一根稻草。"
+      }
+    ]
+  },
+  {
     "id": "day-20",
     "day": "Day 20",
     "title": "Warner Breaks Up With Elle (Elle 以为会被求婚，却被分手)",
