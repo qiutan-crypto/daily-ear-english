@@ -1,5 +1,384 @@
 [
   {
+    "id": "day-22",
+    "day": "Day 22",
+    "title": "Mike Interviews Harvey (迈克反客为主面试哈维)",
+    "show": "Suits《金装律师》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:00",
+    "clipStart": 0,
+    "clipEnd": 60,
+    "videoId": "OaLjBoi76MQ",
+    "keywords": [
+      {
+        "word": "another way around it",
+        "ipa": "/əˈnʌðər weɪ əˈraʊnd ɪt/",
+        "meaning": "绕开它的别的办法 / 其他变通方式",
+        "example": "Well, I don't see another way around it.",
+        "audioStart": 10.9,
+        "audioEnd": 11.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "hang out with",
+        "ipa": "/hæŋ aʊt wɪð/",
+        "meaning": "和……待在一起 / 混在一起",
+        "example": "You're getting a guy who doesn't like to hang out with people that aren't that bright.",
+        "audioStart": 16.0,
+        "audioEnd": 16.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "how the other half lives",
+        "ipa": "/haʊ ði ˈʌðər hæf lɪvz/",
+        "meaning": "“另一半人（普通人/富人）是怎么过日子的”（经典固定习语）",
+        "example": "You know, just to see how the other half lives.",
+        "audioStart": 19.6,
+        "audioEnd": 20.5,
+        "audioKind": "word"
+      },
+      {
+        "word": "high pressure, long hours",
+        "ipa": "/haɪ ˈpreʃər lɔːŋ ˈaʊərz/",
+        "meaning": "高压、长时间加班（职场高频词组）",
+        "example": "This isn't elementary school. This is high pressure, long hours.",
+        "audioStart": 25.1,
+        "audioEnd": 26.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "this old thing",
+        "ipa": "/ðɪs oʊld θɪŋ/",
+        "meaning": "“就这老玩意儿啊？”（口语中假装轻描淡写或调侃）",
+        "example": "Well, I see you've got a Barbri Legal Handbook there. — Oh, this old thing?",
+        "audioStart": 32.1,
+        "audioEnd": 32.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "keep going with",
+        "ipa": "/kiːp ˈɡoʊɪŋ wɪð/",
+        "meaning": "把……继续下去 / 接着演下去",
+        "example": "You really wanna keep going with this? — No, I won't know a thing.",
+        "audioStart": 36.9,
+        "audioEnd": 37.9,
+        "audioKind": "word"
+      },
+      {
+        "word": "for old times' sake",
+        "ipa": "/fər oʊld taɪmz seɪk/",
+        "meaning": "看在往日情分上 / 为了重温旧时光",
+        "example": "You wanna go see him, for old times' sake?",
+        "audioStart": 48.5,
+        "audioEnd": 49.8,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 0,
+        "tag": "闪音连读 + 句尾停顿",
+        "title": "I'll tell you what I'm doing here ... you don't have a job yet",
+        "desc": "what I'm doing 连读成 /ˈwʌɾəm ˈduːɪŋ/，t 发生闪音浊化，I'm 弱读成 /əm/；后半句 but 之后故意拉长停顿制造悬念。",
+        "tip": "听到 /ˈwʌɾəm/ 时直接映射为 what I'm，把 tell you what I'm doing 当作一个完整语块抓。",
+        "audioStart": 0.4,
+        "audioEnd": 7.5
+      },
+      {
+        "time": 10,
+        "tag": "极速连读 + 缩读连击",
+        "title": "I don't see another way around it. Otherwise, how am I gonna know what I'm getting?",
+        "desc": "how am I gonna 连成 /ˈhaʊmaɪ ˈɡʌnə/，am 几乎完全吞进 how 与 I 之间；紧接着 what I'm 再次弱读成 /ˈwʌɾəm/。",
+        "tip": "美剧快语速疑问句里 how am I 极常缩成 /ˈhaʊmaɪ/，结合后文的 gonna 就能稳稳识别。",
+        "audioStart": 10.2,
+        "audioEnd": 13.3
+      },
+      {
+        "time": 13,
+        "tag": "同化 + 连续 that 的强弱对比",
+        "title": "what you're getting ... people that aren't that bright",
+        "desc": "what you're 发生腭化同化读成 /ˈwʌtʃər/；后半句连用两个 that：第一个作关系代词弱读成 /ðət/，第二个表程度“那么”重读为 /ðæt/。",
+        "tip": "区分两个 that 的关键在重音——轻飘飘划过的是引导从句，重重落音的是“那么（聪明）”。",
+        "audioStart": 13.4,
+        "audioEnd": 18.4
+      },
+      {
+        "time": 21,
+        "tag": "口语缩读 + 鼻音爆破",
+        "title": "let me tell you something. This isn't elementary school",
+        "desc": "let me 弱读成 /ˈlemi/；This isn't elementary 中 isn't 尾音 /t/ 省略，直接滑入元音开头的 elementary，听感极像 is an elementary。",
+        "tip": "遇到 isn't + 元音时不要等 /t/ 爆破，靠 /zən/ 的鼻音节奏和上下文否定语气来锁定否定含义。",
+        "audioStart": 20.5,
+        "audioEnd": 25.0
+      },
+      {
+        "time": 31,
+        "tag": "吞音 + 地道装傻套话",
+        "title": "Oh, this old thing? — Go ahead. Open it.",
+        "desc": "this old thing 中 old 尾音 /d/ 遇到 /θ/ 彻底失爆吞掉，听起来很像 this whole thing；Go ahead 连读成 /ˌɡoʊwəˈhed/。",
+        "tip": "Oh, this old thing? 是英语里经典的“明知故问、故作谦虚”句式，整句打包记下来最省力。",
+        "audioStart": 31.8,
+        "audioEnd": 34.4
+      },
+      {
+        "time": 39,
+        "tag": "同化 + 口语省略",
+        "title": "did you at least bring a briefcase full of weed? — No, but I know a guy. Coffee cart.",
+        "desc": "did you 同化为 /ˈdɪdʒə/，at least 的 /t/ 不完全爆破；full of 弱读成 /ˈfʊlə/，连着 weed 容易被误听成 for a week；最后 Harvey 只丢出两个词 Coffee cart（咖啡推车）。",
+        "tip": "full of 在自然语流里几乎总是 /ˈfʊlə/，而 I know a guy 是美剧超高频台词，意为“我认识门路/有人脉”。",
+        "audioStart": 39.2,
+        "audioEnd": 44.2
+      },
+      {
+        "time": 47,
+        "tag": "h 击穿 + 相同辅音合并",
+        "title": "wanna go see him, for old times' sake? — There'll be plenty of time",
+        "desc": "see him 的 /h/ 被击穿连成 /ˈsiːɪm/；times' sake 中 /z/ 与 /s/ 相邻合并，只拉长一个嘶音；There'll 缩读成极短的 /ðɛrl/。",
+        "tip": "动词 + him/her/them 时默认把 h 当透明空气，for old times' sake 作为固定习语整体听辨。",
+        "audioStart": 47.0,
+        "audioEnd": 53.5
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 7.5,
+        "en": "Well, I'll tell you what I'm doing here. You may be moving to Seattle, but... you don't have a job yet.",
+        "zh": "好吧，我来告诉你我为什么在这儿。你可能是要搬去西雅图了，但……你还没拿到工作呢。",
+        "vocab": [
+          {
+            "word": "what I'm doing here",
+            "ipa": "/ˈwʌt aɪm ˈduːɪŋ hɪər/",
+            "mean": "我来这儿的目的/原因",
+            "audioStart": 1.1,
+            "audioEnd": 2.1
+          },
+          {
+            "word": "move to",
+            "ipa": "/muːv tuː/",
+            "mean": "搬到……（某地）",
+            "audioStart": 3.0,
+            "audioEnd": 3.8
+          }
+        ],
+        "note": "这是全剧大结局的经典首尾呼应：第一季第一集是 Harvey 面试 Mike，如今角色互换，Mike 成了西雅图的老板反过来面试 Harvey。"
+      },
+      {
+        "time": 7.5,
+        "end": 13.3,
+        "en": "I get it. You wanna interview me? — Well, I don't see another way around it. Otherwise, how am I gonna know what I'm getting?",
+        "zh": "我懂了。你想面试我？——嗯，我看也没别的办法。不然我怎么知道我招进来的是个什么样的人？",
+        "vocab": [
+          {
+            "word": "interview",
+            "ipa": "/ˈɪntərvjuː/",
+            "mean": "面试",
+            "audioStart": 9.2,
+            "audioEnd": 9.8
+          },
+          {
+            "word": "another way around it",
+            "ipa": "/əˈnʌðər weɪ əˈraʊnd ɪt/",
+            "mean": "绕开它的别的办法",
+            "audioStart": 10.9,
+            "audioEnd": 11.8
+          },
+          {
+            "word": "otherwise",
+            "ipa": "/ˈʌðərwaɪz/",
+            "mean": "否则；要不然",
+            "audioStart": 11.8,
+            "audioEnd": 12.3
+          }
+        ],
+        "note": "how am I gonna know what I'm getting? 节奏紧凑，what I'm getting 在招聘语境中指“我招到的这位候选人到底几斤几两”。"
+      },
+      {
+        "time": 13.3,
+        "end": 20.5,
+        "en": "You wanna know what you're getting? You're getting a guy who doesn't like to hang out with people that aren't that bright. You know, just to see how the other half lives.",
+        "zh": "你想知道你招进来的是谁？你招的是个不喜欢跟不太聪明的人混在一起的家伙。你懂的，只是偶尔看看普通人是怎么过日子的。",
+        "vocab": [
+          {
+            "word": "hang out with",
+            "ipa": "/hæŋ aʊt wɪð/",
+            "mean": "和……待在一起/混在一起",
+            "audioStart": 16.0,
+            "audioEnd": 16.8
+          },
+          {
+            "word": "bright",
+            "ipa": "/braɪt/",
+            "mean": "聪明的；机灵的",
+            "audioStart": 17.7,
+            "audioEnd": 18.3
+          },
+          {
+            "word": "how the other half lives",
+            "ipa": "/haʊ ði ˈʌðər hæf lɪvz/",
+            "mean": "另一半人（不同阶层/普通人）是怎么生活的",
+            "audioStart": 19.6,
+            "audioEnd": 20.5
+          }
+        ],
+        "note": "这里 Harvey 直接借用了当年第一集 Mike 面试时说过的自负台词，一字不差地甩回给 Mike，满屏默契与调侃。"
+      },
+      {
+        "time": 20.5,
+        "end": 28.5,
+        "en": "All right. Well, let me tell you something. This isn't elementary school. This is high pressure, long hours. I need a grown goddamn man.",
+        "zh": "行吧。那我得跟你说清楚。这儿可不是小学过家家。这里高压、长时间加班。我需要的是个成熟的大男人。",
+        "vocab": [
+          {
+            "word": "elementary school",
+            "ipa": "/ˌeləˈmentri skuːl/",
+            "mean": "小学（美式用法）",
+            "audioStart": 23.6,
+            "audioEnd": 24.8
+          },
+          {
+            "word": "high pressure",
+            "ipa": "/haɪ ˈpreʃər/",
+            "mean": "高压力的",
+            "audioStart": 25.1,
+            "audioEnd": 25.9
+          },
+          {
+            "word": "long hours",
+            "ipa": "/lɔːŋ ˈaʊərz/",
+            "mean": "长时间工作/加班",
+            "audioStart": 26.0,
+            "audioEnd": 26.8
+          }
+        ],
+        "note": "Mike 立刻接梗，复刻当年 Harvey 教训自己的经典台词，用 This isn't elementary school 来强调律所的残酷节奏。"
+      },
+      {
+        "time": 28.5,
+        "end": 35.8,
+        "en": "Well, I see you've got a Barbri Legal Handbook there. — Oh, this old thing? — Go ahead. Open it. Any page. Ask me anything.",
+        "zh": "嗯，我看到你那儿有本巴布里法律手册。——哦，就这老玩意儿啊？——来吧，翻开它。随便哪一页，随便考我。",
+        "vocab": [
+          {
+            "word": "legal handbook",
+            "ipa": "/ˈliːɡəl ˈhændbʊk/",
+            "mean": "法律手册",
+            "audioStart": 30.5,
+            "audioEnd": 31.6
+          },
+          {
+            "word": "this old thing",
+            "ipa": "/ðɪs oʊld θɪŋ/",
+            "mean": "就这老玩意儿啊（故作轻描淡写）",
+            "audioStart": 32.1,
+            "audioEnd": 32.8
+          },
+          {
+            "word": "go ahead",
+            "ipa": "/ɡoʊ əˈhed/",
+            "mean": "请便；开始吧；来吧",
+            "audioStart": 32.8,
+            "audioEnd": 33.4
+          }
+        ],
+        "note": "Barbri 是美国最著名的律考（Bar Exam）培训机构；当年过目不忘的 Mike 靠随手背法条镇住全场，现在 Harvey 居然也在演这一出。"
+      },
+      {
+        "time": 35.8,
+        "end": 39.2,
+        "en": "You really wanna keep going with this? — No, I won't know a thing.",
+        "zh": "你真打算接着演下去吗？——算了，我一题也答不上来。",
+        "vocab": [
+          {
+            "word": "keep going with",
+            "ipa": "/kiːp ˈɡoʊɪŋ wɪð/",
+            "mean": "把……继续下去",
+            "audioStart": 36.9,
+            "audioEnd": 37.9
+          },
+          {
+            "word": "not know a thing",
+            "ipa": "/nɑːt noʊ ə θɪŋ/",
+            "mean": "一窍不通；什么都不知道",
+            "audioStart": 38.2,
+            "audioEnd": 39.1
+          }
+        ],
+        "note": "Harvey 瞬间破功坦白 I won't know a thing（我啥都背不出来），因为只有 Mike 有照相式记忆，笑点十足。"
+      },
+      {
+        "time": 39.2,
+        "end": 46.5,
+        "en": "Well, did you at least bring a briefcase full of weed? — No, but I know a guy. Coffee cart. — You got it. You're hired.",
+        "zh": "那你至少带了一公文包大麻来吗？——没带，不过我认识门路。咖啡推车那儿。——行，就这么定了。你被录用了。",
+        "vocab": [
+          {
+            "word": "at least",
+            "ipa": "/æt liːst/",
+            "mean": "至少",
+            "audioStart": 39.8,
+            "audioEnd": 40.3
+          },
+          {
+            "word": "briefcase",
+            "ipa": "/ˈbriːfkeɪs/",
+            "mean": "公文包",
+            "audioStart": 40.5,
+            "audioEnd": 41.2
+          },
+          {
+            "word": "I know a guy",
+            "ipa": "/aɪ noʊ ə ɡaɪ/",
+            "mean": "我认识人/我有门路",
+            "audioStart": 42.3,
+            "audioEnd": 43.2
+          }
+        ],
+        "note": "全剧最经典的彩蛋：第一集 Mike 误闯面试现场时拎的就是一箱大麻，如今两人用一句 You're hired 完成九季闭环。"
+      },
+      {
+        "time": 47.0,
+        "end": 53.5,
+        "en": "You wanna go see him, for old times' sake? — There'll be plenty of time for that in Seattle.",
+        "zh": "要不要去看他一眼，就当重温旧时光？——到了西雅图，有的是时间做这事。",
+        "vocab": [
+          {
+            "word": "for old times' sake",
+            "ipa": "/fər oʊld taɪmz seɪk/",
+            "mean": "看在往日情分上；为了重温旧时光",
+            "audioStart": 48.5,
+            "audioEnd": 49.8
+          },
+          {
+            "word": "plenty of time",
+            "ipa": "/ˈplenti əv taɪm/",
+            "mean": "充裕的时间；有的是时间",
+            "audioStart": 50.8,
+            "audioEnd": 51.8
+          }
+        ],
+        "note": "对话从搞笑面试自然过渡到温情告别：for old times' sake 是英语里非常地道的怀旧表达。"
+      },
+      {
+        "time": 53.5,
+        "end": 60.0,
+        "en": "Well... I'll see you there, Harvey.",
+        "zh": "那……西雅图见了，哈维。",
+        "vocab": [
+          {
+            "word": "see you there",
+            "ipa": "/siː juː ðer/",
+            "mean": "到那儿见",
+            "audioStart": 56.5,
+            "audioEnd": 57.6
+          }
+        ],
+        "note": "极简的收尾台词配上停顿和笑意，为这对黄金搭档的纽约篇章画上圆满句号。"
+      }
+    ]
+  },
+  {
     "id": "day-21",
     "day": "Day 21",
     "title": "Erica Breaks Up With Mark (Erica 当场甩了傲慢的 Mark)",
