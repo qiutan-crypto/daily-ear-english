@@ -1,5 +1,387 @@
 [
   {
+    "id": "day-23",
+    "day": "Day 23",
+    "title": "Buddy Meets His Dad (巴迪第一次见到亲爸)",
+    "show": "Elf《圣诞精灵》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:07",
+    "clipStart": 54,
+    "clipEnd": 121,
+    "videoId": "WeYA5OKAFPQ",
+    "keywords": [
+      {
+        "word": "get it over with",
+        "ipa": "/ˈɡet ɪt ˈoʊvər wɪð/",
+        "meaning": "（把讨厌或不想做的事）赶紧做完、了结",
+        "example": "Let's get it over with.",
+        "audioStart": 66.6,
+        "audioEnd": 68.3,
+        "audioKind": "word"
+      },
+      {
+        "word": "exactly",
+        "ipa": "/ɪɡˈzæktli/",
+        "meaning": "正是；恰恰；完全对",
+        "example": "That's exactly where I came from.",
+        "audioStart": 73.74,
+        "audioEnd": 74.6,
+        "audioKind": "word"
+      },
+      {
+        "word": "cell phone",
+        "ipa": "/ˈsel foʊn/",
+        "meaning": "手机（美式说法，英式叫 mobile phone）",
+        "example": "Just got off the cell phone with me.",
+        "audioStart": 80.1,
+        "audioEnd": 80.54,
+        "audioKind": "word"
+      },
+      {
+        "word": "go back to work",
+        "ipa": "/ɡoʊ bæk tə wɜːrk/",
+        "meaning": "回去工作",
+        "example": "Are you gonna sing a song or something, or can I just go back to work?",
+        "audioStart": 87.66,
+        "audioEnd": 89.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "adopted",
+        "ipa": "/əˈdɑːptɪd/",
+        "meaning": "被领养的；收养的",
+        "example": "I was adopted, but you didn't know I was born.",
+        "audioStart": 108.9,
+        "audioEnd": 109.58,
+        "audioKind": "word"
+      },
+      {
+        "word": "guess what",
+        "ipa": "/ɡes wʌt/",
+        "meaning": "你猜怎么着（引出惊喜或新消息）",
+        "example": "I found you, Daddy, and guess what? I love you!",
+        "audioStart": 116.76,
+        "audioEnd": 117.62,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 56,
+        "tag": "吞音 + 合成词",
+        "title": "someone sent you a Christmas-gram",
+        "desc": "sent you 发生腭化，读成 /ˈsentʃu/；Christmas 的 t 不发音，读 /ˈkrɪsməs/；Christmas-gram 是仿 telegram 造的词，指上门唱歌的圣诞祝福表演。",
+        "tip": "听法提示：听到 /ˈsentʃə/ 就是 sent you；-gram 结尾的词多指“送上门的消息/表演”。",
+        "audioStart": 56.05,
+        "audioEnd": 57.66
+      },
+      {
+        "time": 65,
+        "tag": "闪音连读",
+        "title": "Let's get it over with",
+        "desc": "get it over 三个词连成一串 /ˈɡeɾɪˈɾoʊvər/，两个 t 都闪音化成类似轻 d 的 /ɾ/；with 几乎只剩 /wɪ/。",
+        "tip": "听法提示：别期待听到清楚的 t，把 /ɡeɾɪɾoʊvər/ 整体记成“赶紧了结”这个语块。",
+        "audioStart": 65.89,
+        "audioEnd": 68.52
+      },
+      {
+        "time": 73,
+        "tag": "吞音 + 重音",
+        "title": "That's exactly where I came from",
+        "desc": "exactly 中间的 /t/ 常被吞掉，读成 /ɪɡˈzækli/；Buddy 把重音放在 exactly 上，表示“完全正确”。where I 连读成 /ˈweraɪ/。",
+        "tip": "听法提示：抓重读的 /zæk/ 音节就能认出 exactly。",
+        "audioStart": 73.21,
+        "audioEnd": 76.5
+      },
+      {
+        "time": 75,
+        "tag": "弱读 + 反讽语气",
+        "title": "Santa must have called you",
+        "desc": "must have 弱读成 /ˈmʌstəv/，have 只剩 /əv/，快的时候甚至只剩 /ə/。后面 Walter 的 Oh yeah, sure 是平淡拖长的反讽语气，不是真的同意。",
+        "tip": "听法提示：情态动词 + have 一律听成 /-əv/；oh yeah, sure 语调平平往下走时多半是讽刺。",
+        "audioStart": 75.85,
+        "audioEnd": 77.88
+      },
+      {
+        "time": 85,
+        "tag": "缩读 + 弱读",
+        "title": "are you gonna sing a song or something",
+        "desc": "are you gonna 缩成 /ərjə ˈɡʌnə/，是美式口语高频组合；or something 中 or 弱读成 /ər/，整体是“……之类的”。",
+        "tip": "听法提示：句首听到含糊的 /ərjə/ 就是 are you，后面紧跟 gonna 时基本是在问“你打算……吗”。",
+        "audioStart": 85.45,
+        "audioEnd": 87.42
+      },
+      {
+        "time": 109,
+        "tag": "吞音",
+        "title": "you didn't know I was born",
+        "desc": "didn't 的 t 不爆破，读成鼻音 /ˈdɪdn̩/ 直接接 know；I was 连成 /aɪwəz/，was 弱读。",
+        "tip": "听法提示：/dɪdn̩/ 后面那个短促的鼻音停顿就是否定的信号，别漏听。",
+        "audioStart": 109.69,
+        "audioEnd": 111.72
+      }
+    ],
+    "transcript": [
+      {
+        "time": 54,
+        "end": 62,
+        "en": "Go ahead. — Yeah, I think someone sent you a Christmas-gram. — Dad!",
+        "zh": "进去吧。——嗯，我想有人给你送了一份“圣诞祝福快递”。——爸爸！",
+        "vocab": [
+          {
+            "word": "go ahead",
+            "ipa": "/ɡoʊ əˈhed/",
+            "mean": "去吧；请便",
+            "audioStart": 54.32,
+            "audioEnd": 55.7
+          },
+          {
+            "word": "someone",
+            "ipa": "/ˈsʌmwʌn/",
+            "mean": "某人",
+            "audioStart": 56.28,
+            "audioEnd": 56.66
+          },
+          {
+            "word": "Christmas",
+            "ipa": "/ˈkrɪsməs/",
+            "mean": "圣诞节",
+            "audioStart": 57.12,
+            "audioEnd": 57.44
+          }
+        ],
+        "note": "Christmas-gram 类似 singing telegram：花钱请人穿着戏服上门唱歌送祝福。秘书把穿精灵装的 Buddy 当成了这种“上门表演”。Christmas 的 t 不发音，读 /ˈkrɪsməs/。"
+      },
+      {
+        "time": 66,
+        "end": 72,
+        "en": "Let's get it over with. — I walked all day and night to find you.",
+        "zh": "赶紧弄完吧。——我走了一天一夜才找到你。",
+        "vocab": [
+          {
+            "word": "get it over with",
+            "ipa": "/ˈɡet ɪt ˈoʊvər wɪð/",
+            "mean": "（把不想做的事）赶紧了结",
+            "audioStart": 66.6,
+            "audioEnd": 68.3
+          },
+          {
+            "word": "all day and night",
+            "ipa": "/ɔːl deɪ ən naɪt/",
+            "mean": "一整天一整夜",
+            "audioStart": 69.06,
+            "audioEnd": 69.86
+          }
+        ],
+        "note": "get it over with 连成 /ˈɡeɾɪˈɾoʊvərwɪð/，两个 t 都闪音化成轻快的 /ɾ/，语气是不耐烦。and 弱读成 /ən/。"
+      },
+      {
+        "time": 70,
+        "end": 77,
+        "en": "You look like you came from the North Pole. — That's exactly where I came from.",
+        "zh": "你看起来像是从北极来的。——我正是从那儿来的。",
+        "vocab": [
+          {
+            "word": "look like",
+            "ipa": "/lʊk laɪk/",
+            "mean": "看起来像",
+            "audioStart": 71.34,
+            "audioEnd": 71.84
+          },
+          {
+            "word": "North Pole",
+            "ipa": "/nɔːrθ poʊl/",
+            "mean": "北极",
+            "audioStart": 72.18,
+            "audioEnd": 73.64
+          },
+          {
+            "word": "exactly",
+            "ipa": "/ɪɡˈzæktli/",
+            "mean": "正是；恰好",
+            "audioStart": 73.74,
+            "audioEnd": 74.6
+          }
+        ],
+        "note": "Walter 是讽刺，Buddy 却当真回答，笑点就在这种“一本正经接梗”。exactly 中间的 /t/ 常被吞掉，听起来像 /ɪɡˈzækli/。"
+      },
+      {
+        "time": 76,
+        "end": 83,
+        "en": "Santa must have called you. — Oh yeah, sure, yeah. Just got off the cell phone with me. — You did?",
+        "zh": "一定是圣诞老人给你打了电话。——哦对，当然，是啊。他刚跟我打完手机。——真的吗？",
+        "vocab": [
+          {
+            "word": "must have called",
+            "ipa": "/məst əv kɔːld/",
+            "mean": "一定打过电话（对过去的推测）",
+            "audioStart": 76.5,
+            "audioEnd": 77.42
+          },
+          {
+            "word": "got off",
+            "ipa": "/ɡɑːt ɔːf/",
+            "mean": "（电话）挂断；结束通话",
+            "audioStart": 79.62,
+            "audioEnd": 80.18
+          },
+          {
+            "word": "cell phone",
+            "ipa": "/ˈsel foʊn/",
+            "mean": "手机",
+            "audioStart": 80.1,
+            "audioEnd": 80.54
+          }
+        ],
+        "note": "must have 弱读成 /ˈmʌstəv/ 甚至 /ˈmʌstə/。got off 连读成 /ˈɡɑːɾɔːf/。Walter 那句 Oh yeah, sure 是反讽口吻，Buddy 的 You did? 却满怀惊喜。"
+      },
+      {
+        "time": 81,
+        "end": 90,
+        "en": "So go on. — Go on with what? — Well, are you gonna sing a song or something, or can I just go back to work?",
+        "zh": "那就开始吧。——开始什么？——你是要唱首歌还是怎么着，还是我可以直接回去工作了？",
+        "vocab": [
+          {
+            "word": "go on",
+            "ipa": "/ɡoʊ ɑːn/",
+            "mean": "继续；开始吧",
+            "audioStart": 82.68,
+            "audioEnd": 83.96
+          },
+          {
+            "word": "or something",
+            "ipa": "/ər ˈsʌmθɪŋ/",
+            "mean": "之类的",
+            "audioStart": 86.76,
+            "audioEnd": 87.2
+          },
+          {
+            "word": "go back to work",
+            "ipa": "/ɡoʊ bæk tə wɜːrk/",
+            "mean": "回去工作",
+            "audioStart": 87.66,
+            "audioEnd": 89.48
+          }
+        ],
+        "note": "are you gonna 缩成 /ərjə ˈɡʌnə/；or 弱读成 /ər/；back to 的 to 弱读成 /tə/。句尾语调上扬又带点不耐烦。"
+      },
+      {
+        "time": 92,
+        "end": 97,
+        "en": "Yeah... Anything for you, Dad. Um...",
+        "zh": "好啊……为你做什么都行，爸爸。嗯……",
+        "vocab": [
+          {
+            "word": "anything",
+            "ipa": "/ˈeniθɪŋ/",
+            "mean": "任何事",
+            "audioStart": 93.66,
+            "audioEnd": 94.4
+          },
+          {
+            "word": "Dad",
+            "ipa": "/dæd/",
+            "mean": "爸爸",
+            "audioStart": 94.62,
+            "audioEnd": 95.42
+          }
+        ],
+        "note": "Anything for you 是表达心意的常用短语，“为你做什么都愿意”。for 弱读成 /fər/。"
+      },
+      {
+        "time": 96,
+        "end": 108,
+        "en": "Uh, I'm... I'm here with my dad, and we never met, and he wants me to sing him a song,",
+        "zh": "呃，我……我和我爸爸在一起，我们从没见过面，他想让我给他唱首歌，",
+        "vocab": [
+          {
+            "word": "never met",
+            "ipa": "/ˈnevər met/",
+            "mean": "从未见过",
+            "audioStart": 103.08,
+            "audioEnd": 103.88
+          },
+          {
+            "word": "wants me to",
+            "ipa": "/wɑːnts mi tə/",
+            "mean": "想让我……",
+            "audioStart": 104.46,
+            "audioEnd": 105.26
+          },
+          {
+            "word": "sing him a song",
+            "ipa": "/sɪŋ ɪm ə sɔːŋ/",
+            "mean": "给他唱首歌",
+            "audioStart": 105.06,
+            "audioEnd": 107.12
+          }
+        ],
+        "note": "Buddy 即兴编歌，唱得很慢，正好适合跟读。sing him a 中 him 的 h 脱落，连成 /ˈsɪŋɪmə/。"
+      },
+      {
+        "time": 107,
+        "end": 112,
+        "en": "and, um, I was adopted, but you didn't know I was born,",
+        "zh": "嗯，我是被领养的，可你都不知道我出生了，",
+        "vocab": [
+          {
+            "word": "adopted",
+            "ipa": "/əˈdɑːptɪd/",
+            "mean": "被领养的",
+            "audioStart": 108.9,
+            "audioEnd": 109.58
+          },
+          {
+            "word": "didn't know",
+            "ipa": "/ˈdɪdn̩ noʊ/",
+            "mean": "不知道",
+            "audioStart": 110.16,
+            "audioEnd": 110.72
+          },
+          {
+            "word": "born",
+            "ipa": "/bɔːrn/",
+            "mean": "出生",
+            "audioStart": 110.94,
+            "audioEnd": 111.5
+          }
+        ],
+        "note": "didn't 的 t 吞掉，读成 /ˈdɪdn̩/ 后直接接 know。was 弱读成 /wəz/。"
+      },
+      {
+        "time": 111,
+        "end": 121,
+        "en": "so I'm here now, I found you, Daddy, and guess what? I love you, I love you, I love you!",
+        "zh": "所以我现在来了，我找到你了，爸爸，你猜怎么着？我爱你，我爱你，我爱你！",
+        "vocab": [
+          {
+            "word": "found",
+            "ipa": "/faʊnd/",
+            "mean": "找到（find 的过去式）",
+            "audioStart": 114.3,
+            "audioEnd": 114.74
+          },
+          {
+            "word": "guess what",
+            "ipa": "/ɡes wʌt/",
+            "mean": "你猜怎么着",
+            "audioStart": 116.76,
+            "audioEnd": 117.62
+          },
+          {
+            "word": "love",
+            "ipa": "/lʌv/",
+            "mean": "爱",
+            "audioStart": 117.84,
+            "audioEnd": 118.16
+          }
+        ],
+        "note": "guess what 连读成 /ˈɡeswʌʔ/，what 末尾 t 变成喉塞音。最后三个 I love you 越唱越高，情绪推到最满。"
+      }
+    ]
+  },
+  {
     "id": "day-22",
     "day": "Day 22",
     "title": "Mike Interviews Harvey (迈克反客为主面试哈维)",
