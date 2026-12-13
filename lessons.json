@@ -1,5 +1,326 @@
 [
   {
+    "id": "day-25",
+    "day": "Day 25",
+    "title": "Park Bench Lesson: Art vs. Life (公园长椅：书本与真实人生)",
+    "show": "Good Will Hunting《心灵捕手》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:05",
+    "clipStart": 1,
+    "clipEnd": 66,
+    "videoId": "6D7KPtKkjdE",
+    "keywords": [
+      {
+        "word": "stay up half the night",
+        "ipa": "/steɪ ʌp hæf ðə naɪt/",
+        "meaning": "熬了半宿 / 彻夜未眠思考",
+        "example": "Stayed up half the night thinking about it.",
+        "audioStart": 6.2,
+        "audioEnd": 8.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "occur to someone",
+        "ipa": "/əˈkɜːr tə ˈsʌmwʌn/",
+        "meaning": "突然想到；猛然浮现在某人脑海里",
+        "example": "Something occurred to me.",
+        "audioStart": 9.8,
+        "audioEnd": 11.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "not have the faintest idea",
+        "ipa": "/nɑːt hæv ðə ˈfeɪntɪst aɪˈdɪə/",
+        "meaning": "一丁点儿概念都没有；压根不懂（比 don't know 语气更强）",
+        "example": "You don't have the faintest idea what you're talking about.",
+        "audioStart": 21.8,
+        "audioEnd": 24.5,
+        "audioKind": "word"
+      },
+      {
+        "word": "give someone the skinny on",
+        "ipa": "/ɡɪv ˈsʌmwʌn ðə ˈskɪni ɑːn/",
+        "meaning": "把……的底细/内幕/干货如数家珍地讲给某人听（地道美式俚语）",
+        "example": "So if I asked you about art, you'd probably give me the skinny on every art book ever written.",
+        "audioStart": 36.8,
+        "audioEnd": 39.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "political aspirations",
+        "ipa": "/pəˈlɪtɪkəl ˌæspəˈreɪʃənz/",
+        "meaning": "政治抱负 / 政治野心",
+        "example": "Life's work, political aspirations, him and the pope...",
+        "audioStart": 44.2,
+        "audioEnd": 45.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "the whole works",
+        "ipa": "/ðə hoʊl wɜːrks/",
+        "meaning": "一整套、全套细节、方方面面（口语高频词组）",
+        "example": "...sexual orientation, the whole works, right?",
+        "audioStart": 47.4,
+        "audioEnd": 48.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "Sistine Chapel",
+        "ipa": "/ˌsɪstiːn ˈtʃæpəl/",
+        "meaning": "西斯廷教堂（梵蒂冈著名建筑，米开朗基罗创作穹顶壁画之处）",
+        "example": "I'll bet you can't tell me what it smells like in the Sistine Chapel.",
+        "audioStart": 53.0,
+        "audioEnd": 54.8,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 1,
+        "tag": "主语省略 + 腭化同化",
+        "title": "Thought about what you said to me the other day",
+        "desc": "口语开场直接省掉了主语 I（原句 I thought about...）；what you 连读同化为 /ˈwʌtʃə/，said to 尾音 /d/ 融入 /t/，读成 /ˈsetə/。",
+        "tip": "美语回忆往事时常把句首的 I 吞掉，直接以过去式动词 Thought / Stayed / Fell 开头，靠语境补全主语。",
+        "audioStart": 1.0,
+        "audioEnd": 6.0
+      },
+      {
+        "time": 6,
+        "tag": "连续失爆与连读",
+        "title": "Stayed up half the night thinking about it. Something occurred to me.",
+        "desc": "Stayed up 连读成 /steɪdʌp/，about it 中 t 闪音浊化成 /əˈbaʊɾɪt/；occurred to 相同位置辅音合并，只保留一次清晰的 /t/。",
+        "tip": "把 Stayed up half the night 当作整体节奏群听，注意 occurred to me 里重音牢牢落在 cur 上。",
+        "audioStart": 6.0,
+        "audioEnd": 11.6
+      },
+      {
+        "time": 11,
+        "tag": "弱读压缩 + 否定连读",
+        "title": "Fell into a deep, peaceful sleep, and haven't thought about you since.",
+        "desc": "into a 滑音连成 /ˈɪntʊwə/；and 弱读成极轻的 /ən/；haven't thought about you 中 about you 同化为 /əˈbaʊtʃə/。",
+        "tip": "haven't 的尾音 /t/ 遇到 th 几乎完全吞掉，听出鼻音 /ˈhævən/ 就要立刻锁定否定含义。",
+        "audioStart": 11.6,
+        "audioEnd": 16.5
+      },
+      {
+        "time": 20,
+        "tag": "高频习语快速弱读",
+        "title": "You're just a kid. You don't have the faintest idea what you're talking about.",
+        "desc": "just a 连读成 /ˈdʒʌstə/；don't have 的 /t/ 失爆；what you're 再次同化为 /ˈwʌtʃər/，talking about 连成 /ˈtɔːkɪŋəˌbaʊt/。",
+        "tip": "have the faintest idea 是英语极常用的强调否定表达，听到 faintest 直接预判后面紧跟 idea。",
+        "audioStart": 20.0,
+        "audioEnd": 26.0
+      },
+      {
+        "time": 34,
+        "tag": "条件句极速同化 + 俚语",
+        "title": "if I asked you about art, you'd probably give me the skinny on every art book",
+        "desc": "asked you 同化为 /ˈæstʃə/，k 音在快语速下常被弱化；you'd probably 缩成 /jʊd ˈprɑːbli/；the skinny on 是地道美式俚语，很容易按字面误解为“瘦的”。",
+        "tip": "记住 the skinny on sth = 某事的内幕/干货详情，遇到 asked you 直接对应 /ˈæstʃə/。",
+        "audioStart": 34.5,
+        "audioEnd": 41.0
+      },
+      {
+        "time": 41,
+        "tag": "列举语调 + 连词弱化",
+        "title": "Michelangelo, you know a lot about him. Life's work, political aspirations, him and the pope...",
+        "desc": "Robin Williams 用连珠炮式的平调列举信息，and 弱读为 /ən/，him 的 /h/ 击穿弱化，语速明显加快以模仿 Will 炫耀知识的状态。",
+        "tip": "遇到密集名词列举时不必死抠每个连接词，抓核心重读词 Michelangelo / life's work / aspirations / pope / whole works 即可。",
+        "audioStart": 41.0,
+        "audioEnd": 49.0
+      },
+      {
+        "time": 49,
+        "tag": "同化 + 虚拟/转折重音",
+        "title": "I'll bet you can't tell me what it smells like in the Sistine Chapel.",
+        "desc": "bet you 同化为 /ˈbetʃə/，what it 闪音连读成 /ˈwʌɾɪt/，smells like in 流畅串读；后句 looked up at that 三个短词快速带过，重音落在 beautiful ceiling。",
+        "tip": "从这句开始语速放慢、语气沉下来，重点捕捉 smells like 与 stood there and looked up 两个感官画面。",
+        "audioStart": 49.0,
+        "audioEnd": 65.5
+      }
+    ],
+    "transcript": [
+      {
+        "time": 1.0,
+        "end": 11.6,
+        "en": "Thought about what you said to me the other day, about my painting. Stayed up half the night thinking about it. Something occurred to me.",
+        "zh": "我想了想你前几天对我那幅画说的话。我熬了半宿一直在琢磨这事，然后我突然明白了一件事。",
+        "vocab": [
+          {
+            "word": "the other day",
+            "ipa": "/ði ˈʌðər deɪ/",
+            "mean": "前几天；不久前",
+            "audioStart": 3.5,
+            "audioEnd": 4.4
+          },
+          {
+            "word": "stay up half the night",
+            "ipa": "/steɪ ʌp hæf ðə naɪt/",
+            "mean": "熬了半宿",
+            "audioStart": 6.2,
+            "audioEnd": 8.4
+          },
+          {
+            "word": "occur to me",
+            "ipa": "/əˈkɜːr tə miː/",
+            "mean": "我突然想到/浮现在脑海",
+            "audioStart": 10.2,
+            "audioEnd": 11.4
+          }
+        ],
+        "note": "开场连用两个省主语的口语句（Thought about... / Stayed up...），语气克制平静，却为后面的“灵魂暴击”蓄满张力。"
+      },
+      {
+        "time": 11.6,
+        "end": 19.5,
+        "en": "Fell into a deep, peaceful sleep, and haven't thought about you since. You know what occurred to me? — No.",
+        "zh": "接着我就沉沉地睡了个安稳觉，从那以后再也没想过你。你知道我想明白了什么吗？——不知道。",
+        "vocab": [
+          {
+            "word": "fall into a deep sleep",
+            "ipa": "/fɔːl ˈɪntuː ə diːp sliːp/",
+            "mean": "陷入沉睡",
+            "audioStart": 11.8,
+            "audioEnd": 13.8
+          },
+          {
+            "word": "since",
+            "ipa": "/sɪns/",
+            "mean": "从那以后（句尾副词用法）",
+            "audioStart": 15.8,
+            "audioEnd": 16.4
+          }
+        ],
+        "note": "haven't thought about you since 中 since 放在句尾表示“打那以后一直（没再……）”，是英语母语者非常爱用的收尾词。"
+      },
+      {
+        "time": 19.5,
+        "end": 27.5,
+        "en": "You're just a kid. You don't have the faintest idea what you're talking about. — Well, thank you. — It's all right.",
+        "zh": "你只是个孩子。你压根不知道自己在胡说些什么。——呵，那谢谢你了。——不客气。",
+        "vocab": [
+          {
+            "word": "not have the faintest idea",
+            "ipa": "/nɑːt hæv ðə ˈfeɪntɪst aɪˈdɪə/",
+            "mean": "一点概念都没有；完全不懂",
+            "audioStart": 21.8,
+            "audioEnd": 24.5
+          }
+        ],
+        "note": "Will 用一句带着讽刺的 Well, thank you 试图回怼，但 Sean 轻描淡写一句 It's all right 轻松化解，完全掌控全场节奏。"
+      },
+      {
+        "time": 27.5,
+        "end": 34.5,
+        "en": "You've never been out of Boston. — Nope.",
+        "zh": "你从来没离开过波士顿。——没错。",
+        "vocab": [
+          {
+            "word": "nope",
+            "ipa": "/noʊp/",
+            "mean": "没有；不是（no 的口语化表达）",
+            "audioStart": 33.4,
+            "audioEnd": 34.1
+          }
+        ],
+        "note": "极短的问答却是一针见血的转折点：下面 Sean 正式展开“书本知识 vs. 真实体验”的经典对照。"
+      },
+      {
+        "time": 34.5,
+        "end": 41.2,
+        "en": "So if I asked you about art, you'd probably give me the skinny on every art book ever written.",
+        "zh": "所以如果我问你关于艺术的事，你大概能把世上所有艺术书里的干货都给我倒出来。",
+        "vocab": [
+          {
+            "word": "give me the skinny on",
+            "ipa": "/ɡɪv miː ðə ˈskɪni ɑːn/",
+            "mean": "告诉我关于……的内幕/详情",
+            "audioStart": 36.8,
+            "audioEnd": 39.2
+          },
+          {
+            "word": "ever written",
+            "ipa": "/ˈevər ˈrɪtən/",
+            "mean": "有史以来写过的",
+            "audioStart": 39.8,
+            "audioEnd": 41.0
+          }
+        ],
+        "note": "if I asked you about art 使用虚拟语气（过去式 if + would），asked you 连读成 /ˈæstʃə/，节奏非常流畅。"
+      },
+      {
+        "time": 41.2,
+        "end": 49.0,
+        "en": "Michelangelo, you know a lot about him. Life's work, political aspirations, him and the pope, sexual orientation, the whole works, right?",
+        "zh": "米开朗基罗，你对他了如指掌。毕生作品、政治抱负、他和教皇的恩怨、性取向，方方面面全知道，对吧？",
+        "vocab": [
+          {
+            "word": "political aspirations",
+            "ipa": "/pəˈlɪtɪkəl ˌæspəˈreɪʃənz/",
+            "mean": "政治抱负",
+            "audioStart": 44.2,
+            "audioEnd": 45.8
+          },
+          {
+            "word": "the whole works",
+            "ipa": "/ðə hoʊl wɜːrks/",
+            "mean": "一整套；方方面面",
+            "audioStart": 47.4,
+            "audioEnd": 48.8
+          }
+        ],
+        "note": "一连串名词短语快节奏抛出，模拟“翻百科全书”的既视感，最后用轻扬的 right? 把话锋拉回现实。"
+      },
+      {
+        "time": 49.0,
+        "end": 56.0,
+        "en": "I'll bet you can't tell me what it smells like in the Sistine Chapel.",
+        "zh": "但我敢打赌，你说不出西斯廷教堂里是什么气味。",
+        "vocab": [
+          {
+            "word": "bet",
+            "ipa": "/bet/",
+            "mean": "打赌；敢说",
+            "audioStart": 49.5,
+            "audioEnd": 50.2
+          },
+          {
+            "word": "Sistine Chapel",
+            "ipa": "/ˌsɪstiːn ˈtʃæpəl/",
+            "mean": "西斯廷教堂",
+            "audioStart": 53.0,
+            "audioEnd": 54.8
+          }
+        ],
+        "note": "全片最脍炙人口的金句之一：bet you 同化为 /ˈbetʃə/，what it 闪音连读成 /ˈwʌɾɪt/，smells like 成为整句情感重音。"
+      },
+      {
+        "time": 56.0,
+        "end": 65.5,
+        "en": "You've never actually stood there and looked up at that beautiful ceiling. Seen that.",
+        "zh": "你从来没有真正站在那儿，仰起头望向那片绝美的穹顶。亲眼见过它。",
+        "vocab": [
+          {
+            "word": "look up at",
+            "ipa": "/lʊk ʌp æt/",
+            "mean": "抬头仰望",
+            "audioStart": 58.6,
+            "audioEnd": 59.8
+          },
+          {
+            "word": "ceiling",
+            "ipa": "/ˈsiːlɪŋ/",
+            "mean": "天花板；穹顶",
+            "audioStart": 61.8,
+            "audioEnd": 63.0
+          }
+        ],
+        "note": "尾句刻意停顿后再补上一句低沉的 Seen that（亲眼见过），用极简的两个词把“纸上谈兵”和“亲身经历”的鸿沟彻底拉开。"
+      }
+    ]
+  },
+  {
     "id": "day-24",
     "day": "Day 24",
     "title": "The Prime Minister Comes Calling (首相登门找娜塔莉)",
