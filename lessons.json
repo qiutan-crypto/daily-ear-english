@@ -1,5 +1,380 @@
 [
   {
+    "id": "day-24",
+    "day": "Day 24",
+    "title": "The Prime Minister Comes Calling (首相登门找娜塔莉)",
+    "show": "Love Actually《真爱至上》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:10",
+    "clipStart": 127,
+    "clipEnd": 197,
+    "videoId": "bgQ-UfNy4Kc",
+    "keywords": [
+      {
+        "word": "unfortunately",
+        "ipa": "/ʌnˈfɔːtʃənətli/",
+        "meaning": "不巧；遗憾的是（委婉地说出坏消息或拒绝）",
+        "example": "And, um, unfortunately we're very late.",
+        "audioStart": 134.52,
+        "audioEnd": 135.36,
+        "audioKind": "word"
+      },
+      {
+        "word": "too much detail",
+        "ipa": "/tuː mʌtʃ ˈdiːteɪl/",
+        "meaning": "说得太细了（提醒对方别啰嗦，常带尴尬）",
+        "example": "Too much detail, Mum.",
+        "audioStart": 143.48,
+        "audioEnd": 144.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "state business",
+        "ipa": "/steɪt ˈbɪznəs/",
+        "meaning": "国事；公务（首相拿来当借口的正式说法）",
+        "example": "On some state business.",
+        "audioStart": 154.28,
+        "audioEnd": 156.12,
+        "audioKind": "word"
+      },
+      {
+        "word": "disappointed",
+        "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+        "meaning": "失望的",
+        "example": "Keith will be very disappointed.",
+        "audioStart": 172.04,
+        "audioEnd": 173.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "it doesn't matter",
+        "ipa": "/ɪt ˈdʌzənt ˈmætə/",
+        "meaning": "没关系；不要紧",
+        "example": "No, really, it doesn't matter.",
+        "audioStart": 173.72,
+        "audioEnd": 174.96,
+        "audioKind": "word"
+      },
+      {
+        "word": "give you a lift",
+        "ipa": "/ɡɪv ju ə lɪft/",
+        "meaning": "开车捎你一程（英式说法，美式多说 give you a ride）",
+        "example": "Why don't I give you a lift?",
+        "audioStart": 185.32,
+        "audioEnd": 186.08,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 134,
+        "tag": "英音 + 吞音",
+        "title": "unfortunately we're very late",
+        "desc": "英音 unfortunately 读 /ʌnˈfɔːtʃənətli/，r 不卷舌，-tunately 的 t 腭化成 /tʃ/，中间的 /ə/ 几乎吞掉，听起来像 /ʌnˈfɔːtʃnətli/；we're 弱读成 /wə/，very late 的重音落在 late 上。",
+        "tip": "听法提示：抓住重读音节 /fɔː/ 和结尾的 /-li/，中间一串轻音整体认成 unfortunately。",
+        "audioStart": 134.29,
+        "audioEnd": 137.1
+      },
+      {
+        "time": 142,
+        "tag": "专有名词 + 弱读",
+        "title": "Even St Basil's",
+        "desc": "St 在英式口语里是 Saint 的缩写，读成极轻的 /sənt/ 甚至 /sn̩/，Basil's 读 /ˈbæzəlz/；妈妈在讲学校名单（圣巴兹尔学校也来了），所以女儿马上打断：Too much detail, Mum。",
+        "tip": "听法提示：人名、地名前一个含糊的 /sn̩/ 多半就是 Saint（St）。"
+      },
+      {
+        "time": 162,
+        "tag": "犹豫填充词",
+        "title": "perhaps you should, uh, come on later",
+        "desc": "爸爸说话被 uh 打断，perhaps 英式读 /pəˈhæps/，常快读成 /præps/；should 弱读 /ʃəd/；come on later 这里是“晚点再过来”，不是催促的 come on！",
+        "tip": "听法提示：uh / um 是思考停顿，直接跳过，把前后连起来理解：perhaps you should come on later。",
+        "audioStart": 162.53,
+        "audioEnd": 164.86
+      },
+      {
+        "time": 173,
+        "tag": "英音 t + 反话语气",
+        "title": "it doesn't matter",
+        "desc": "英音 matter 的 t 是清楚的 /t/ 或喉塞音 /ʔ/，读 /ˈmætə/ 或 /ˈmæʔə/，结尾 r 不发音，和美音闪音 /ˈmæɾɚ/ 很不一样；doesn't 的 t 几乎吞掉。妈妈嘴上说没关系，紧接着抱怨章鱼服做了好几个月，是典型英式“反话式客气”。",
+        "tip": "听法提示：听到 /ˈmæʔə/ 别困惑，就是 matter；注意语气和下一句的反差。",
+        "audioStart": 173.49,
+        "audioEnd": 175.18
+      },
+      {
+        "time": 183,
+        "tag": "连读 + 英式说法",
+        "title": "why don't I, um, give you a lift",
+        "desc": "why don't I 连成 /waɪ dəʊn aɪ/，don't 的 t 吞掉；give you a 连读成 /ˈɡɪvjuə/；lift 是英式“搭车”，美式说 ride。Why don't I...? 是主动提议“要不我……吧”。",
+        "tip": "听法提示：Why don't I / Why don't we 开头基本都是提议，不是真的在问为什么。",
+        "audioStart": 183.41,
+        "audioEnd": 186.3
+      },
+      {
+        "time": 186,
+        "tag": "口误重复 + 弱读",
+        "title": "talk about this state business business in the car",
+        "desc": "首相紧张到把 business 说了两遍，这是角色故意的口误，显出他的尴尬；about this 连读 /əˈbaʊðɪs/，about 的 t 不爆破；in the car 弱读成 /ɪnðə kɑː/，英音 car 没有 r 音。",
+        "tip": "听法提示：真实对话常有重复和口误，听到重复词别以为自己听错了。",
+        "audioStart": 186.05,
+        "audioEnd": 191.98
+      }
+    ],
+    "transcript": [
+      {
+        "time": 127,
+        "end": 134,
+        "en": "And, um, this is the Prime Minister. — Yes, we can see that, darling.",
+        "zh": "还有，嗯，这位是首相。——是啊，亲爱的，我们看得出来。",
+        "vocab": [
+          {
+            "word": "Prime Minister",
+            "ipa": "/praɪm ˈmɪnɪstə/",
+            "mean": "首相",
+            "audioStart": 129.8,
+            "audioEnd": 131.36
+          },
+          {
+            "word": "darling",
+            "ipa": "/ˈdɑːlɪŋ/",
+            "mean": "亲爱的（英式常用称呼）",
+            "audioStart": 132.36,
+            "audioEnd": 133.76
+          }
+        ],
+        "note": "Prime Minister 英音结尾 -ter 读 /tə/，没有卷舌。Yes, we can see that 语气平淡，带着英式冷幽默——首相站在门口，谁会认不出来。can 弱读成 /kən/。"
+      },
+      {
+        "time": 134,
+        "end": 141,
+        "en": "And, um, unfortunately we're very late. It's the school Christmas concert, you see, David.",
+        "zh": "还有，嗯，不巧我们要迟到了。是学校的圣诞音乐会，你知道的，大卫。",
+        "vocab": [
+          {
+            "word": "unfortunately",
+            "ipa": "/ʌnˈfɔːtʃənətli/",
+            "mean": "不巧；遗憾的是",
+            "audioStart": 134.52,
+            "audioEnd": 135.36
+          },
+          {
+            "word": "concert",
+            "ipa": "/ˈkɒnsət/",
+            "mean": "音乐会",
+            "audioStart": 137.72,
+            "audioEnd": 138.4
+          }
+        ],
+        "note": "we're 弱读 /wə/；Christmas 的 t 不发音；you see 放在句中是“你知道的”，起解释作用。妈妈直接叫首相 David，显得又紧张又想套近乎。"
+      },
+      {
+        "time": 140,
+        "end": 145,
+        "en": "It's the first time all the local schools have joined together. Even St Basil's. — Too much detail, Mum.",
+        "zh": "这是第一次所有本地学校联合演出。连圣巴兹尔学校都来了。——说得太细啦，妈。",
+        "vocab": [
+          {
+            "word": "local",
+            "ipa": "/ˈləʊkl/",
+            "mean": "本地的",
+            "audioStart": 141.0,
+            "audioEnd": 141.44
+          },
+          {
+            "word": "joined together",
+            "ipa": "/dʒɔɪnd təˈɡeðə/",
+            "mean": "联合起来",
+            "audioStart": 141.56,
+            "audioEnd": 142.8
+          },
+          {
+            "word": "too much detail",
+            "ipa": "/tuː mʌtʃ ˈdiːteɪl/",
+            "mean": "说得太细了",
+            "audioStart": 143.48,
+            "audioEnd": 144.48
+          }
+        ],
+        "note": "first time 两个 t 相遇，first 的 t 不爆破，读成 /fɜːs taɪm/。Mum 是英式拼写和发音 /mʌm/，美式是 Mom /mɑːm/。"
+      },
+      {
+        "time": 144,
+        "end": 153,
+        "en": "Anyway, how can we help, sir? — Well, I... just needed Natalie.",
+        "zh": "总之，我们能帮您什么忙吗，先生？——嗯，我……只是需要找娜塔莉。",
+        "vocab": [
+          {
+            "word": "anyway",
+            "ipa": "/ˈeniweɪ/",
+            "mean": "总之；言归正传",
+            "audioStart": 144.76,
+            "audioEnd": 145.36
+          },
+          {
+            "word": "needed",
+            "ipa": "/ˈniːdɪd/",
+            "mean": "需要",
+            "audioStart": 150.12,
+            "audioEnd": 150.88
+          }
+        ],
+        "note": "Anyway 用来把跑偏的话题拉回来。how can we help 连读成 /haʊkənwiˈhelp/，can 弱读。首相 Well, I... 停顿很久，暴露了他其实是私事。"
+      },
+      {
+        "time": 153,
+        "end": 161,
+        "en": "On some state business. — Oh. Right, yes. Of course.",
+        "zh": "为了一些国事。——哦。对，好的，当然。",
+        "vocab": [
+          {
+            "word": "state business",
+            "ipa": "/steɪt ˈbɪznəs/",
+            "mean": "国事；公务",
+            "audioStart": 154.28,
+            "audioEnd": 156.12
+          },
+          {
+            "word": "of course",
+            "ipa": "/əv ˈkɔːs/",
+            "mean": "当然",
+            "audioStart": 159.08,
+            "audioEnd": 160.64
+          }
+        ],
+        "note": "state business 是临时编出来的正式借口，语调一本正经。business 读 /ˈbɪznəs/，中间的 i 不发音。of course 的 of 弱读成 /əv/。"
+      },
+      {
+        "time": 160,
+        "end": 168,
+        "en": "Right, uh... Well, perhaps you should, uh, come on later, Plumpy. — Natalie.",
+        "zh": "好吧，呃……那，也许你该，呃，晚点再过来，小胖妞。——娜塔莉。",
+        "vocab": [
+          {
+            "word": "perhaps",
+            "ipa": "/pəˈhæps/",
+            "mean": "也许",
+            "audioStart": 162.76,
+            "audioEnd": 163.36
+          },
+          {
+            "word": "come on later",
+            "ipa": "/kʌm ɒn ˈleɪtə/",
+            "mean": "晚点再过来",
+            "audioStart": 163.88,
+            "audioEnd": 164.64
+          },
+          {
+            "word": "Plumpy",
+            "ipa": "/ˈplʌmpi/",
+            "mean": "小胖（家里人的昵称）",
+            "audioStart": 164.44,
+            "audioEnd": 165.84
+          }
+        ],
+        "note": "perhaps 英式快读接近 /præps/。Plumpy 是家人对娜塔莉的昵称（plump 丰满的），当着首相叫出来很尴尬，所以后面马上改口叫 Natalie。"
+      },
+      {
+        "time": 166,
+        "end": 174,
+        "en": "Well, listen, I don't want to make you late for the concert. — No, it's nothing, really. Keith will be very disappointed.",
+        "zh": "那个，我不想害你们赶不上音乐会。——不，真没什么。基思会很失望的。",
+        "vocab": [
+          {
+            "word": "make you late",
+            "ipa": "/meɪk ju leɪt/",
+            "mean": "害你迟到",
+            "audioStart": 168.12,
+            "audioEnd": 168.8
+          },
+          {
+            "word": "disappointed",
+            "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+            "mean": "失望的",
+            "audioStart": 172.04,
+            "audioEnd": 173.04
+          }
+        ],
+        "note": "Well, listen 是英式口语的开场白，“那个，听我说”。want to 这里没有缩成 wanna，但 to 弱读 /tə/。嘴上说 it's nothing，下一句又说 Keith 会失望，前后矛盾正是笑点。"
+      },
+      {
+        "time": 172,
+        "end": 180,
+        "en": "No, really, it doesn't matter. The octopus costume's taken me months. — It is a lot of legs, David.",
+        "zh": "不，真的，没关系。那套章鱼服我做了好几个月呢。——腿可真不少啊，大卫。",
+        "vocab": [
+          {
+            "word": "it doesn't matter",
+            "ipa": "/ɪt ˈdʌzənt ˈmætə/",
+            "mean": "没关系",
+            "audioStart": 173.72,
+            "audioEnd": 174.96
+          },
+          {
+            "word": "octopus",
+            "ipa": "/ˈɒktəpəs/",
+            "mean": "章鱼",
+            "audioStart": 174.92,
+            "audioEnd": 175.68
+          },
+          {
+            "word": "costume",
+            "ipa": "/ˈkɒstjuːm/",
+            "mean": "演出服；戏服",
+            "audioStart": 175.48,
+            "audioEnd": 176.24
+          }
+        ],
+        "note": "costume's taken = costume has taken，has 缩成 /z/。英音 octopus 首音 /ɒ/ 嘴巴圆开。a lot of 连读 /əˈlɒtəv/，英音 lot 的 t 清楚。“腿可真不少”是在帮妈妈诉苦，非常英式的反讽。"
+      },
+      {
+        "time": 180,
+        "end": 192,
+        "en": "Um, well, listen, why don't I, um, give you a lift, and then we can talk about this state business, business, in the car.",
+        "zh": "嗯，那个，要不我，嗯，开车送你们一程，然后我们可以在车上谈谈这件国事，国事。",
+        "vocab": [
+          {
+            "word": "give you a lift",
+            "ipa": "/ɡɪv ju ə lɪft/",
+            "mean": "开车捎你一程",
+            "audioStart": 185.32,
+            "audioEnd": 186.08
+          },
+          {
+            "word": "talk about",
+            "ipa": "/tɔːk əˈbaʊt/",
+            "mean": "谈论",
+            "audioStart": 186.28,
+            "audioEnd": 186.8
+          },
+          {
+            "word": "car",
+            "ipa": "/kɑː/",
+            "mean": "车",
+            "audioStart": 190.36,
+            "audioEnd": 191.76
+          }
+        ],
+        "note": "why don't I 连成 /waɪdəʊnaɪ/，是主动提议。give you a 连读 /ˈɡɪvjuə/。英式 lift = 美式 ride。business 说了两遍是首相紧张的口误。"
+      },
+      {
+        "time": 193,
+        "end": 197,
+        "en": "Okay. Lovely. Yes.",
+        "zh": "好的。太好了。行。",
+        "vocab": [
+          {
+            "word": "lovely",
+            "ipa": "/ˈlʌvli/",
+            "mean": "太好了（英式高频感叹）",
+            "audioStart": 194.36,
+            "audioEnd": 195.44
+          }
+        ],
+        "note": "Lovely 在英式口语里常单独用，表示“好的、太好了”，不一定指“可爱”。三个短词各自独立，语调都往下走，表示答应。"
+      }
+    ]
+  },
+  {
     "id": "day-23",
     "day": "Day 23",
     "title": "Buddy Meets His Dad (巴迪第一次见到亲爸)",
