@@ -1,5 +1,467 @@
 [
   {
+    "id": "day-26",
+    "day": "Day 26",
+    "title": "Never Too Old to Be Afraid (教堂长椅：开灯就不怕了)",
+    "show": "Home Alone《小鬼当家》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:02",
+    "clipStart": 35,
+    "clipEnd": 97,
+    "videoId": "Aa845MTmhpk",
+    "keywords": [
+      {
+        "word": "No offense",
+        "ipa": "/noʊ əˈfens/",
+        "meaning": "无意冒犯（说直话前的缓冲语）",
+        "example": "No offense, but aren't you a little old to be afraid?",
+        "audioStart": 47.14,
+        "audioEnd": 48.06,
+        "audioKind": "word"
+      },
+      {
+        "word": "never too old",
+        "ipa": "/ˈnevər tuː oʊld/",
+        "meaning": "多大年纪都不嫌老；永远不会太老",
+        "example": "You're never too old to be afraid.",
+        "audioStart": 54.24,
+        "audioEnd": 54.82,
+        "audioKind": "word"
+      },
+      {
+        "word": "weird stuff",
+        "ipa": "/wɪrd stʌf/",
+        "meaning": "奇奇怪怪的东西（口语）",
+        "example": "It's dark, there's weird stuff down there, and it smells funny.",
+        "audioStart": 60.08,
+        "audioEnd": 60.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "made myself",
+        "ipa": "/meɪd maɪˈself/",
+        "meaning": "逼自己去做（make oneself do sth）",
+        "example": "Then I made myself go down there to do some laundry.",
+        "audioStart": 69.36,
+        "audioEnd": 70.08,
+        "audioKind": "word"
+      },
+      {
+        "word": "no big deal",
+        "ipa": "/noʊ bɪɡ diːl/",
+        "meaning": "没什么大不了的",
+        "example": "But if you turn on the lights, it's no big deal.",
+        "audioStart": 77.66,
+        "audioEnd": 78.54,
+        "audioKind": "word"
+      },
+      {
+        "word": "At least",
+        "ipa": "/ət liːst/",
+        "meaning": "至少；起码",
+        "example": "What if he won't talk to me? — At least you'll know.",
+        "audioStart": 85.66,
+        "audioEnd": 86.32,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 36,
+        "tag": "连读同化",
+        "title": "why don't you call him",
+        "desc": "don't you 中 /t/+/j/ 同化为 /tʃ/，读成 /ˈdoʊntʃə/；call him 的 h 脱落，变成 /ˈkɔːlɪm/。整句听感像 /waɪˈdoʊntʃəˈkɔːlɪm/。",
+        "tip": "听法提示：听到 /ˈdoʊntʃə/ 就要反应出 why don't you，这是“提建议”的信号。",
+        "audioStart": 36.87,
+        "audioEnd": 38.46
+      },
+      {
+        "time": 48,
+        "tag": "连读+闪音",
+        "title": "aren't you a little old",
+        "desc": "aren't you 同化成 /ˈɑːrntʃu/，you a 滑音连接 /juwə/；little 的 t 变闪音 /ˈlɪɾl/，old 的 d 轻到几乎听不见。",
+        "tip": "听法提示：把 a little old 当作一个节奏块 /əˈlɪɾlˌoʊl/ 来听。",
+        "audioStart": 48.03,
+        "audioEnd": 49.96
+      },
+      {
+        "time": 52,
+        "tag": "弱读",
+        "title": "a lot of things",
+        "desc": "a lot of 连读弱化成 /əˈlɑːɾə/，of 只剩一个弱元音 /ə/，听起来像 alotta things。",
+        "tip": "听法提示：of 在辅音前几乎只剩 /ə/，靠后面的名词判断。",
+        "audioStart": 52.39,
+        "audioEnd": 53.6
+      },
+      {
+        "time": 66,
+        "tag": "弱读",
+        "title": "Basements are like that",
+        "desc": "are 弱化成 /ər/ 并黏在 basements 后面，整体像 /ˈbeɪsmənsər laɪk ðæt/，很容易误听成 basement's a like that。",
+        "tip": "听法提示：复数名词后紧跟的 /ər/ 多半就是 are。",
+        "audioStart": 66.53,
+        "audioEnd": 68.0
+      },
+      {
+        "time": 76,
+        "tag": "连读+闪音",
+        "title": "turn on the lights",
+        "desc": "turn on 辅音接元音连读成 /tɜːrˈnɑːn/，on the 中 n 与 ð 衔接，the 弱读成 /ðə/。",
+        "tip": "听法提示：短语动词 turn on 永远是一个整体，不要等两个词分开出现。",
+        "audioStart": 76.13,
+        "audioEnd": 77.66
+      },
+      {
+        "time": 93,
+        "tag": "缩读",
+        "title": "I'd talk to my dad",
+        "desc": "I'd 的 /d/ 与 talk 的 /t/ 相遇，/d/ 不爆破，几乎和 I talk 一样；to 弱读成 /tə/。",
+        "tip": "听法提示：前一句 I don't care how mad I was 是假设语境，所以后面是 I'd（我会）。",
+        "audioStart": 93.31,
+        "audioEnd": 95.04
+      }
+    ],
+    "transcript": [
+      {
+        "time": 35,
+        "end": 39,
+        "en": "If you miss him, why don't you call him?",
+        "zh": "如果你想他，为什么不给他打个电话呢？",
+        "vocab": [
+          {
+            "word": "miss",
+            "ipa": "/mɪs/",
+            "mean": "想念",
+            "audioStart": 36.44,
+            "audioEnd": 36.92
+          },
+          {
+            "word": "call him",
+            "ipa": "/kɔːl ɪm/",
+            "mean": "给他打电话",
+            "audioStart": 37.54,
+            "audioEnd": 38.24
+          }
+        ],
+        "note": "why don't you 连读成 /waɪ ˈdoʊntʃə/，是给建议的经典句型；call him 的 h 脱落，听起来像 /ˈkɔːlɪm/。"
+      },
+      {
+        "time": 38,
+        "end": 43,
+        "en": "I'm afraid if I call him, he won't talk to me. — How do you know?",
+        "zh": "我怕我打过去，他不肯跟我说话。——你怎么知道？",
+        "vocab": [
+          {
+            "word": "afraid",
+            "ipa": "/əˈfreɪd/",
+            "mean": "害怕；担心",
+            "audioStart": 39.18,
+            "audioEnd": 39.58
+          },
+          {
+            "word": "won't",
+            "ipa": "/woʊnt/",
+            "mean": "不会（will not 缩写）",
+            "audioStart": 40.1,
+            "audioEnd": 40.5
+          }
+        ],
+        "note": "won't 和 want 容易混：won't 是长元音 /oʊ/，口型更圆；How do you know 里 do you 弱读成 /dəjə/。"
+      },
+      {
+        "time": 43,
+        "end": 47,
+        "en": "I don't know. I'm just afraid he won't.",
+        "zh": "我不知道。我就是怕他不肯。",
+        "vocab": [
+          {
+            "word": "just",
+            "ipa": "/dʒʌst/",
+            "mean": "只是；就是",
+            "audioStart": 45.68,
+            "audioEnd": 46.0
+          }
+        ],
+        "note": "句尾 he won't 后面省略了 talk to me，英语口语常靠助动词收尾，避免重复。"
+      },
+      {
+        "time": 47,
+        "end": 51,
+        "en": "No offense, but aren't you a little old to be afraid?",
+        "zh": "无意冒犯，可你这把年纪还害怕，是不是有点太大了？",
+        "vocab": [
+          {
+            "word": "No offense",
+            "ipa": "/noʊ əˈfens/",
+            "mean": "无意冒犯",
+            "audioStart": 47.14,
+            "audioEnd": 48.06
+          },
+          {
+            "word": "a little old",
+            "ipa": "/ə ˈlɪɾl oʊld/",
+            "mean": "年纪有点大",
+            "audioStart": 49.0,
+            "audioEnd": 49.74
+          }
+        ],
+        "note": "No offense, but... 是说直话前的“软垫”；aren't you 连读成 /ˈɑːrntʃu/，little 的 t 闪音成 /ˈlɪɾl/。"
+      },
+      {
+        "time": 51,
+        "end": 56,
+        "en": "You can be a little old for a lot of things. You're never too old to be afraid.",
+        "zh": "很多事情你会嫌自己年纪大，但害怕这件事，多老都不嫌老。",
+        "vocab": [
+          {
+            "word": "a lot of",
+            "ipa": "/ə ˈlɑːɾə/",
+            "mean": "很多",
+            "audioStart": 52.62,
+            "audioEnd": 53.08
+          },
+          {
+            "word": "never too old",
+            "ipa": "/ˈnevər tuː oʊld/",
+            "mean": "永远不嫌老",
+            "audioStart": 54.24,
+            "audioEnd": 54.82
+          }
+        ],
+        "note": "a lot of 连读弱化成 /əˈlɑːɾə/（像 alotta）；重音落在 never 和 afraid 上，形成对比。"
+      },
+      {
+        "time": 55,
+        "end": 59,
+        "en": "That's true. I've always been afraid of our basement.",
+        "zh": "这倒是真的。我一直很怕我们家的地下室。",
+        "vocab": [
+          {
+            "word": "basement",
+            "ipa": "/ˈbeɪsmənt/",
+            "mean": "地下室",
+            "audioStart": 58.24,
+            "audioEnd": 58.9
+          },
+          {
+            "word": "always",
+            "ipa": "/ˈɔːlweɪz/",
+            "mean": "一直；总是",
+            "audioStart": 57.26,
+            "audioEnd": 57.66
+          }
+        ],
+        "note": "I've always been 里 I've 只剩轻轻的 /aɪv/；afraid of our 连读成 /əˈfreɪdəvaʊr/。"
+      },
+      {
+        "time": 59,
+        "end": 66,
+        "en": "It's dark, there's weird stuff down there, and it smells funny, that sort of thing. It's bothered me for years.",
+        "zh": "里面黑漆漆的，有些奇奇怪怪的东西，还有股怪味儿，诸如此类。这事困扰了我好多年。",
+        "vocab": [
+          {
+            "word": "weird stuff",
+            "ipa": "/wɪrd stʌf/",
+            "mean": "奇怪的东西",
+            "audioStart": 60.08,
+            "audioEnd": 60.84
+          },
+          {
+            "word": "smells funny",
+            "ipa": "/smelz ˈfʌni/",
+            "mean": "闻起来怪怪的",
+            "audioStart": 61.92,
+            "audioEnd": 62.84
+          },
+          {
+            "word": "bothered",
+            "ipa": "/ˈbɑːðərd/",
+            "mean": "困扰；烦扰",
+            "audioStart": 64.28,
+            "audioEnd": 64.94
+          }
+        ],
+        "note": "小孩式的列举：dark, weird stuff, smells funny，再用 that sort of thing 收尾表示“诸如此类”。funny 在这里是“怪”不是“好笑”。"
+      },
+      {
+        "time": 67,
+        "end": 68,
+        "en": "Basements are like that.",
+        "zh": "地下室都是那样的。",
+        "vocab": [
+          {
+            "word": "like that",
+            "ipa": "/laɪk ðæt/",
+            "mean": "那个样子",
+            "audioStart": 67.2,
+            "audioEnd": 67.78
+          }
+        ],
+        "note": "Basements are 连读，are 弱化成 /ər/，听上去像 basement's a。"
+      },
+      {
+        "time": 68,
+        "end": 74,
+        "en": "Then I made myself go down there to do some laundry, and I found out it's not so bad.",
+        "zh": "后来我逼着自己下去洗衣服，结果发现其实也没那么糟。",
+        "vocab": [
+          {
+            "word": "made myself",
+            "ipa": "/meɪd maɪˈself/",
+            "mean": "强迫自己",
+            "audioStart": 69.36,
+            "audioEnd": 70.08
+          },
+          {
+            "word": "do some laundry",
+            "ipa": "/duː səm ˈlɔːndri/",
+            "mean": "洗点衣服",
+            "audioStart": 70.62,
+            "audioEnd": 71.56
+          },
+          {
+            "word": "found out",
+            "ipa": "/faʊndaʊt/",
+            "mean": "发现",
+            "audioStart": 71.94,
+            "audioEnd": 72.66
+          }
+        ],
+        "note": "made myself 的 d 失爆；found out 连读成 /faʊndaʊt/；it's not so bad 是轻松安慰的语气。"
+      },
+      {
+        "time": 73,
+        "end": 79,
+        "en": "All this time I've been worrying about it, but if you turn on the lights, it's no big deal.",
+        "zh": "这么久以来我一直为它担心，可只要把灯打开，就根本没什么大不了的。",
+        "vocab": [
+          {
+            "word": "worrying",
+            "ipa": "/ˈwɜːriɪŋ/",
+            "mean": "担心",
+            "audioStart": 74.96,
+            "audioEnd": 75.44
+          },
+          {
+            "word": "turn on",
+            "ipa": "/tɜːrn ɑːn/",
+            "mean": "打开（灯）",
+            "audioStart": 76.36,
+            "audioEnd": 76.94
+          },
+          {
+            "word": "no big deal",
+            "ipa": "/noʊ bɪɡ diːl/",
+            "mean": "没什么大不了",
+            "audioStart": 77.66,
+            "audioEnd": 78.54
+          }
+        ],
+        "note": "turn on the 连成 /tɜːrnɑːnðə/；about it 的 t 闪音成 /əˈbaʊɾɪt/。这句是全场的比喻核心：开了灯，恐惧就消失。"
+      },
+      {
+        "time": 78,
+        "end": 83,
+        "en": "What's your point? — My point is you should call your son.",
+        "zh": "你想说什么？——我想说的是，你应该给你儿子打电话。",
+        "vocab": [
+          {
+            "word": "point",
+            "ipa": "/pɔɪnt/",
+            "mean": "要点；用意",
+            "audioStart": 79.46,
+            "audioEnd": 79.88
+          },
+          {
+            "word": "should",
+            "ipa": "/ʃʊd/",
+            "mean": "应该",
+            "audioStart": 81.54,
+            "audioEnd": 81.94
+          }
+        ],
+        "note": "What's your point? 语速快，your 弱读成 /jər/；Kevin 用 My point is... 原词接住对方的话，干脆利落。"
+      },
+      {
+        "time": 83,
+        "end": 87,
+        "en": "What if he won't talk to me? — At least you'll know.",
+        "zh": "要是他不肯跟我说话呢？——至少你就知道答案了。",
+        "vocab": [
+          {
+            "word": "What if",
+            "ipa": "/wʌt ɪf/",
+            "mean": "要是……怎么办",
+            "audioStart": 83.84,
+            "audioEnd": 84.68
+          },
+          {
+            "word": "At least",
+            "ipa": "/ət liːst/",
+            "mean": "至少",
+            "audioStart": 85.66,
+            "audioEnd": 86.32
+          }
+        ],
+        "note": "What if 连读成 /wʌɾɪf/；At least 的 at 弱读成 /ət/，重音在 least。"
+      },
+      {
+        "time": 87,
+        "end": 91,
+        "en": "Then you can stop worrying about it. And he won't have to be afraid anymore.",
+        "zh": "那你就不用再为这事担心了。而且他也不用再害怕了。",
+        "vocab": [
+          {
+            "word": "stop worrying",
+            "ipa": "/stɑːp ˈwɜːriɪŋ/",
+            "mean": "不再担心",
+            "audioStart": 87.6,
+            "audioEnd": 88.36
+          },
+          {
+            "word": "anymore",
+            "ipa": "/ˌeniˈmɔːr/",
+            "mean": "不再",
+            "audioStart": 90.34,
+            "audioEnd": 90.96
+          }
+        ],
+        "note": "can 弱读成 /kən/，不要误听成 can't；won't have to 的 t 几乎吞掉。"
+      },
+      {
+        "time": 91,
+        "end": 97,
+        "en": "I don't care how mad I was, I'd talk to my dad. Especially around the holidays.",
+        "zh": "不管我当时有多生气，我都会跟我爸说话的。尤其是在节日的时候。",
+        "vocab": [
+          {
+            "word": "mad",
+            "ipa": "/mæd/",
+            "mean": "生气（美式口语）",
+            "audioStart": 92.9,
+            "audioEnd": 93.32
+          },
+          {
+            "word": "Especially",
+            "ipa": "/ɪˈspeʃəli/",
+            "mean": "尤其",
+            "audioStart": 95.04,
+            "audioEnd": 95.7
+          },
+          {
+            "word": "holidays",
+            "ipa": "/ˈhɑːlədeɪz/",
+            "mean": "节假日（这里指圣诞期间）",
+            "audioStart": 96.02,
+            "audioEnd": 96.72
+          }
+        ],
+        "note": "I'd 和 I 几乎同音，靠语境判断是虚拟语气“我会”；mad 在美语里多指“生气”而非“疯”。"
+      }
+    ]
+  },
+  {
     "id": "day-25",
     "day": "Day 25",
     "title": "Park Bench Lesson: Art vs. Life (公园长椅：书本与真实人生)",
