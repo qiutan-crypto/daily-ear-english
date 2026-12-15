@@ -1,5 +1,676 @@
 [
   {
+    "id": "day-27",
+    "day": "Day 27",
+    "title": "A Dark Side (公路长谈：你有阴暗面吗)",
+    "show": "When Harry Met Sally...《当哈利遇到莎莉》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:04",
+    "clipStart": 36,
+    "clipEnd": 100,
+    "videoId": "mp8chvACVBk",
+    "keywords": [
+      {
+        "word": "to kill",
+        "ipa": "/tə kɪl/",
+        "meaning": "（时间）要打发；kill time 消磨时间",
+        "example": "We got eighteen hours to kill before we hit New York.",
+        "audioStart": 42.84,
+        "audioEnd": 43.36,
+        "audioKind": "word"
+      },
+      {
+        "word": "journalism school",
+        "ipa": "/ˈdʒɜːrnəlɪzəm skuːl/",
+        "meaning": "新闻学院",
+        "example": "Like, I'm going to journalism school to become a reporter.",
+        "audioStart": 54.08,
+        "audioEnd": 55.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "Suppose",
+        "ipa": "/səˈpoʊz/",
+        "meaning": "假设；要是……（= what if）",
+        "example": "Suppose nothing happens to you.",
+        "audioStart": 61.68,
+        "audioEnd": 62.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "hallway",
+        "ipa": "/ˈhɔːlweɪ/",
+        "meaning": "走廊；楼道",
+        "example": "…until the smell drifts into the hallway.",
+        "audioStart": 74.28,
+        "audioEnd": 75.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "cheerful",
+        "ipa": "/ˈtʃɪrfəl/",
+        "meaning": "快活的；兴高采烈的",
+        "example": "You're probably one of those cheerful people who dot their i's with little hearts.",
+        "audioStart": 83.32,
+        "audioEnd": 84.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "in case",
+        "ipa": "/ɪn keɪs/",
+        "meaning": "万一；以防",
+        "example": "That way, in case I die before I finish, I know how it ends.",
+        "audioStart": 92.64,
+        "audioEnd": 93.12,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 36,
+        "tag": "连读同化",
+        "title": "Why don't you tell me",
+        "desc": "don't you 中 /t/+/j/ 同化成 /tʃ/，读成 /ˈdoʊntʃə/；tell me 的 l 很轻，整句像 /waɪˈdoʊntʃə ˈtelmi/。",
+        "tip": "听法提示：/ˈdoʊntʃə/ 一出现，就是对方在提建议。",
+        "audioStart": 36,
+        "audioEnd": 37.1
+      },
+      {
+        "time": 45,
+        "tag": "弱读+闪音",
+        "title": "isn't even going to get us out of Chicago",
+        "desc": "going to 缩成 gonna /ˈɡʌnə/；get us out of 里三个 t 都变闪音或不爆破，连成 /ɡeɾəˈsaʊɾə/，语速极快。",
+        "tip": "听法提示：抓住重读的 even 和 Chicago，中间一串弱读按“gonna get-a-sout-a”整块听。",
+        "audioStart": 45.77,
+        "audioEnd": 47.98
+      },
+      {
+        "time": 50,
+        "tag": "吞音",
+        "title": "So something'll happen to you",
+        "desc": "something'll 的 'll 只剩一个模糊的 /əl/，跟 happen 的 h 挤在一起，听感几乎就是 something happen，连自动字幕都误识别成 happened。",
+        "tip": "听法提示：语境是推测将来（去纽约后会发生），所以要补出 will。",
+        "audioStart": 50.33,
+        "audioEnd": 52.26
+      },
+      {
+        "time": 63,
+        "tag": "连读",
+        "title": "Suppose you live out your whole life",
+        "desc": "live out 辅音接元音连成 /lɪˈvaʊt/，out 的 t 不爆破；whole 读 /hoʊl/，w 不发音。自动字幕把这里误听成 lived it。",
+        "tip": "听法提示：live out one's life 是固定搭配“度过一生”，听到 /lɪˈvaʊ/ 就往这个搭配上靠。",
+        "audioStart": 63.01,
+        "audioEnd": 64.86
+      },
+      {
+        "time": 77,
+        "tag": "h脱落",
+        "title": "That's what drew her to me",
+        "desc": "drew her 的 h 脱落，her 弱读成 /ər/，连成 /ˈdruːər/，听起来像 drewer to me；That's what 的 t 也不爆破 /ðæts wʌ/。",
+        "tip": "听法提示：代词 her/him/his 在句中常丢 h，听到奇怪的 -er 尾巴要想到 her。",
+        "audioStart": 77.13,
+        "audioEnd": 79.22
+      },
+      {
+        "time": 92,
+        "tag": "同化+连读",
+        "title": "in case I die before I finish",
+        "desc": "in case 中 n 被后面的 k 同化成 /ŋ/，读 /ɪŋˈkeɪs/；case I 连读成 /keɪsaɪ/，像一个词。",
+        "tip": "听法提示：in case 后面接的是“以防万一”的情况，听到 /ɪŋˈkeɪsaɪ/ 就准备听一个坏结果。",
+        "audioStart": 92.41,
+        "audioEnd": 94.42
+      }
+    ],
+    "transcript": [
+      {
+        "time": 36,
+        "end": 42,
+        "en": "Why don't you tell me the story of your life?",
+        "zh": "不如你给我讲讲你的人生故事吧？",
+        "vocab": [
+          {
+            "word": "story",
+            "ipa": "/ˈstɔːri/",
+            "mean": "故事",
+            "audioStart": 36.8,
+            "audioEnd": 37.2
+          },
+          {
+            "word": "life",
+            "ipa": "/laɪf/",
+            "mean": "人生；生活",
+            "audioStart": 39.92,
+            "audioEnd": 41.12
+          }
+        ],
+        "note": "Why don't you 连读成 /waɪˈdoʊntʃə/，是提建议的句式；story of your 中 of 弱读成 /ə/，像 /ˈstɔːriəjər/。"
+      },
+      {
+        "time": 40,
+        "end": 43,
+        "en": "The story of my life?",
+        "zh": "我的人生故事？",
+        "vocab": [
+          {
+            "word": "story",
+            "ipa": "/ˈstɔːri/",
+            "mean": "故事",
+            "audioStart": 40.92,
+            "audioEnd": 41.4
+          }
+        ],
+        "note": "莎莉重复对方的话并用升调，表示“你认真的吗”的惊讶。"
+      },
+      {
+        "time": 42,
+        "end": 46,
+        "en": "We got eighteen hours to kill before we hit New York.",
+        "zh": "到纽约之前我们还有十八个小时要打发呢。",
+        "vocab": [
+          {
+            "word": "kill",
+            "ipa": "/kɪl/",
+            "mean": "打发（时间）",
+            "audioStart": 42.96,
+            "audioEnd": 43.36
+          },
+          {
+            "word": "hit",
+            "ipa": "/hɪt/",
+            "mean": "到达（口语）",
+            "audioStart": 43.44,
+            "audioEnd": 43.8
+          }
+        ],
+        "note": "We got 是口语里的 We've got，have 完全省掉；hours to 的 /z/+/t/ 连在一起，to 弱读为 /tə/；hit New York 的 t 不爆破。"
+      },
+      {
+        "time": 45,
+        "end": 48,
+        "en": "The story of my life isn't even going to get us out of Chicago.",
+        "zh": "我的人生故事连出芝加哥都撑不到。",
+        "vocab": [
+          {
+            "word": "even",
+            "ipa": "/ˈiːvən/",
+            "mean": "甚至；连",
+            "audioStart": 46.2,
+            "audioEnd": 46.56
+          },
+          {
+            "word": "Chicago",
+            "ipa": "/ʃɪˈkɑːɡoʊ/",
+            "mean": "芝加哥",
+            "audioStart": 47.04,
+            "audioEnd": 47.76
+          }
+        ],
+        "note": "going to 实际读成 gonna /ˈɡʌnə/；get us out of 连成一串 /ɡeɾəˈsaʊɾəv/，t 都变成闪音。"
+      },
+      {
+        "time": 47,
+        "end": 51,
+        "en": "I mean, nothing's happened to me yet. That's why I'm going to New York.",
+        "zh": "我是说，我还什么事都没经历过呢。所以我才要去纽约。",
+        "vocab": [
+          {
+            "word": "nothing's",
+            "ipa": "/ˈnʌθɪŋz/",
+            "mean": "nothing has 的缩写",
+            "audioStart": 47.8,
+            "audioEnd": 48.36
+          },
+          {
+            "word": "yet",
+            "ipa": "/jet/",
+            "mean": "（否定句）还；尚未",
+            "audioStart": 48.72,
+            "audioEnd": 49.52
+          }
+        ],
+        "note": "nothing's 里的 's 是 has 不是 is；happened to 中 /d/ 与 /t/ 合并，只听到一个 /t/。"
+      },
+      {
+        "time": 50,
+        "end": 53,
+        "en": "So something'll happen to you?",
+        "zh": "所以你就会遇到点什么事？",
+        "vocab": [
+          {
+            "word": "something",
+            "ipa": "/ˈsʌmθɪŋ/",
+            "mean": "某事",
+            "audioStart": 50.8,
+            "audioEnd": 51.36
+          }
+        ],
+        "note": "something'll 的 'll 只是一个模糊的 /əl/，几乎被吞掉，听起来像 something happen；字幕甚至误识别成 happened。"
+      },
+      {
+        "time": 51,
+        "end": 53,
+        "en": "Yes.",
+        "zh": "对。",
+        "vocab": [
+          {
+            "word": "yes",
+            "ipa": "/jes/",
+            "mean": "是的",
+            "audioStart": 51.84,
+            "audioEnd": 52.32
+          }
+        ],
+        "note": "简短肯定，语气很笃定。"
+      },
+      {
+        "time": 52,
+        "end": 53,
+        "en": "Like what?",
+        "zh": "比如什么？",
+        "vocab": [
+          {
+            "word": "like",
+            "ipa": "/laɪk/",
+            "mean": "比如",
+            "audioStart": 52.12,
+            "audioEnd": 52.68
+          }
+        ],
+        "note": "Like what 是追问“举个例子”，what 的 t 不爆破，像 /laɪk wʌ/。"
+      },
+      {
+        "time": 53,
+        "end": 57,
+        "en": "Like, I'm going to journalism school to become a reporter.",
+        "zh": "比如，我要去读新闻学院，当一名记者。",
+        "vocab": [
+          {
+            "word": "journalism",
+            "ipa": "/ˈdʒɜːrnəlɪzəm/",
+            "mean": "新闻学",
+            "audioStart": 54.08,
+            "audioEnd": 54.76
+          },
+          {
+            "word": "reporter",
+            "ipa": "/rɪˈpɔːrɾər/",
+            "mean": "记者",
+            "audioStart": 55.32,
+            "audioEnd": 56.32
+          }
+        ],
+        "note": "journalism 重音在第一音节；reporter 的 t 在美音里变闪音 /ɾ/，听起来像 repor-der。"
+      },
+      {
+        "time": 56,
+        "end": 60,
+        "en": "So you can write about things that happen to other people.",
+        "zh": "这样你就可以写发生在别人身上的事了。",
+        "vocab": [
+          {
+            "word": "write about",
+            "ipa": "/raɪt əˈbaʊt/",
+            "mean": "写……的事",
+            "audioStart": 56.52,
+            "audioEnd": 57.08
+          },
+          {
+            "word": "other people",
+            "ipa": "/ˈʌðər ˈpiːpl/",
+            "mean": "别人",
+            "audioStart": 57.48,
+            "audioEnd": 59.08
+          }
+        ],
+        "note": "write about 连读成 /raɪɾəˈbaʊt/；can 弱读为 /kən/。哈利这句话带着讽刺：记者只能写别人的人生。"
+      },
+      {
+        "time": 60,
+        "end": 62,
+        "en": "That's one way to look at it.",
+        "zh": "这也算是一种看法吧。",
+        "vocab": [
+          {
+            "word": "look at",
+            "ipa": "/lʊk æt/",
+            "mean": "看待",
+            "audioStart": 60.88,
+            "audioEnd": 61.36
+          }
+        ],
+        "note": "look at it 三个词连成 /lʊkəɾɪt/，it 的 t 几乎不出声。莎莉语气有点不服气。"
+      },
+      {
+        "time": 61,
+        "end": 64,
+        "en": "Suppose nothing happens to you.",
+        "zh": "假设你什么事都没遇到。",
+        "vocab": [
+          {
+            "word": "suppose",
+            "ipa": "/səˈpoʊz/",
+            "mean": "假设",
+            "audioStart": 61.68,
+            "audioEnd": 62.24
+          },
+          {
+            "word": "happens",
+            "ipa": "/ˈhæpənz/",
+            "mean": "发生",
+            "audioStart": 62.28,
+            "audioEnd": 62.72
+          }
+        ],
+        "note": "suppose 第一音节弱读成 /sə/，重音在后；用 suppose 开头引出假设，相当于 what if。"
+      },
+      {
+        "time": 63,
+        "end": 66,
+        "en": "Suppose you live out your whole life and nothing happens.",
+        "zh": "假设你过完了一辈子，什么事都没发生。",
+        "vocab": [
+          {
+            "word": "live out",
+            "ipa": "/lɪv aʊt/",
+            "mean": "度过（一生）"
+          },
+          {
+            "word": "whole",
+            "ipa": "/hoʊl/",
+            "mean": "整个的",
+            "audioStart": 64.08,
+            "audioEnd": 64.48
+          }
+        ],
+        "note": "live out 连读成 /lɪˈvaʊt/，t 不爆破，自动字幕甚至听成了 lived it；whole 的 w 不发音，读 /hoʊl/。"
+      },
+      {
+        "time": 65,
+        "end": 69,
+        "en": "You never meet anybody, you never become anything, and finally you die.",
+        "zh": "你从没遇见什么人，也从没成为什么人物，最后你就死了。",
+        "vocab": [
+          {
+            "word": "anybody",
+            "ipa": "/ˈenibɑːdi/",
+            "mean": "任何人",
+            "audioStart": 65.68,
+            "audioEnd": 66.32
+          },
+          {
+            "word": "become",
+            "ipa": "/bɪˈkʌm/",
+            "mean": "成为",
+            "audioStart": 66.48,
+            "audioEnd": 67.04
+          },
+          {
+            "word": "finally",
+            "ipa": "/ˈfaɪnəli/",
+            "mean": "最后",
+            "audioStart": 67.36,
+            "audioEnd": 67.84
+          }
+        ],
+        "note": "排比句 you never…you never…，重音落在 never 和 meet / become 上；finally 读成三个音节 /ˈfaɪnəli/。"
+      },
+      {
+        "time": 68,
+        "end": 76,
+        "en": "One of those New York deaths where nobody notices for two weeks until the smell drifts into the hallway.",
+        "zh": "就是那种纽约式的死法——两个星期都没人发现，直到臭味飘进楼道。",
+        "vocab": [
+          {
+            "word": "notices",
+            "ipa": "/ˈnoʊɾɪsɪz/",
+            "mean": "注意到",
+            "audioStart": 69.56,
+            "audioEnd": 70.2
+          },
+          {
+            "word": "smell",
+            "ipa": "/smel/",
+            "mean": "气味；臭味",
+            "audioStart": 70.84,
+            "audioEnd": 71.32
+          },
+          {
+            "word": "hallway",
+            "ipa": "/ˈhɔːlweɪ/",
+            "mean": "走廊；楼道",
+            "audioStart": 74.28,
+            "audioEnd": 75.48
+          }
+        ],
+        "note": "One of those 连读为 /wʌnəvðoʊz/；drifts into the 的 /ts/ 接元音连读；最后 hallway 前有停顿，是哈利故意制造的黑色幽默效果。"
+      },
+      {
+        "time": 75,
+        "end": 78,
+        "en": "Amanda mentioned you had a dark side.",
+        "zh": "阿曼达说过你有阴暗面。",
+        "vocab": [
+          {
+            "word": "mentioned",
+            "ipa": "/ˈmenʃənd/",
+            "mean": "提到",
+            "audioStart": 75.84,
+            "audioEnd": 76.36
+          },
+          {
+            "word": "dark side",
+            "ipa": "/dɑːrk saɪd/",
+            "mean": "阴暗面",
+            "audioStart": 76.52,
+            "audioEnd": 77.56
+          }
+        ],
+        "note": "had a 连读成 /hædə/；dark side 中 /k/ 和 /s/ 相接，k 不完全爆破。"
+      },
+      {
+        "time": 77,
+        "end": 79,
+        "en": "That's what drew her to me.",
+        "zh": "她就是被这一点吸引的。",
+        "vocab": [
+          {
+            "word": "drew",
+            "ipa": "/druː/",
+            "mean": "吸引（draw 的过去式）",
+            "audioStart": 77.68,
+            "audioEnd": 78.12
+          }
+        ],
+        "note": "drew her 的 h 脱落，连成 /ˈdruːər/，所以自动字幕只听到 drew to me；draw sb to sb 意为“吸引某人”。"
+      },
+      {
+        "time": 78,
+        "end": 80,
+        "en": "Your dark side?",
+        "zh": "你的阴暗面？",
+        "vocab": [
+          {
+            "word": "dark side",
+            "ipa": "/dɑːrk saɪd/",
+            "mean": "阴暗面",
+            "audioStart": 78.8,
+            "audioEnd": 79.6
+          }
+        ],
+        "note": "升调反问，带点不以为然。"
+      },
+      {
+        "time": 79,
+        "end": 83,
+        "en": "Sure. Why, don't you have a dark side?",
+        "zh": "当然。怎么，你没有阴暗面吗？",
+        "vocab": [
+          {
+            "word": "sure",
+            "ipa": "/ʃʊr/",
+            "mean": "当然",
+            "audioStart": 79.4,
+            "audioEnd": 80.44
+          }
+        ],
+        "note": "这里的 Why 是语气词“怎么”，不是问原因；don't you have 连读成 /doʊntʃə hæv/。"
+      },
+      {
+        "time": 82,
+        "end": 87,
+        "en": "You know, you're probably one of those cheerful people who dot their i's with little hearts.",
+        "zh": "你知道吗，你大概就是那种开开心心、写字母 i 时把点画成小爱心的人。",
+        "vocab": [
+          {
+            "word": "cheerful",
+            "ipa": "/ˈtʃɪrfəl/",
+            "mean": "快活的；开朗的",
+            "audioStart": 83.32,
+            "audioEnd": 84.04
+          },
+          {
+            "word": "dot",
+            "ipa": "/dɑːt/",
+            "mean": "加点"
+          },
+          {
+            "word": "little hearts",
+            "ipa": "/ˈlɪɾl hɑːrts/",
+            "mean": "小爱心",
+            "audioStart": 84.8,
+            "audioEnd": 86.4
+          }
+        ],
+        "note": "probably 口语常缩成 /ˈprɑːbli/；dot their 的 t 不爆破；little 的 t 变闪音。自动字幕把 dot 误识别为 DTS。"
+      },
+      {
+        "time": 86,
+        "end": 90,
+        "en": "I have just as much of a dark side as the next person.",
+        "zh": "我的阴暗面跟别人一样多。",
+        "vocab": [
+          {
+            "word": "just as much",
+            "ipa": "/dʒʌst əz mʌtʃ/",
+            "mean": "一样多",
+            "audioStart": 86.72,
+            "audioEnd": 87.48
+          },
+          {
+            "word": "next person",
+            "ipa": "/nekst ˈpɜːrsən/",
+            "mean": "随便哪个人；别人",
+            "audioStart": 88.2,
+            "audioEnd": 89.04
+          }
+        ],
+        "note": "as much as 中两个 as 都弱读成 /əz/；the next person 是习语，意思是“任何一个普通人”。"
+      },
+      {
+        "time": 88,
+        "end": 91,
+        "en": "Oh, really?",
+        "zh": "哦，是吗？",
+        "vocab": [
+          {
+            "word": "really",
+            "ipa": "/ˈriːəli/",
+            "mean": "真的",
+            "audioStart": 89.04,
+            "audioEnd": 90.0
+          }
+        ],
+        "note": "Oh, really 用降—升调，表示怀疑，为下面的“炫耀阴暗面”铺垫。"
+      },
+      {
+        "time": 89,
+        "end": 93,
+        "en": "When I buy a new book, I always read the last page first.",
+        "zh": "我买了新书，总是先看最后一页。",
+        "vocab": [
+          {
+            "word": "last page",
+            "ipa": "/læst peɪdʒ/",
+            "mean": "最后一页",
+            "audioStart": 91.36,
+            "audioEnd": 92.12
+          },
+          {
+            "word": "first",
+            "ipa": "/fɜːrst/",
+            "mean": "首先",
+            "audioStart": 91.92,
+            "audioEnd": 92.56
+          }
+        ],
+        "note": "last page 中 /t/ 在 /p/ 前不爆破，像 /læs peɪdʒ/；buy a 滑音连接 /baɪjə/。"
+      },
+      {
+        "time": 92,
+        "end": 96,
+        "en": "That way, in case I die before I finish, I know how it ends.",
+        "zh": "这样，万一我没读完就死了，我也知道结局。",
+        "vocab": [
+          {
+            "word": "in case",
+            "ipa": "/ɪn keɪs/",
+            "mean": "万一；以防",
+            "audioStart": 92.64,
+            "audioEnd": 93.12
+          },
+          {
+            "word": "finish",
+            "ipa": "/ˈfɪnɪʃ/",
+            "mean": "读完；完成",
+            "audioStart": 93.72,
+            "audioEnd": 94.2
+          }
+        ],
+        "note": "in case 连成 /ɪŋˈkeɪs/，n 受 k 影响同化成 /ŋ/；how it ends 连读成 /haʊɪˈtendz/。"
+      },
+      {
+        "time": 95,
+        "end": 99,
+        "en": "That, my friend, is a dark side.",
+        "zh": "这个，朋友，才叫阴暗面。",
+        "vocab": [
+          {
+            "word": "friend",
+            "ipa": "/frend/",
+            "mean": "朋友",
+            "audioStart": 95.64,
+            "audioEnd": 96.28
+          }
+        ],
+        "note": "That 和 my friend 后都有停顿，is a dark side 重读 dark，语气得意。"
+      },
+      {
+        "time": 97,
+        "end": 100,
+        "en": "That doesn't mean you're deep or anything.",
+        "zh": "那也不代表你就很有深度什么的。",
+        "vocab": [
+          {
+            "word": "deep",
+            "ipa": "/diːp/",
+            "mean": "有深度的",
+            "audioStart": 98.64,
+            "audioEnd": 99.08
+          },
+          {
+            "word": "or anything",
+            "ipa": "/ɔːr ˈeniθɪŋ/",
+            "mean": "之类的",
+            "audioStart": 98.88,
+            "audioEnd": 99.68
+          }
+        ],
+        "note": "doesn't mean 的 t 不爆破，像 /ˈdʌzn miːn/；or anything 是口语尾巴“……之类的”，读得很快 /ɔːˈreniθɪŋ/。"
+      }
+    ]
+  },
+  {
     "id": "day-26",
     "day": "Day 26",
     "title": "Never Too Old to Be Afraid (教堂长椅：开灯就不怕了)",
