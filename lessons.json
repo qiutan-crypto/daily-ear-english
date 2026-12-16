@@ -1,5 +1,536 @@
 [
   {
+    "id": "day-28",
+    "day": "Day 28",
+    "title": "Amanda Meets Graham (深夜来客：艾瑞丝的哥哥)",
+    "show": "The Holiday《恋爱假期》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:08",
+    "clipStart": 118,
+    "clipEnd": 186,
+    "videoId": "iWjtrVwpygk",
+    "keywords": [
+      {
+        "word": "intrusion",
+        "ipa": "/ɪnˈtruːʒən/",
+        "meaning": "闯入；打扰",
+        "example": "Look, I'm sorry about the intrusion.",
+        "audioStart": 120.12,
+        "audioEnd": 121.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "respectable",
+        "ipa": "/rɪˈspektəbl/",
+        "meaning": "体面的；值得尊敬的",
+        "example": "I am in fact Iris's semi-respectable big brother.",
+        "audioStart": 125.56,
+        "audioEnd": 126.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "behind the wheel",
+        "ipa": "/bɪˈhaɪnd ðə wiːl/",
+        "meaning": "开车；握方向盘",
+        "example": "My little sister puts me up so I don't get behind the wheel.",
+        "audioStart": 137.88,
+        "audioEnd": 139.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "routine",
+        "ipa": "/ruːˈtiːn/",
+        "meaning": "惯例；例行公事",
+        "example": "But unfortunately it's become a bit of a routine.",
+        "audioStart": 142.6,
+        "audioEnd": 144.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "impression",
+        "ipa": "/ɪmˈpreʃən/",
+        "meaning": "印象",
+        "example": "We've made a great impression on you, haven't we?",
+        "audioStart": 163.4,
+        "audioEnd": 164.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "whim",
+        "ipa": "/wɪm/",
+        "meaning": "一时的念头；on a whim 一时兴起",
+        "example": "I came here on a stupid whim.",
+        "audioStart": 171.48,
+        "audioEnd": 172.0,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 121,
+        "tag": "连读",
+        "title": "Although I may not appear it",
+        "desc": "appear it 辅音 r 接元音连成 /əˈpɪərɪt/，not 的 t 不爆破；Although I 也连成 /ɔːlˈðoʊaɪ/，整句一口气说完。",
+        "tip": "听法提示：appear it = 看起来像（那样），it 指“体面的哥哥”这一身份。",
+        "audioStart": 121.09,
+        "audioEnd": 123.02
+      },
+      {
+        "time": 128,
+        "tag": "插入语",
+        "title": "on the rare, or lately not so rare, occasion",
+        "desc": "格雷厄姆在 rare 和 occasion 之间插入 or lately not so rare 自嘲，语调先降再抬回来；occasion 读 /əˈkeɪʒən/。",
+        "tip": "听法提示：听到 or 后面跟同一个词的反转，就是插入的补充说明，主干还没说完。",
+        "audioStart": 127.97,
+        "audioEnd": 131.26
+      },
+      {
+        "time": 132,
+        "tag": "英式俚语",
+        "title": "get inordinately pissed",
+        "desc": "英式口语里 pissed /pɪst/ 指“喝醉”，美式里却是“生气”；inordinately /ɪˈnɔːrdɪnətli/ = 过度地，书面词配俚语，形成英式幽默。",
+        "tip": "听法提示：前面提到 pub，后面讲 behind the wheel，可以确定 pissed 是“醉了”。",
+        "audioStart": 132.21,
+        "audioEnd": 135.82
+      },
+      {
+        "time": 135,
+        "tag": "短语连读",
+        "title": "my little sister puts me up",
+        "desc": "puts me up 连读成 /pʊtsmiˈʌp/，put sb up = 留某人过夜；英音 little 的 t 清楚 /ˈlɪtl/，不是美音闪音。",
+        "tip": "听法提示：重音落在 up 上，是短语动词的典型重音位置。",
+        "audioStart": 135.17,
+        "audioEnd": 137.66
+      },
+      {
+        "time": 145,
+        "tag": "连读",
+        "title": "So how's it going so far",
+        "desc": "how's it 连成 /ˈhaʊzɪt/，going so 之间几乎无停顿；整句是美式寒暄 /soʊ ˈhaʊzɪt ˈɡoʊɪŋ soʊ ˈfɑːr/。",
+        "tip": "听法提示：抓住重读的 how's 和 far，中间都是轻声。",
+        "audioStart": 145.57,
+        "audioEnd": 148.38
+      },
+      {
+        "time": 167,
+        "tag": "固定表达",
+        "title": "I'm not quite myself right now",
+        "desc": "not quite myself = 状态不对、不像平时的自己；quite myself 连读 /kwaɪtmaɪˈself/，quite 的 t 不爆破。",
+        "tip": "听法提示：myself 重音在 self，听到 /maɪˈself/ 就知道是在说自己的状态。",
+        "audioStart": 167.89,
+        "audioEnd": 170.14
+      }
+    ],
+    "transcript": [
+      {
+        "time": 118,
+        "end": 122,
+        "en": "Look, I'm sorry about the intrusion.",
+        "zh": "听着，很抱歉闯进来打扰你。",
+        "vocab": [
+          {
+            "word": "sorry",
+            "ipa": "/ˈsɑːri/",
+            "mean": "抱歉",
+            "audioStart": 119.48,
+            "audioEnd": 120.0
+          },
+          {
+            "word": "intrusion",
+            "ipa": "/ɪnˈtruːʒən/",
+            "mean": "闯入；打扰",
+            "audioStart": 120.12,
+            "audioEnd": 121.52
+          }
+        ],
+        "note": "Look 开头是英式口语里“听我解释”的语气词；sorry about the 连读，the 弱读成 /ðə/，重音落在 intrusion 的 tru 上。"
+      },
+      {
+        "time": 121,
+        "end": 129,
+        "en": "Although I may not appear it, I am in fact Iris's semi-respectable big brother.",
+        "zh": "虽然我看起来不像，但我其实是艾瑞丝那个还算体面的哥哥。",
+        "vocab": [
+          {
+            "word": "appear",
+            "ipa": "/əˈpɪr/",
+            "mean": "看起来；显得",
+            "audioStart": 122.12,
+            "audioEnd": 122.64
+          },
+          {
+            "word": "respectable",
+            "ipa": "/rɪˈspektəbl/",
+            "mean": "体面的；值得尊敬的",
+            "audioStart": 125.56,
+            "audioEnd": 126.4
+          },
+          {
+            "word": "brother",
+            "ipa": "/ˈbrʌðər/",
+            "mean": "哥哥；兄弟",
+            "audioStart": 126.72,
+            "audioEnd": 128.08
+          }
+        ],
+        "note": "appear it 连读成 /əˈpɪərɪt/；in fact 重读 fact 表示“事实上”；Iris's 读 /ˈaɪrɪsɪz/，后面 semi 停顿一下，是自嘲式的插入。"
+      },
+      {
+        "time": 127,
+        "end": 140,
+        "en": "But on the rare, or lately not so rare, occasion that I frequent the local pub and get inordinately pissed, my little sister puts me up so I don't get behind the wheel.",
+        "zh": "不过在少数——或者说最近也不算少数——的场合，我去本地酒吧喝得烂醉，我妹妹就会收留我过夜，免得我酒后开车。",
+        "vocab": [
+          {
+            "word": "frequent",
+            "ipa": "/friˈkwent/",
+            "mean": "常去（动词，重音在后）",
+            "audioStart": 131.24,
+            "audioEnd": 131.84
+          },
+          {
+            "word": "pissed",
+            "ipa": "/pɪst/",
+            "mean": "（英俚）喝醉的",
+            "audioStart": 134.36,
+            "audioEnd": 135.6
+          },
+          {
+            "word": "wheel",
+            "ipa": "/wiːl/",
+            "mean": "方向盘",
+            "audioStart": 138.28,
+            "audioEnd": 139.28
+          }
+        ],
+        "note": "长句带插入语 or lately not so rare，语调先降后回；frequent 作动词时重音在后 /friˈkwent/；puts me up 连读 /pʊtsmiˈʌp/，意思是“留宿”。"
+      },
+      {
+        "time": 139,
+        "end": 142,
+        "en": "Pathetic explanation.",
+        "zh": "这解释真够可怜的。",
+        "vocab": [
+          {
+            "word": "pathetic",
+            "ipa": "/pəˈθetɪk/",
+            "mean": "可怜的；差劲的",
+            "audioStart": 139.08,
+            "audioEnd": 140.0
+          },
+          {
+            "word": "explanation",
+            "ipa": "/ˌekspləˈneɪʃən/",
+            "mean": "解释",
+            "audioStart": 139.8,
+            "audioEnd": 141.04
+          }
+        ],
+        "note": "英式自嘲，语调平平往下走；pathetic 的 t 在英音里清楚地读出来 /pəˈθetɪk/。"
+      },
+      {
+        "time": 140,
+        "end": 145,
+        "en": "But unfortunately it's become a bit of a routine.",
+        "zh": "可惜这已经快成了惯例。",
+        "vocab": [
+          {
+            "word": "unfortunately",
+            "ipa": "/ʌnˈfɔːrtʃənətli/",
+            "mean": "不幸地；可惜",
+            "audioStart": 141.08,
+            "audioEnd": 141.84
+          },
+          {
+            "word": "routine",
+            "ipa": "/ruːˈtiːn/",
+            "mean": "惯例；例行公事",
+            "audioStart": 142.6,
+            "audioEnd": 144.0
+          }
+        ],
+        "note": "a bit of a 连读成 /əˈbɪtəvə/，of 弱读成 /əv/，英音中 bit 的 t 清楚；重音落在 routine 的 tine 上。"
+      },
+      {
+        "time": 145,
+        "end": 151,
+        "en": "So how's it going so far? I mean, up until I showed up and ruined your night.",
+        "zh": "那到目前为止还顺利吗？我是说，在我出现搞砸你的夜晚之前。",
+        "vocab": [
+          {
+            "word": "so far",
+            "ipa": "/soʊ fɑːr/",
+            "mean": "到目前为止",
+            "audioStart": 146.68,
+            "audioEnd": 148.16
+          },
+          {
+            "word": "showed up",
+            "ipa": "/ʃoʊd ʌp/",
+            "mean": "出现；露面",
+            "audioStart": 149.0,
+            "audioEnd": 149.6
+          },
+          {
+            "word": "ruined",
+            "ipa": "/ˈruːɪnd/",
+            "mean": "毁了",
+            "audioStart": 149.56,
+            "audioEnd": 150.08
+          }
+        ],
+        "note": "how's it 连读成 /ˈhaʊzɪt/；showed up 连读成 /ʃoʊˈdʌp/；up until 的 p 和 u 相连 /ʌpənˈtɪl/。"
+      },
+      {
+        "time": 150,
+        "end": 155,
+        "en": "Well, it's, um... it's, it's not going so great.",
+        "zh": "嗯，这个……不太顺利。",
+        "vocab": [
+          {
+            "word": "going",
+            "ipa": "/ˈɡoʊɪŋ/",
+            "mean": "进展",
+            "audioStart": 153.48,
+            "audioEnd": 153.92
+          },
+          {
+            "word": "great",
+            "ipa": "/ɡreɪt/",
+            "mean": "很好的",
+            "audioStart": 153.88,
+            "audioEnd": 154.48
+          }
+        ],
+        "note": "阿曼达连说三个 it's 加 um，是犹豫、不好意思直说的语气；not going so great 是委婉地说“很糟”。"
+      },
+      {
+        "time": 154,
+        "end": 157,
+        "en": "Yeah, I'm leaving tomorrow on a noon plane.",
+        "zh": "是啊，我明天中午就坐飞机走了。",
+        "vocab": [
+          {
+            "word": "leaving",
+            "ipa": "/ˈliːvɪŋ/",
+            "mean": "离开",
+            "audioStart": 154.76,
+            "audioEnd": 155.28
+          },
+          {
+            "word": "noon",
+            "ipa": "/nuːn/",
+            "mean": "中午",
+            "audioStart": 155.56,
+            "audioEnd": 156.08
+          },
+          {
+            "word": "plane",
+            "ipa": "/pleɪn/",
+            "mean": "飞机",
+            "audioStart": 155.88,
+            "audioEnd": 156.56
+          }
+        ],
+        "note": "现在进行时表示已定的安排；on a noon 连读 /ɑːnəˈnuːn/，a 几乎听不见。"
+      },
+      {
+        "time": 156,
+        "end": 160,
+        "en": "Oh. When did you get here?",
+        "zh": "哦，你什么时候到的？",
+        "vocab": [
+          {
+            "word": "get here",
+            "ipa": "/ɡet hɪr/",
+            "mean": "到这儿",
+            "audioStart": 158.36,
+            "audioEnd": 159.28
+          }
+        ],
+        "note": "did you 连读成 /dɪdʒə/；get here 的 t 不爆破，h 弱化，像 /ɡeˈhɪə/。"
+      },
+      {
+        "time": 159,
+        "end": 163,
+        "en": "Um... about six hours ago.",
+        "zh": "嗯……大概六个小时前。",
+        "vocab": [
+          {
+            "word": "hours",
+            "ipa": "/ˈaʊərz/",
+            "mean": "小时",
+            "audioStart": 161.56,
+            "audioEnd": 162.0
+          },
+          {
+            "word": "ago",
+            "ipa": "/əˈɡoʊ/",
+            "mean": "以前",
+            "audioStart": 161.8,
+            "audioEnd": 162.96
+          }
+        ],
+        "note": "hours 的 h 不发音，读 /aʊərz/；six hours 连读成 /sɪkˈsaʊərz/。"
+      },
+      {
+        "time": 162,
+        "end": 166,
+        "en": "We've made a great impression on you, haven't we?",
+        "zh": "我们给你留下了“很棒”的印象，是吧？",
+        "vocab": [
+          {
+            "word": "impression",
+            "ipa": "/ɪmˈpreʃən/",
+            "mean": "印象",
+            "audioStart": 163.4,
+            "audioEnd": 164.0
+          }
+        ],
+        "note": "英式反语加反义疑问句 haven't we，语调下降表示自嘲；made a 连读成 /meɪdə/，impression on 连读 /ɪmˈpreʃənɑn/。"
+      },
+      {
+        "time": 165,
+        "end": 170,
+        "en": "No, it's not that. It's just that, you know, I'm not quite myself right now.",
+        "zh": "不，不是那样。只是，你知道的，我现在有点不在状态。",
+        "vocab": [
+          {
+            "word": "quite",
+            "ipa": "/kwaɪt/",
+            "mean": "完全；十分",
+            "audioStart": 168.6,
+            "audioEnd": 169.04
+          },
+          {
+            "word": "myself",
+            "ipa": "/maɪˈself/",
+            "mean": "我自己",
+            "audioStart": 168.84,
+            "audioEnd": 169.52
+          }
+        ],
+        "note": "not quite myself 是固定说法“状态不对、不像平时的自己”；it's not that 的 t 都不爆破，读得很快 /ɪtsnɑˈðæt/。"
+      },
+      {
+        "time": 169,
+        "end": 173,
+        "en": "I, I came here on a stupid whim.",
+        "zh": "我……我是一时冲动才来的。",
+        "vocab": [
+          {
+            "word": "stupid",
+            "ipa": "/ˈstuːpɪd/",
+            "mean": "愚蠢的",
+            "audioStart": 171.0,
+            "audioEnd": 171.68
+          },
+          {
+            "word": "whim",
+            "ipa": "/wɪm/",
+            "mean": "一时的念头",
+            "audioStart": 171.48,
+            "audioEnd": 172.0
+          }
+        ],
+        "note": "on a 弱读成 /ɑnə/；on a whim 是固定搭配“一时兴起”，中间插了 stupid 加强自责。"
+      },
+      {
+        "time": 171,
+        "end": 177,
+        "en": "Honestly, I've never thought about anything less. It's very unlike me.",
+        "zh": "说真的，我从没这么不过脑子过。这一点都不像我。",
+        "vocab": [
+          {
+            "word": "Honestly",
+            "ipa": "/ˈɑːnɪstli/",
+            "mean": "老实说",
+            "audioStart": 171.8,
+            "audioEnd": 172.4
+          },
+          {
+            "word": "unlike",
+            "ipa": "/ʌnˈlaɪk/",
+            "mean": "不像……的",
+            "audioStart": 174.76,
+            "audioEnd": 175.28
+          }
+        ],
+        "note": "honestly 的 h 不发音；thought about 连读 /θɔːtəˈbaʊt/；unlike me 重读 un-，强调“不像我”。"
+      },
+      {
+        "time": 175,
+        "end": 181,
+        "en": "Would you like something to drink? Glass of water?",
+        "zh": "你想喝点什么吗？一杯水？",
+        "vocab": [
+          {
+            "word": "drink",
+            "ipa": "/drɪŋk/",
+            "mean": "喝；饮料",
+            "audioStart": 176.92,
+            "audioEnd": 178.32
+          },
+          {
+            "word": "water",
+            "ipa": "/ˈwɔːtə/",
+            "mean": "水",
+            "audioStart": 178.68,
+            "audioEnd": 180.08
+          }
+        ],
+        "note": "Would you 连读成 /wʊdʒə/；Glass of water 省略了 a，英音 water 读 /ˈwɔːtə/，t 清楚、r 不卷。"
+      },
+      {
+        "time": 179,
+        "end": 184,
+        "en": "Tea? Wine, maybe?",
+        "zh": "茶？或者来点红酒？",
+        "vocab": [
+          {
+            "word": "Tea",
+            "ipa": "/tiː/",
+            "mean": "茶",
+            "audioStart": 179.96,
+            "audioEnd": 181.36
+          },
+          {
+            "word": "Wine",
+            "ipa": "/waɪn/",
+            "mean": "葡萄酒",
+            "audioStart": 181.56,
+            "audioEnd": 182.08
+          }
+        ],
+        "note": "一连串单词用升调逐个询问，是招待客人的常见说法；maybe 放句尾，语气更随意。"
+      },
+      {
+        "time": 183,
+        "end": 186,
+        "en": "I think there's a bottle of brandy.",
+        "zh": "我记得这儿还有一瓶白兰地。",
+        "vocab": [
+          {
+            "word": "bottle",
+            "ipa": "/ˈbɑːtl/",
+            "mean": "瓶",
+            "audioStart": 183.8,
+            "audioEnd": 184.24
+          },
+          {
+            "word": "brandy",
+            "ipa": "/ˈbrændi/",
+            "mean": "白兰地",
+            "audioStart": 184.2,
+            "audioEnd": 185.6
+          }
+        ],
+        "note": "there's a 连读 /ðerzə/；bottle of 英音读 /ˈbɒtləv/，t 清楚，of 弱读。"
+      }
+    ]
+  },
+  {
     "id": "day-27",
     "day": "Day 27",
     "title": "A Dark Side (公路长谈：你有阴暗面吗)",
