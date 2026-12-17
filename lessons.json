@@ -1,5 +1,523 @@
 [
   {
+    "id": "day-29",
+    "day": "Day 29",
+    "title": "You Are a Princess (女王揭晓：米娅竟是王位继承人)",
+    "show": "The Princess Diaries《公主日记》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:09",
+    "clipStart": 76,
+    "clipEnd": 145,
+    "videoId": "tzg_SLZfVKI",
+    "keywords": [
+      {
+        "word": "nevertheless",
+        "ipa": "/ˌnevərðəˈles/",
+        "meaning": "然而；尽管如此",
+        "example": "Nevertheless, you are the princess, and I am Queen Clarisse Renaldi.",
+        "audioStart": 76.36,
+        "audioEnd": 77.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "heir",
+        "ipa": "/er/",
+        "meaning": "继承人（h 不发音，与 air 同音）",
+        "example": "Since your father died, you are the natural heir to the throne of Genovia.",
+        "audioStart": 90.24,
+        "audioEnd": 90.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "throne",
+        "ipa": "/θroʊn/",
+        "meaning": "王位；宝座",
+        "example": "But you are the legal heir, the only heir to the Genovian throne.",
+        "audioStart": 128.88,
+        "audioEnd": 129.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "invisible",
+        "ipa": "/ɪnˈvɪzəbl/",
+        "meaning": "隐形的；不被注意的",
+        "example": "My expectation in life is to be invisible, and I'm good at it.",
+        "audioStart": 116.96,
+        "audioEnd": 118.16,
+        "audioKind": "word"
+      },
+      {
+        "word": "expectation",
+        "ipa": "/ˌekspekˈteɪʃən/",
+        "meaning": "期望；预期",
+        "example": "Amelia, I had other expectations also.",
+        "audioStart": 120.6,
+        "audioEnd": 121.6,
+        "audioKind": "word"
+      },
+      {
+        "word": "challenge",
+        "ipa": "/ˈtʃælɪndʒ/",
+        "meaning": "挑战",
+        "example": "And we will accept the challenge of helping you become the princess that you are.",
+        "audioStart": 131.04,
+        "audioEnd": 131.6,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 84,
+        "tag": "语气强调",
+        "title": "Why on earth would you pick me",
+        "desc": "on earth 放在疑问词后表示“到底、究竟”，带着难以置信的语气；why on 连读 /waɪˈɑn/，would you 同化成 /wʊdʒə/。",
+        "tip": "听法提示：重音落在 earth 和 me 上，中间的 would you 轻而快。",
+        "audioStart": 84.37,
+        "audioEnd": 86.46
+      },
+      {
+        "time": 89,
+        "tag": "不发音字母",
+        "title": "the natural heir to the throne",
+        "desc": "heir 的 h 不发音，读 /er/，和 air 同音；natural 只读两个音节 /ˈnætʃrəl/，与 heir 连读成 /ˈnætʃrəˈler/。",
+        "tip": "听法提示：听到“像 air 的词”紧跟 to the throne，就是 heir（继承人）。",
+        "audioStart": 89.25,
+        "audioEnd": 91.42
+      },
+      {
+        "time": 94,
+        "tag": "对比重音",
+        "title": "royal by marriage",
+        "desc": "女王用对比句 I'm royal by marriage. You are royal by blood. 重音分别压在 marriage 与 blood 上；royal 读 /ˈrɔɪəl/，by 弱读 /bə/。",
+        "tip": "听法提示：两句结构一样，只要抓住最后的重读词就能听出对比。",
+        "audioStart": 94.33,
+        "audioEnd": 96.3
+      },
+      {
+        "time": 106,
+        "tag": "口语句式",
+        "title": "you have really got the wrong girl",
+        "desc": "have got 是口语里的“有/弄到”，have 几乎被吞成 /həv/；wrong girl 两个词都重读 /ˈrɔːŋ ˈɡɜːrl/，表示“你找错人了”。",
+        "tip": "听法提示：前面一连串 no no no 之后，重点在 wrong girl。",
+        "audioStart": 106.09,
+        "audioEnd": 108.42
+      },
+      {
+        "time": 110,
+        "tag": "连读",
+        "title": "not at Brownies",
+        "desc": "not at 中 t 在元音间变成闪音，连读成 /nɑːɾæt/；Brownies 是美国女童子军低龄组，Campfire Girls 也是少女营地组织。",
+        "tip": "听法提示：米娅说得结结巴巴 not at—not at，听到重复不要慌，后面才是内容。",
+        "audioStart": 110.05,
+        "audioEnd": 111.7
+      },
+      {
+        "time": 121,
+        "tag": "吞音",
+        "title": "in my wildest dreams",
+        "desc": "wildest 的 t 在 dreams 前吞掉，听起来像 /ˈwaɪldəs driːmz/；in my wildest dreams = 做梦都没想到。",
+        "tip": "听法提示：后面紧跟 I never expected，语义上就是“万万没想到”。",
+        "audioStart": 121.85,
+        "audioEnd": 123.86
+      }
+    ],
+    "transcript": [
+      {
+        "time": 76,
+        "end": 85,
+        "en": "Nevertheless, you are the princess, and I am Queen Clarisse Renaldi.",
+        "zh": "尽管如此，你就是公主，而我是克拉丽丝·雷纳尔迪女王。",
+        "vocab": [
+          {
+            "word": "nevertheless",
+            "ipa": "/ˌnevərðəˈles/",
+            "mean": "然而；尽管如此",
+            "audioStart": 76.36,
+            "audioEnd": 77.2
+          },
+          {
+            "word": "princess",
+            "ipa": "/ˈprɪnses/",
+            "mean": "公主",
+            "audioStart": 78.36,
+            "audioEnd": 79.56
+          },
+          {
+            "word": "queen",
+            "ipa": "/kwiːn/",
+            "mean": "女王",
+            "audioStart": 80.92,
+            "audioEnd": 82.12
+          }
+        ],
+        "note": "nevertheless 一字一顿地说，表示不管米娅怎么反应事实不变；and I am 连读 /ənˈaɪæm/，Queen 重读。"
+      },
+      {
+        "time": 84,
+        "end": 89,
+        "en": "Why on earth would you pick me to be your princess?",
+        "zh": "你到底为什么要选我当你的公主？",
+        "vocab": [
+          {
+            "word": "on earth",
+            "ipa": "/ɑn ɜːrθ/",
+            "mean": "到底；究竟",
+            "audioStart": 84.76,
+            "audioEnd": 85.52
+          },
+          {
+            "word": "pick",
+            "ipa": "/pɪk/",
+            "mean": "挑选",
+            "audioStart": 85.64,
+            "audioEnd": 86.08
+          }
+        ],
+        "note": "why on earth 是惊讶的追问；would you 同化成 /wʊdʒə/，pick me 连读 /ˈpɪkmi/。"
+      },
+      {
+        "time": 88,
+        "end": 95,
+        "en": "Since your father died, you are the natural heir to the throne of Genovia. That's our law.",
+        "zh": "自从你父亲去世，你就是吉诺维亚王位的天然继承人。这是我们的法律。",
+        "vocab": [
+          {
+            "word": "natural",
+            "ipa": "/ˈnætʃrəl/",
+            "mean": "天然的；理所当然的",
+            "audioStart": 89.84,
+            "audioEnd": 90.44
+          },
+          {
+            "word": "heir",
+            "ipa": "/er/",
+            "mean": "继承人",
+            "audioStart": 90.24,
+            "audioEnd": 90.72
+          },
+          {
+            "word": "throne",
+            "ipa": "/θroʊn/",
+            "mean": "王位",
+            "audioStart": 90.76,
+            "audioEnd": 91.2
+          }
+        ],
+        "note": "heir 的 h 不发音，与 natural 连读；heir to the 中 to the 弱读成 /tə ðə/。"
+      },
+      {
+        "time": 94,
+        "end": 99,
+        "en": "I'm royal by marriage. You are royal by blood.",
+        "zh": "我是因婚姻成为王室成员，而你是王室血统。",
+        "vocab": [
+          {
+            "word": "royal",
+            "ipa": "/ˈrɔɪəl/",
+            "mean": "王室的",
+            "audioStart": 94.56,
+            "audioEnd": 95.2
+          },
+          {
+            "word": "marriage",
+            "ipa": "/ˈmærɪdʒ/",
+            "mean": "婚姻",
+            "audioStart": 95.2,
+            "audioEnd": 96.08
+          },
+          {
+            "word": "blood",
+            "ipa": "/blʌd/",
+            "mean": "血统",
+            "audioStart": 97.56,
+            "audioEnd": 98.76
+          }
+        ],
+        "note": "对比句，重音在 marriage 和 blood；by 弱读成 /bə/。"
+      },
+      {
+        "time": 98,
+        "end": 102,
+        "en": "You can rule.",
+        "zh": "你可以统治（一个国家）。",
+        "vocab": [
+          {
+            "word": "rule",
+            "ipa": "/ruːl/",
+            "mean": "统治",
+            "audioStart": 100.2,
+            "audioEnd": 101.6
+          }
+        ],
+        "note": "can 弱读 /kən/，重音全落在 rule 上，语气庄重。"
+      },
+      {
+        "time": 102,
+        "end": 107,
+        "en": "Rule? Oh, no. Oh, no, no, no, no.",
+        "zh": "统治？哦，不。哦，不不不不。",
+        "vocab": [
+          {
+            "word": "rule",
+            "ipa": "/ruːl/",
+            "mean": "统治",
+            "audioStart": 102.28,
+            "audioEnd": 103.48
+          }
+        ],
+        "note": "米娅用升调重复 Rule? 表示震惊；一连串 no 越说越快，是慌张的拒绝。"
+      },
+      {
+        "time": 106,
+        "end": 109,
+        "en": "Now you have really got the wrong girl.",
+        "zh": "这下你真的找错人了。",
+        "vocab": [
+          {
+            "word": "wrong",
+            "ipa": "/rɔːŋ/",
+            "mean": "错误的",
+            "audioStart": 107.48,
+            "audioEnd": 107.88
+          },
+          {
+            "word": "girl",
+            "ipa": "/ɡɜːrl/",
+            "mean": "女孩",
+            "audioStart": 107.68,
+            "audioEnd": 108.2
+          }
+        ],
+        "note": "have 几乎吞掉，you have 听起来像 /juəv/；really 和 wrong girl 重读。"
+      },
+      {
+        "time": 107,
+        "end": 114,
+        "en": "I never led anybody. Not at—not at Brownies, not at Campfire Girls.",
+        "zh": "我从没领导过任何人。不管是在——在女童子军，还是在营火少女团都没有。",
+        "vocab": [
+          {
+            "word": "led",
+            "ipa": "/led/",
+            "mean": "领导（lead 的过去式）"
+          },
+          {
+            "word": "anybody",
+            "ipa": "/ˈenibɑːdi/",
+            "mean": "任何人",
+            "audioStart": 109.16,
+            "audioEnd": 109.88
+          }
+        ],
+        "note": "not at 闪音连读成 /nɑːɾæt/，米娅结巴重复，属于真实口语里的自我修正。"
+      },
+      {
+        "time": 113,
+        "end": 120,
+        "en": "Um, Queen Clarisse, my expectation in life is to be invisible, and I'm good at it.",
+        "zh": "呃，克拉丽丝女王，我人生的期望就是当个隐形人，而且我很擅长。",
+        "vocab": [
+          {
+            "word": "expectation",
+            "ipa": "/ˌekspekˈteɪʃən/",
+            "mean": "期望",
+            "audioStart": 115.44,
+            "audioEnd": 116.12
+          },
+          {
+            "word": "invisible",
+            "ipa": "/ɪnˈvɪzəbl/",
+            "mean": "隐形的",
+            "audioStart": 116.96,
+            "audioEnd": 118.16
+          },
+          {
+            "word": "good at",
+            "ipa": "/ɡʊd æt/",
+            "mean": "擅长",
+            "audioStart": 118.32,
+            "audioEnd": 118.88
+          }
+        ],
+        "note": "good at it 连读成 /ɡʊɾæɾɪt/，两个 t 都变闪音；invisible 重音在第二音节。"
+      },
+      {
+        "time": 119,
+        "end": 123,
+        "en": "Amelia, I had other expectations also.",
+        "zh": "艾米莉亚，我也曾有过别的期望。",
+        "vocab": [
+          {
+            "word": "expectations",
+            "ipa": "/ˌekspekˈteɪʃənz/",
+            "mean": "期望（复数）",
+            "audioStart": 120.6,
+            "audioEnd": 121.6
+          },
+          {
+            "word": "other",
+            "ipa": "/ˈʌðər/",
+            "mean": "别的",
+            "audioStart": 120.24,
+            "audioEnd": 120.8
+          }
+        ],
+        "note": "女王接过米娅的 expectation 一词回应，I had 中 had 弱读 /həd/；also 放句尾，语气温和。"
+      },
+      {
+        "time": 122,
+        "end": 126,
+        "en": "In my wildest dreams I never expected this to happen,",
+        "zh": "我做梦都没想到会发生这样的事，",
+        "vocab": [
+          {
+            "word": "wildest",
+            "ipa": "/ˈwaɪldɪst/",
+            "mean": "最狂野的",
+            "audioStart": 122.44,
+            "audioEnd": 123.08
+          },
+          {
+            "word": "dreams",
+            "ipa": "/driːmz/",
+            "mean": "梦",
+            "audioStart": 122.88,
+            "audioEnd": 123.64
+          },
+          {
+            "word": "expected",
+            "ipa": "/ɪkˈspektɪd/",
+            "mean": "预料",
+            "audioStart": 120.6,
+            "audioEnd": 121.6
+          }
+        ],
+        "note": "wildest 的 t 吞音；this to 中 to 弱读 /tə/。"
+      },
+      {
+        "time": 125,
+        "end": 130,
+        "en": "but you are the legal heir, the only heir to the Genovian throne,",
+        "zh": "但你是合法继承人，是吉诺维亚王位唯一的继承人，",
+        "vocab": [
+          {
+            "word": "legal",
+            "ipa": "/ˈliːɡl/",
+            "mean": "合法的",
+            "audioStart": 126.4,
+            "audioEnd": 126.96
+          },
+          {
+            "word": "only",
+            "ipa": "/ˈoʊnli/",
+            "mean": "唯一的",
+            "audioStart": 127.28,
+            "audioEnd": 128.04
+          },
+          {
+            "word": "Genovian",
+            "ipa": "/dʒəˈnoʊviən/",
+            "mean": "吉诺维亚的",
+            "audioStart": 128.32,
+            "audioEnd": 129.08
+          }
+        ],
+        "note": "legal heir、only heir 都是辅音接元音连读：/ˈliːɡler/、/ˈoʊnlier/；only 重读强调“唯一”。"
+      },
+      {
+        "time": 129,
+        "end": 135,
+        "en": "and we will accept the challenge of helping you become the princess that you are.",
+        "zh": "我们会接受挑战，帮助你成为你本来就是的那位公主。",
+        "vocab": [
+          {
+            "word": "accept",
+            "ipa": "/əkˈsept/",
+            "mean": "接受",
+            "audioStart": 130.6,
+            "audioEnd": 131.12
+          },
+          {
+            "word": "challenge",
+            "ipa": "/ˈtʃælɪndʒ/",
+            "mean": "挑战",
+            "audioStart": 131.04,
+            "audioEnd": 131.6
+          },
+          {
+            "word": "become",
+            "ipa": "/bɪˈkʌm/",
+            "mean": "成为",
+            "audioStart": 132.08,
+            "audioEnd": 132.52
+          }
+        ],
+        "note": "challenge of 连读 /ˈtʃælɪndʒəv/；the princess that you are 句尾 are 轻读下降，意味深长。"
+      },
+      {
+        "time": 134,
+        "end": 140,
+        "en": "Oh, I can give you books. You will study languages, history, art, political science.",
+        "zh": "哦，我可以给你书。你将学习语言、历史、艺术、政治学。",
+        "vocab": [
+          {
+            "word": "languages",
+            "ipa": "/ˈlæŋɡwɪdʒɪz/",
+            "mean": "语言",
+            "audioStart": 136.76,
+            "audioEnd": 137.6
+          },
+          {
+            "word": "history",
+            "ipa": "/ˈhɪstri/",
+            "mean": "历史",
+            "audioStart": 137.4,
+            "audioEnd": 138.04
+          },
+          {
+            "word": "political science",
+            "ipa": "/pəˈlɪtɪkl ˈsaɪəns/",
+            "mean": "政治学",
+            "audioStart": 138.2,
+            "audioEnd": 139.84
+          }
+        ],
+        "note": "列举时每个词都是平升调，最后 political science 降调表示列完；give you 同化成 /ˈɡɪvjə/。"
+      },
+      {
+        "time": 139,
+        "end": 145,
+        "en": "I can teach you to walk, talk, sit, stand, eat, dress like a princess.",
+        "zh": "我可以教你如何像公主一样走路、说话、坐、站、吃饭、穿衣。",
+        "vocab": [
+          {
+            "word": "teach",
+            "ipa": "/tiːtʃ/",
+            "mean": "教",
+            "audioStart": 139.96,
+            "audioEnd": 140.36
+          },
+          {
+            "word": "walk",
+            "ipa": "/wɔːk/",
+            "mean": "走路",
+            "audioStart": 140.6,
+            "audioEnd": 141.2
+          },
+          {
+            "word": "dress",
+            "ipa": "/dres/",
+            "mean": "穿衣",
+            "audioStart": 142.72,
+            "audioEnd": 143.4
+          }
+        ],
+        "note": "一串单音节动词快速列举，walk 的 l 不发音 /wɔːk/，talk 也是 /tɔːk/；like a 连读 /ˈlaɪkə/。"
+      }
+    ]
+  },
+  {
     "id": "day-28",
     "day": "Day 28",
     "title": "Amanda Meets Graham (深夜来客：艾瑞丝的哥哥)",
