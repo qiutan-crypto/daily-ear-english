@@ -1,5 +1,529 @@
 [
   {
+    "id": "day-30",
+    "day": "Day 30",
+    "title": "What Rita Wants (丽塔的理想男人：菲尔逐条对号入座)",
+    "show": "Groundhog Day《土拨鼠之日》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:11",
+    "clipStart": 57,
+    "clipEnd": 128,
+    "videoId": "iClIIg_YtAk",
+    "keywords": [
+      {
+        "word": "humble",
+        "ipa": "/ˈhʌmbl/",
+        "meaning": "谦虚的；谦逊的",
+        "example": "Well, first of all, he's too humble to know he's perfect.",
+        "audioStart": 69.32,
+        "audioEnd": 69.92,
+        "audioKind": "word"
+      },
+      {
+        "word": "supportive",
+        "ipa": "/səˈpɔːrtɪv/",
+        "meaning": "给予支持的；体贴的",
+        "example": "He's intelligent, supportive, funny.",
+        "audioStart": 76.28,
+        "audioEnd": 77.68,
+        "audioKind": "word"
+      },
+      {
+        "word": "courageous",
+        "ipa": "/kəˈreɪdʒəs/",
+        "meaning": "勇敢的",
+        "example": "He's romantic and courageous.",
+        "audioStart": 86.64,
+        "audioEnd": 87.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "sensitive",
+        "ipa": "/ˈsensətɪv/",
+        "meaning": "敏感的；善解人意的",
+        "example": "He's kind, sensitive, and gentle.",
+        "audioStart": 102.48,
+        "audioEnd": 103.44,
+        "audioKind": "word"
+      },
+      {
+        "word": "diapers",
+        "ipa": "/ˈdaɪpərz/",
+        "meaning": "尿布（英式叫 nappies）",
+        "example": "He likes animals and children, and he'll change poopy diapers.",
+        "audioStart": 114.12,
+        "audioEnd": 115.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "instrument",
+        "ipa": "/ˈɪnstrəmənt/",
+        "meaning": "乐器；工具",
+        "example": "Oh. And he plays an instrument and he loves his mother.",
+        "audioStart": 119.92,
+        "audioEnd": 120.72,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 63,
+        "tag": "连读",
+        "title": "What are you looking for",
+        "desc": "What are you 弱读连读成 /ˈwʌɾərjə/，t 变闪音；looking for 的 for 弱读 /fər/，整句听起来像 /ˈwʌɾərjə ˈlʊkɪŋfər/。",
+        "tip": "听法提示：只抓重读的 looking，前面一串轻音就是 What are you。",
+        "audioStart": 63.73,
+        "audioEnd": 65.98
+      },
+      {
+        "time": 67,
+        "tag": "吞音",
+        "title": "first of all",
+        "desc": "first 的 t 在 of 前吞掉，s 直接连到 of：/ˈfɜːrsəˈvɔːl/，听起来像“佛色沃”。",
+        "tip": "听法提示：这是固定开场词组，听到 /fɜːrsəv/ 就知道要开始列清单了。",
+        "audioStart": 67.93,
+        "audioEnd": 69.22
+      },
+      {
+        "time": 89,
+        "tag": "闪音",
+        "title": "He's got a good body",
+        "desc": "got a 中 t 夹在元音之间变成闪音，连读成 /ˈɡɑːɾə/，像“嘎了”；He's got = He has，口语常用。",
+        "tip": "听法提示：别找 t 的爆破音，got a good 听起来像 /ɡɑːɾəɡʊd/。",
+        "audioStart": 89.05,
+        "audioEnd": 90.9
+      },
+      {
+        "time": 90,
+        "tag": "弱读",
+        "title": "doesn't have to look in the mirror",
+        "desc": "doesn't 的 t 几乎不发音 /ˈdʌzən/；have to 读成 /ˈhæftə/（v 被后面的 t 同化成 f）；look in 连读 /lʊkɪn/。",
+        "tip": "听法提示：/ˈhæftə/ 是 have to 最常见的口语形式，听到就等于“必须”。",
+        "audioStart": 90.49,
+        "audioEnd": 92.34
+      },
+      {
+        "time": 114,
+        "tag": "h脱落",
+        "title": "Does he have to use the word",
+        "desc": "Does he 的 h 脱落，连读成 /ˈdʌzi/；have to 再次读成 /ˈhæftə/；use the 中 the 弱读 /ðə/。",
+        "tip": "听法提示：句首 /ˈdʌzi/ 就是 Does he，后面重读的是 poopy。",
+        "audioStart": 114.89,
+        "audioEnd": 117.38
+      },
+      {
+        "time": 123,
+        "tag": "同形异音",
+        "title": "I am really close on this one",
+        "desc": "close 作形容词“接近的”读 /kloʊs/，结尾是清音 s；作动词“关上”才读 /kloʊz/。really 拖长表示自我安慰。",
+        "tip": "听法提示：close 结尾若是嘶嘶的 /s/，意思就是“接近”。",
+        "audioStart": 123.61,
+        "audioEnd": 127.82
+      }
+    ],
+    "transcript": [
+      {
+        "time": 57,
+        "end": 61,
+        "en": "What I really want is someone like you.",
+        "zh": "我真正想要的，是像你这样的人。",
+        "vocab": [
+          {
+            "word": "really",
+            "ipa": "/ˈriːəli/",
+            "mean": "真正地",
+            "audioStart": 57.96,
+            "audioEnd": 58.36
+          },
+          {
+            "word": "someone",
+            "ipa": "/ˈsʌmwʌn/",
+            "mean": "某人",
+            "audioStart": 58.52,
+            "audioEnd": 59.0
+          }
+        ],
+        "note": "What I really want 是名词性从句作主语，重音在 really 和 you；want is 连读 /ˈwɑːnɪz/，someone like 自然衔接。"
+      },
+      {
+        "time": 61,
+        "end": 64,
+        "en": "Oh, please.",
+        "zh": "哦，得了吧。",
+        "vocab": [
+          {
+            "word": "please",
+            "ipa": "/pliːz/",
+            "mean": "得了吧（表示不信）",
+            "audioStart": 61.88,
+            "audioEnd": 63.08
+          }
+        ],
+        "note": "Oh, please 不是“请”，而是不屑、不相信的语气；please 拉长、语调下降。"
+      },
+      {
+        "time": 62,
+        "end": 69,
+        "en": "Well, why not? What are you looking for? Who is your perfect guy?",
+        "zh": "为什么不行呢？你在找什么样的人？你心目中的完美男人是谁？",
+        "vocab": [
+          {
+            "word": "looking for",
+            "ipa": "/ˈlʊkɪŋ fɔːr/",
+            "mean": "寻找",
+            "audioStart": 64.32,
+            "audioEnd": 65.76
+          },
+          {
+            "word": "perfect",
+            "ipa": "/ˈpɜːrfɪkt/",
+            "mean": "完美的",
+            "audioStart": 66.04,
+            "audioEnd": 67.16
+          },
+          {
+            "word": "guy",
+            "ipa": "/ɡaɪ/",
+            "mean": "男人；家伙",
+            "audioStart": 66.96,
+            "audioEnd": 68.16
+          }
+        ],
+        "note": "why not 连读 /waɪˈnɑːt/；What are you 弱读成 /ˈwʌɾərjə/，looking for 中 for 弱读 /fər/。"
+      },
+      {
+        "time": 67,
+        "end": 74,
+        "en": "Well, first of all, he's too humble to know he's perfect.",
+        "zh": "首先，他谦虚到不知道自己很完美。",
+        "vocab": [
+          {
+            "word": "first of all",
+            "ipa": "/ˌfɜːrst əv ˈɔːl/",
+            "mean": "首先",
+            "audioStart": 68.16,
+            "audioEnd": 69.0
+          },
+          {
+            "word": "humble",
+            "ipa": "/ˈhʌmbl/",
+            "mean": "谦虚的",
+            "audioStart": 69.32,
+            "audioEnd": 69.92
+          },
+          {
+            "word": "perfect",
+            "ipa": "/ˈpɜːrfɪkt/",
+            "mean": "完美的",
+            "audioStart": 66.04,
+            "audioEnd": 67.16
+          }
+        ],
+        "note": "first of all 连读成 /ˈfɜːrsəˈvɔːl/；too…to… 结构“太……以至于不……”；最后的 perfect 停顿后才说出。"
+      },
+      {
+        "time": 73,
+        "end": 76,
+        "en": "That's me.",
+        "zh": "那就是我。",
+        "vocab": [
+          {
+            "word": "me",
+            "ipa": "/miː/",
+            "mean": "我",
+            "audioStart": 73.84,
+            "audioEnd": 75.04
+          }
+        ],
+        "note": "That's 的 t 几乎不发音，听起来像 /ðæs/；me 重读，Phil 急着对号入座。"
+      },
+      {
+        "time": 74,
+        "end": 79,
+        "en": "He's intelligent, supportive, funny.",
+        "zh": "他聪明、体贴支持人、风趣。",
+        "vocab": [
+          {
+            "word": "intelligent",
+            "ipa": "/ɪnˈtelɪdʒənt/",
+            "mean": "聪明的",
+            "audioStart": 75.28,
+            "audioEnd": 76.48
+          },
+          {
+            "word": "supportive",
+            "ipa": "/səˈpɔːrtɪv/",
+            "mean": "给予支持的",
+            "audioStart": 76.28,
+            "audioEnd": 77.68
+          },
+          {
+            "word": "funny",
+            "ipa": "/ˈfʌni/",
+            "mean": "风趣的",
+            "audioStart": 77.48,
+            "audioEnd": 78.68
+          }
+        ],
+        "note": "三个形容词并列，每个词后略停、语调平升，最后 funny 降调表示列举结束。"
+      },
+      {
+        "time": 78,
+        "end": 85,
+        "en": "Intelligent, supportive, funny... Me, me, me.",
+        "zh": "聪明、体贴、风趣……我，我，我。",
+        "vocab": [
+          {
+            "word": "intelligent",
+            "ipa": "/ɪnˈtelɪdʒənt/",
+            "mean": "聪明的",
+            "audioStart": 78.48,
+            "audioEnd": 79.2
+          },
+          {
+            "word": "supportive",
+            "ipa": "/səˈpɔːrtɪv/",
+            "mean": "给予支持的",
+            "audioStart": 79.0,
+            "audioEnd": 80.4
+          }
+        ],
+        "note": "Phil 像在核对清单一样重复，每说一个 me 就是在给自己打勾，语气夸张搞笑。"
+      },
+      {
+        "time": 84,
+        "end": 88,
+        "en": "He's romantic and courageous.",
+        "zh": "他浪漫，而且勇敢。",
+        "vocab": [
+          {
+            "word": "romantic",
+            "ipa": "/roʊˈmæntɪk/",
+            "mean": "浪漫的",
+            "audioStart": 84.8,
+            "audioEnd": 85.8
+          },
+          {
+            "word": "courageous",
+            "ipa": "/kəˈreɪdʒəs/",
+            "mean": "勇敢的",
+            "audioStart": 86.64,
+            "audioEnd": 87.84
+          }
+        ],
+        "note": "courageous 重音在第二音节 /kəˈreɪ/，首音节弱读；romantic and 连读 /roʊˈmæntɪkən/。"
+      },
+      {
+        "time": 87,
+        "end": 90,
+        "en": "Me also.",
+        "zh": "我也是。",
+        "vocab": [
+          {
+            "word": "also",
+            "ipa": "/ˈɔːlsoʊ/",
+            "mean": "也",
+            "audioStart": 88.28,
+            "audioEnd": 89.48
+          }
+        ],
+        "note": "Me also 是故意不地道的说法（通常说 Me too），显出 Phil 的厚脸皮。"
+      },
+      {
+        "time": 89,
+        "end": 94,
+        "en": "He's got a good body, but he doesn't have to look in the mirror every two minutes.",
+        "zh": "他身材很好，但不会每两分钟就照一次镜子。",
+        "vocab": [
+          {
+            "word": "body",
+            "ipa": "/ˈbɑːdi/",
+            "mean": "身材",
+            "audioStart": 90.12,
+            "audioEnd": 90.68
+          },
+          {
+            "word": "mirror",
+            "ipa": "/ˈmɪrər/",
+            "mean": "镜子",
+            "audioStart": 91.6,
+            "audioEnd": 92.12
+          },
+          {
+            "word": "minutes",
+            "ipa": "/ˈmɪnɪts/",
+            "mean": "分钟",
+            "audioStart": 92.68,
+            "audioEnd": 93.88
+          }
+        ],
+        "note": "got a 闪音连读 /ˈɡɑːɾə/；doesn't have to 中 t 吞掉、have to 读 /ˈhæftə/；every two minutes 节奏均匀。"
+      },
+      {
+        "time": 93,
+        "end": 102,
+        "en": "I have a great body, and sometimes I go months without looking in the mirror.",
+        "zh": "我身材很棒，而且有时候我几个月都不照镜子。",
+        "vocab": [
+          {
+            "word": "great",
+            "ipa": "/ɡreɪt/",
+            "mean": "很棒的",
+            "audioStart": 94.24,
+            "audioEnd": 94.8
+          },
+          {
+            "word": "months",
+            "ipa": "/mʌnθs/",
+            "mean": "几个月",
+            "audioStart": 96.36,
+            "audioEnd": 97.48
+          },
+          {
+            "word": "without",
+            "ipa": "/wɪˈðaʊt/",
+            "mean": "没有",
+            "audioStart": 97.28,
+            "audioEnd": 98.68
+          }
+        ],
+        "note": "have a 连读 /ˈhævə/；months 的 th 和 s 连在一起，常简化成 /mʌns/；without looking 之间 Phil 停顿，像在想怎么圆。"
+      },
+      {
+        "time": 101,
+        "end": 108,
+        "en": "He's kind, sensitive, and gentle. He's not afraid to cry in front of me.",
+        "zh": "他善良、敏感又温柔。他不怕在我面前哭。",
+        "vocab": [
+          {
+            "word": "sensitive",
+            "ipa": "/ˈsensətɪv/",
+            "mean": "敏感的；体贴的",
+            "audioStart": 102.48,
+            "audioEnd": 103.44
+          },
+          {
+            "word": "gentle",
+            "ipa": "/ˈdʒentl/",
+            "mean": "温柔的",
+            "audioStart": 103.96,
+            "audioEnd": 105.16
+          },
+          {
+            "word": "afraid",
+            "ipa": "/əˈfreɪd/",
+            "mean": "害怕的",
+            "audioStart": 105.32,
+            "audioEnd": 105.8
+          }
+        ],
+        "note": "gentle 的 t 后接 /l/，读成 /ˈdʒenʔl/；in front of me 连读 /ɪnˈfrʌnəvmi/，t 吞掉。"
+      },
+      {
+        "time": 107,
+        "end": 111,
+        "en": "This is a man we're talking about, right?",
+        "zh": "我们说的是个男人，对吧？",
+        "vocab": [
+          {
+            "word": "talking about",
+            "ipa": "/ˈtɔːkɪŋ əˈbaʊt/",
+            "mean": "谈论",
+            "audioStart": 108.0,
+            "audioEnd": 109.24
+          }
+        ],
+        "note": "This is a 连读 /ˈðɪsɪzə/；we're 弱读 /wər/；about 的 t 吞掉；结尾 right 升调表示质疑。"
+      },
+      {
+        "time": 110,
+        "end": 116,
+        "en": "He likes animals and children, and he'll change poopy diapers.",
+        "zh": "他喜欢动物和小孩，还会换脏尿布。",
+        "vocab": [
+          {
+            "word": "animals",
+            "ipa": "/ˈænɪməlz/",
+            "mean": "动物",
+            "audioStart": 110.92,
+            "audioEnd": 111.92
+          },
+          {
+            "word": "poopy",
+            "ipa": "/ˈpuːpi/",
+            "mean": "沾了便便的（儿语）",
+            "audioStart": 113.04,
+            "audioEnd": 114.32
+          },
+          {
+            "word": "diapers",
+            "ipa": "/ˈdaɪpərz/",
+            "mean": "尿布",
+            "audioStart": 114.12,
+            "audioEnd": 115.32
+          }
+        ],
+        "note": "likes animals 连读 /laɪksˈænɪməlz/；and 弱读 /ən/；diapers 美式常读两个音节 /ˈdaɪpərz/。"
+      },
+      {
+        "time": 115,
+        "end": 119,
+        "en": "Does he have to use the word \"poopy\"?",
+        "zh": "他非得用“便便”这个词吗？",
+        "vocab": [
+          {
+            "word": "word",
+            "ipa": "/wɜːrd/",
+            "mean": "词",
+            "audioStart": 116.16,
+            "audioEnd": 117.16
+          }
+        ],
+        "note": "Does he 中 h 脱落，连读成 /ˈdʌzi/；have to /ˈhæftə/；poopy 重读，Phil 嫌这个词幼稚。"
+      },
+      {
+        "time": 118,
+        "end": 125,
+        "en": "Oh. And he plays an instrument and he loves his mother.",
+        "zh": "哦，还有，他会弹一种乐器，而且很爱他妈妈。",
+        "vocab": [
+          {
+            "word": "instrument",
+            "ipa": "/ˈɪnstrəmənt/",
+            "mean": "乐器",
+            "audioStart": 119.92,
+            "audioEnd": 120.72
+          },
+          {
+            "word": "mother",
+            "ipa": "/ˈmʌðər/",
+            "mean": "母亲",
+            "audioStart": 122.84,
+            "audioEnd": 124.04
+          }
+        ],
+        "note": "plays an 连读 /pleɪzən/；instrument 中间的 r 和 m 读得很轻；loves his 中 h 脱落 /lʌvzɪz/。"
+      },
+      {
+        "time": 123,
+        "end": 128,
+        "en": "I am really close on this one.",
+        "zh": "这一条我也差得不远。",
+        "vocab": [
+          {
+            "word": "close",
+            "ipa": "/kloʊs/",
+            "mean": "接近的",
+            "audioStart": 124.8,
+            "audioEnd": 125.32
+          }
+        ],
+        "note": "close 作形容词读 /kloʊs/（清辅音 s），不要和动词 /kloʊz/ 混淆；really 拖长，自我安慰的语气。"
+      }
+    ]
+  },
+  {
     "id": "day-29",
     "day": "Day 29",
     "title": "You Are a Princess (女王揭晓：米娅竟是王位继承人)",
