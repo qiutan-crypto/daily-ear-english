@@ -1,5 +1,604 @@
 [
   {
+    "id": "day-31",
+    "day": "Day 31",
+    "title": "Meeting the Plastics (初见塑料姐妹：“周三穿粉色”的入团考验)",
+    "show": "Mean Girls《贱女孩》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:03",
+    "clipStart": 15,
+    "clipEnd": 78,
+    "videoId": "re5veV2F7eY",
+    "keywords": [
+      {
+        "word": "pretty",
+        "ipa": "/ˈprɪti/",
+        "meaning": "漂亮的；（副词）相当",
+        "example": "But you're, like, really pretty.",
+        "audioStart": 26.76,
+        "audioEnd": 27.34,
+        "audioKind": "word"
+      },
+      {
+        "word": "bracelet",
+        "ipa": "/ˈbreɪslət/",
+        "meaning": "手链；手镯",
+        "example": "Oh, my God, I love your bracelet.",
+        "audioStart": 35.04,
+        "audioEnd": 35.66,
+        "audioKind": "word"
+      },
+      {
+        "word": "adorable",
+        "ipa": "/əˈdɔːrəbl/",
+        "meaning": "可爱的；讨人喜欢的",
+        "example": "It's adorable. Oh, it's so fetch.",
+        "audioStart": 38.58,
+        "audioEnd": 39.26,
+        "audioKind": "word"
+      },
+      {
+        "word": "slang",
+        "ipa": "/slæŋ/",
+        "meaning": "俚语",
+        "example": "Oh, it's, like, slang. From England.",
+        "audioStart": 42.84,
+        "audioEnd": 43.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "privacy",
+        "ipa": "/ˈpraɪvəsi/",
+        "meaning": "隐私；私人空间",
+        "example": "Could you give us some privacy for, like, one second?",
+        "audioStart": 52.92,
+        "audioEnd": 53.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "invite",
+        "ipa": "/ɪnˈvaɪt/",
+        "meaning": "邀请",
+        "example": "We wanna invite you to have lunch with us every day for the rest of the week.",
+        "audioStart": 67.92,
+        "audioEnd": 68.3,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 16,
+        "tag": "俚语",
+        "title": "Shut up",
+        "desc": "这里不是“闭嘴”，而是“不会吧！真的假的！”，表示惊讶；连读成 /ʃʌˈɾʌp/，t 变闪音。Cady 当成字面意思，才有了后面的“I didn't say anything.”",
+        "tip": "听法提示：语调高扬、拖长的 shut up 多半是惊叹，而不是骂人。",
+        "audioStart": 16.03,
+        "audioEnd": 18.36
+      },
+      {
+        "time": 28,
+        "tag": "语调",
+        "title": "So you agree",
+        "desc": "Regina 用陈述句下降调 /soʊ ju əˈɡriː↘/ 下结论，不是在提问，这是她给 Cady 设的话术陷阱：不管怎么回答都会被抓把柄。",
+        "tip": "听法提示：句末下降调 = 下结论；上扬调才是真正的问句。",
+        "audioStart": 28.39,
+        "audioEnd": 29.9
+      },
+      {
+        "time": 35,
+        "tag": "同化",
+        "title": "Where did you get it",
+        "desc": "did you 中 d+y 同化成 /dʒ/，读作 /ˈdɪdʒə/；get it 的 t 夹在元音之间变闪音 /ˈɡeɾɪt/，整句像 /wer ˈdɪdʒə ˈɡeɾɪt/。",
+        "tip": "听法提示：听到 /dɪdʒə/ 就还原成 did you。",
+        "audioStart": 35.23,
+        "audioEnd": 36.6
+      },
+      {
+        "time": 49,
+        "tag": "吞音",
+        "title": "you can't just ask people",
+        "desc": "can't 的 t 在 just 前吞掉，只剩 /kæn/；与 can /kən/ 的区别在元音：can't 是饱满的长 /æ/ 且重读，can 弱读成 /kən/。",
+        "tip": "听法提示：重读、元音饱满的 /kæn/ 就是否定的 can't。",
+        "audioStart": 49.63,
+        "audioEnd": 51.18
+      },
+      {
+        "time": 67,
+        "tag": "连读",
+        "title": "We wanna invite you",
+        "desc": "want to 缩成 wanna /ˈwɑːnə/；invite you 中 t+y 同化成 /tʃ/，读作 /ɪnˈvaɪtʃə/，整句像 /wi ˈwɑːnə ɪnˈvaɪtʃə/。",
+        "tip": "听法提示：/ˈvaɪtʃə/ = invite you，和 did you → /dɪdʒə/ 是同一规律。",
+        "audioStart": 67.33,
+        "audioEnd": 68.58
+      },
+      {
+        "time": 74,
+        "tag": "吞音",
+        "title": "On Wednesdays, we wear pink",
+        "desc": "Wednesday 拼写里的第一个 d 和第二个 e 都不发音，读 /ˈwenzdeɪz/；we wear 两个 w 连在一起 /wiˈwer/，重音落在 pink。",
+        "tip": "听法提示：别按拼写去找 /wed-nes/，听到 /ˈwenz/ 就是周三。",
+        "audioStart": 74.53,
+        "audioEnd": 77.48
+      }
+    ],
+    "transcript": [
+      {
+        "time": 16,
+        "end": 19,
+        "en": "Shut up.",
+        "zh": "不会吧！",
+        "vocab": [
+          {
+            "word": "Shut up",
+            "ipa": "/ʃʌt ʌp/",
+            "mean": "（口语）不会吧；真的假的",
+            "audioStart": 16.26,
+            "audioEnd": 18.14
+          }
+        ],
+        "note": "这里的 Shut up 不是让人闭嘴，而是表示惊讶“不会吧！”；shut up 连读 /ʃʌˈɾʌp/，t 变闪音。"
+      },
+      {
+        "time": 18,
+        "end": 21,
+        "en": "Shut up.",
+        "zh": "真的假的！",
+        "vocab": [
+          {
+            "word": "Shut up",
+            "ipa": "/ʃʌt ʌp/",
+            "mean": "（口语）真的假的",
+            "audioStart": 18.72,
+            "audioEnd": 20.72
+          }
+        ],
+        "note": "第二遍语调更高、拖得更长，惊讶加倍；up 的 p 几乎不爆破。"
+      },
+      {
+        "time": 20,
+        "end": 22,
+        "en": "I didn't say anything.",
+        "zh": "我什么都没说啊。",
+        "vocab": [
+          {
+            "word": "anything",
+            "ipa": "/ˈeniθɪŋ/",
+            "mean": "任何事",
+            "audioStart": 21.48,
+            "audioEnd": 21.86
+          }
+        ],
+        "note": "Cady 把 shut up 理解成字面意思“闭嘴”，于是一脸无辜；didn't 的 t 吞掉 /ˈdɪdn/，say anything 连读 /seɪˈjeniθɪŋ/。"
+      },
+      {
+        "time": 22,
+        "end": 23,
+        "en": "Home-schooled.",
+        "zh": "在家上学的。",
+        "vocab": [
+          {
+            "word": "Home-schooled",
+            "ipa": "/ˈhoʊm skuːld/",
+            "mean": "在家接受教育的"
+          }
+        ],
+        "note": "Gretchen 小声重复，重音在 home；schooled 结尾 -ed 读 /d/。"
+      },
+      {
+        "time": 23,
+        "end": 26,
+        "en": "That's really interesting. Thanks.",
+        "zh": "这真有意思。谢谢。",
+        "vocab": [
+          {
+            "word": "interesting",
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "mean": "有趣的",
+            "audioStart": 23.94,
+            "audioEnd": 25.28
+          }
+        ],
+        "note": "interesting 口语常读三音节 /ˈɪntrəstɪŋ/，中间的 e 不发音；Thanks 是 Regina 敷衍的结束语，语调下降。"
+      },
+      {
+        "time": 25,
+        "end": 28,
+        "en": "But you're, like, really pretty.",
+        "zh": "不过你，好像，长得挺漂亮的。",
+        "vocab": [
+          {
+            "word": "like",
+            "ipa": "/laɪk/",
+            "mean": "（填充词）好像，那个",
+            "audioStart": 26.28,
+            "audioEnd": 26.78
+          },
+          {
+            "word": "pretty",
+            "ipa": "/ˈprɪti/",
+            "mean": "漂亮的",
+            "audioStart": 26.76,
+            "audioEnd": 27.34
+          }
+        ],
+        "note": "like 是美国青少年口头禅，没有实义，只是停顿；pretty 中 tt 闪音化 /ˈprɪɾi/。"
+      },
+      {
+        "time": 27,
+        "end": 29,
+        "en": "Thank you.",
+        "zh": "谢谢。",
+        "vocab": [
+          {
+            "word": "Thank you",
+            "ipa": "/ˈθæŋk juː/",
+            "mean": "谢谢",
+            "audioStart": 27.14,
+            "audioEnd": 28.82
+          }
+        ],
+        "note": "Thank you 连读 /ˈθæŋkju/，k 和 y 紧贴在一起。"
+      },
+      {
+        "time": 28,
+        "end": 30,
+        "en": "So you agree.",
+        "zh": "所以你也同意喽。",
+        "vocab": [
+          {
+            "word": "agree",
+            "ipa": "/əˈɡriː/",
+            "mean": "同意",
+            "audioStart": 29.22,
+            "audioEnd": 29.68
+          }
+        ],
+        "note": "Regina 设的语言陷阱：So you agree 用陈述句、语调下降，像在下结论。"
+      },
+      {
+        "time": 29,
+        "end": 31,
+        "en": "What?",
+        "zh": "什么？",
+        "vocab": [
+          {
+            "word": "What",
+            "ipa": "/wʌt/",
+            "mean": "什么",
+            "audioStart": 29.48,
+            "audioEnd": 30.68
+          }
+        ],
+        "note": "Cady 没反应过来，What 语调上扬，t 几乎不爆破。"
+      },
+      {
+        "time": 30,
+        "end": 33,
+        "en": "You think you're really pretty.",
+        "zh": "你觉得自己真的很漂亮。",
+        "vocab": [
+          {
+            "word": "think",
+            "ipa": "/θɪŋk/",
+            "mean": "认为",
+            "audioStart": 30.9,
+            "audioEnd": 31.28
+          }
+        ],
+        "note": "you're 弱读成 /jər/，really pretty 两个重音连在一起，带着讽刺。"
+      },
+      {
+        "time": 32,
+        "end": 34,
+        "en": "Oh, I don't know…",
+        "zh": "哦，我也不知道……",
+        "vocab": [
+          {
+            "word": "don't know",
+            "ipa": "/doʊnt noʊ/",
+            "mean": "不知道",
+            "audioStart": 33.48,
+            "audioEnd": 33.86
+          }
+        ],
+        "note": "don't know 常吞掉 t，读成 /doʊnoʊ/，像“多no”；Cady 尴尬地犹豫。"
+      },
+      {
+        "time": 33,
+        "end": 37,
+        "en": "Oh, my God, I love your bracelet. Where did you get it?",
+        "zh": "天哪，我好喜欢你的手链。你在哪儿买的？",
+        "vocab": [
+          {
+            "word": "bracelet",
+            "ipa": "/ˈbreɪslət/",
+            "mean": "手链",
+            "audioStart": 35.04,
+            "audioEnd": 35.66
+          },
+          {
+            "word": "get it",
+            "ipa": "/ɡet ɪt/",
+            "mean": "买到；弄到",
+            "audioStart": 35.94,
+            "audioEnd": 36.38
+          }
+        ],
+        "note": "Gretchen 赶紧打圆场；love your 连读 /ˈlʌvjər/；did you 同化成 /ˈdɪdʒə/，get it 闪音化 /ˈɡeɾɪt/。"
+      },
+      {
+        "time": 36,
+        "end": 39,
+        "en": "Oh, my mom made it for me.",
+        "zh": "哦，是我妈妈给我做的。",
+        "vocab": [
+          {
+            "word": "made",
+            "ipa": "/meɪd/",
+            "mean": "制作（make 的过去式）",
+            "audioStart": 37.02,
+            "audioEnd": 37.46
+          }
+        ],
+        "note": "made it 连读 /ˈmeɪdɪt/，d 变闪音；for me 中 for 弱读 /fər/。"
+      },
+      {
+        "time": 37,
+        "end": 41,
+        "en": "It's adorable. Oh, it's so fetch.",
+        "zh": "太可爱了。哦，真是太 fetch 了。",
+        "vocab": [
+          {
+            "word": "adorable",
+            "ipa": "/əˈdɔːrəbl/",
+            "mean": "可爱的",
+            "audioStart": 38.58,
+            "audioEnd": 39.26
+          },
+          {
+            "word": "fetch",
+            "ipa": "/fetʃ/",
+            "mean": "（Gretchen 自创的俚语）酷，时髦",
+            "audioStart": 41.64,
+            "audioEnd": 42.32
+          }
+        ],
+        "note": "It's adorable 连读 /ɪtsəˈdɔːrəbl/；fetch 是 Gretchen 想推广的自创俚语，全片的梗。"
+      },
+      {
+        "time": 40,
+        "end": 43,
+        "en": "What is \"fetch\"?",
+        "zh": "fetch 是什么意思？",
+        "vocab": [
+          {
+            "word": "fetch",
+            "ipa": "/fetʃ/",
+            "mean": "（俚语）酷",
+            "audioStart": 41.64,
+            "audioEnd": 42.32
+          }
+        ],
+        "note": "Regina 一脸嫌弃，重音落在 fetch，语调下降。"
+      },
+      {
+        "time": 42,
+        "end": 45,
+        "en": "Oh, it's, like, slang. From England.",
+        "zh": "哦，这是，那个，俚语。英国那边的。",
+        "vocab": [
+          {
+            "word": "slang",
+            "ipa": "/slæŋ/",
+            "mean": "俚语",
+            "audioStart": 42.84,
+            "audioEnd": 43.4
+          },
+          {
+            "word": "England",
+            "ipa": "/ˈɪŋɡlənd/",
+            "mean": "英格兰",
+            "audioStart": 43.8,
+            "audioEnd": 44.38
+          }
+        ],
+        "note": "England 首音是 /ɪ/ 不是 /e/：/ˈɪŋɡlənd/；Gretchen 在硬圆，like 又是填充词。"
+      },
+      {
+        "time": 44,
+        "end": 49,
+        "en": "So if you're from Africa… why are you white?",
+        "zh": "那如果你是从非洲来的……你为什么是白人？",
+        "vocab": [
+          {
+            "word": "Africa",
+            "ipa": "/ˈæfrɪkə/",
+            "mean": "非洲",
+            "audioStart": 45.72,
+            "audioEnd": 46.4
+          },
+          {
+            "word": "white",
+            "ipa": "/waɪt/",
+            "mean": "白人的",
+            "audioStart": 47.46,
+            "audioEnd": 48.68
+          }
+        ],
+        "note": "Karen 的天真提问；if you're 弱读 /ɪfjər/，why are you 连读成 /waɪərjə/。"
+      },
+      {
+        "time": 48,
+        "end": 53,
+        "en": "Oh, my God, Karen, you can't just ask people why they're white.",
+        "zh": "天哪，Karen，你不能直接问别人为什么是白人。",
+        "vocab": [
+          {
+            "word": "can't",
+            "ipa": "/kænt/",
+            "mean": "不能",
+            "audioStart": 50.04,
+            "audioEnd": 50.36
+          },
+          {
+            "word": "just",
+            "ipa": "/dʒʌst/",
+            "mean": "就这样；直接",
+            "audioStart": 50.16,
+            "audioEnd": 50.6
+          }
+        ],
+        "note": "can't just 的 t 吞掉，读成 /kæn dʒʌst/，要靠 /æ/ 的长元音判断是否定；they're 弱读 /ðer/。"
+      },
+      {
+        "time": 51,
+        "end": 55,
+        "en": "Could you give us some privacy for, like, one second?",
+        "zh": "能给我们一点私人空间吗，就一秒钟？",
+        "vocab": [
+          {
+            "word": "privacy",
+            "ipa": "/ˈpraɪvəsi/",
+            "mean": "隐私；私人空间",
+            "audioStart": 52.92,
+            "audioEnd": 53.48
+          },
+          {
+            "word": "second",
+            "ipa": "/ˈsekənd/",
+            "mean": "秒；片刻",
+            "audioStart": 54.0,
+            "audioEnd": 54.38
+          }
+        ],
+        "note": "Could you 同化为 /ˈkʊdʒə/；give us 连读 /ˈɡɪvəs/；privacy 美式读 /ˈpraɪvəsi/（英式 /ˈprɪvəsi/）。"
+      },
+      {
+        "time": 54,
+        "end": 57,
+        "en": "Yeah, sure.",
+        "zh": "好的，没问题。",
+        "vocab": [
+          {
+            "word": "sure",
+            "ipa": "/ʃʊr/",
+            "mean": "当然",
+            "audioStart": 54.96,
+            "audioEnd": 56.36
+          }
+        ],
+        "note": "sure 美式读 /ʃʊr/ 或 /ʃɜːr/，短促友好。"
+      },
+      {
+        "time": 62,
+        "end": 67,
+        "en": "Okay, you should just know that we don't do this a lot, so this is, like, a really huge deal.",
+        "zh": "好吧，你要知道，我们可不常这么做，所以这真的是件大事。",
+        "vocab": [
+          {
+            "word": "huge deal",
+            "ipa": "/hjuːdʒ diːl/",
+            "mean": "大事",
+            "audioStart": 66.12,
+            "audioEnd": 66.86
+          },
+          {
+            "word": "a lot",
+            "ipa": "/ə lɑːt/",
+            "mean": "经常",
+            "audioStart": 64.8,
+            "audioEnd": 65.3
+          }
+        ],
+        "note": "should just 中 d 吞掉 /ʃʊdʒʌst/；this a lot 连读 /ðɪsəˈlɑːt/；huge deal 的 dʒ 和 d 紧接，重音在 huge。"
+      },
+      {
+        "time": 66,
+        "end": 72,
+        "en": "We wanna invite you to have lunch with us every day for the rest of the week.",
+        "zh": "我们想邀请你这周剩下的每一天都和我们一起吃午饭。",
+        "vocab": [
+          {
+            "word": "wanna",
+            "ipa": "/ˈwɑːnə/",
+            "mean": "想要（want to）"
+          },
+          {
+            "word": "invite",
+            "ipa": "/ɪnˈvaɪt/",
+            "mean": "邀请",
+            "audioStart": 67.92,
+            "audioEnd": 68.3
+          },
+          {
+            "word": "rest",
+            "ipa": "/rest/",
+            "mean": "剩余部分",
+            "audioStart": 70.32,
+            "audioEnd": 70.64
+          }
+        ],
+        "note": "wanna = want to；invite you 同化成 /ɪnˈvaɪtʃə/；rest of the 连读 /restəvðə/，of 弱读 /əv/。"
+      },
+      {
+        "time": 70,
+        "end": 74,
+        "en": "Oh, it's okay— coolness.",
+        "zh": "哦，好吧——酷。",
+        "vocab": [
+          {
+            "word": "coolness",
+            "ipa": "/ˈkuːlnəs/",
+            "mean": "（口语）酷，好的",
+            "audioStart": 72.6,
+            "audioEnd": 73.4
+          }
+        ],
+        "note": "coolness 在这里是 cool 的俏皮说法，相当于“好嘞”；it's okay 连读 /ɪtsoʊˈkeɪ/。"
+      },
+      {
+        "time": 73,
+        "end": 75,
+        "en": "So we'll see you tomorrow.",
+        "zh": "那我们明天见。",
+        "vocab": [
+          {
+            "word": "tomorrow",
+            "ipa": "/təˈmɑːroʊ/",
+            "mean": "明天",
+            "audioStart": 73.98,
+            "audioEnd": 74.96
+          }
+        ],
+        "note": "we'll 弱读 /wəl/；see you 连读 /ˈsiːjə/；tomorrow 首音节弱读 /tə/。"
+      },
+      {
+        "time": 74,
+        "end": 78,
+        "en": "On Wednesdays, we wear pink.",
+        "zh": "每周三，我们穿粉色。",
+        "vocab": [
+          {
+            "word": "Wednesdays",
+            "ipa": "/ˈwenzdeɪz/",
+            "mean": "每周三",
+            "audioStart": 75.48,
+            "audioEnd": 76.16
+          },
+          {
+            "word": "pink",
+            "ipa": "/pɪŋk/",
+            "mean": "粉色",
+            "audioStart": 76.26,
+            "audioEnd": 77.26
+          }
+        ],
+        "note": "Wednesday 的第一个 d 不发音：/ˈwenzdeɪ/；复数 Wednesdays 表示“每逢周三”；全片名台词，重音在 pink。"
+      }
+    ]
+  },
+  {
     "id": "day-30",
     "day": "Day 30",
     "title": "What Rita Wants (丽塔的理想男人：菲尔逐条对号入座)",
