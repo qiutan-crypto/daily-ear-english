@@ -1,5 +1,537 @@
 [
   {
+    "id": "day-32",
+    "day": "Day 32",
+    "title": "Could You Make Me a Woman? (哥哥帮丹尼尔变身“道菲尔太太”)",
+    "show": "Mrs. Doubtfire《窈窕奶爸》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:05",
+    "clipStart": 3,
+    "clipEnd": 68,
+    "videoId": "7hsAbjmNpKU",
+    "keywords": [
+      {
+        "word": "relax",
+        "ipa": "/rɪˈlæks/",
+        "meaning": "放松",
+        "example": "Don't whine. Just relax.",
+        "audioStart": 17.68,
+        "audioEnd": 18.56,
+        "audioKind": "word"
+      },
+      {
+        "word": "beauty",
+        "ipa": "/ˈbjuːti/",
+        "meaning": "美；美丽",
+        "example": "Just remember, pain is beauty.",
+        "audioStart": 20.6,
+        "audioEnd": 21.56,
+        "audioKind": "word"
+      },
+      {
+        "word": "shadow",
+        "ipa": "/ˈʃædoʊ/",
+        "meaning": "阴影；（five o'clock shadow）傍晚冒出的胡茬",
+        "example": "The man has five o'clock shadow at 8:30 a.m., and you're worried about strings?",
+        "audioStart": 30.28,
+        "audioEnd": 30.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "makeup",
+        "ipa": "/ˈmeɪkʌp/",
+        "meaning": "化妆；化妆品",
+        "example": "All right, we'll start with makeup.",
+        "audioStart": 33.84,
+        "audioEnd": 35.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "spackle",
+        "ipa": "/ˈspækəl/",
+        "meaning": "（用腻子）填补；（玩笑）厚涂粉底",
+        "example": "Don't worry, we'll just lightly spackle.",
+        "audioStart": 37.56,
+        "audioEnd": 38.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "fabulous",
+        "ipa": "/ˈfæbjələs/",
+        "meaning": "极好的；棒极了",
+        "example": "You know, I'm feeling fabulous because I met this beautiful Cuban.",
+        "audioStart": 58.36,
+        "audioEnd": 59.08,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 4,
+        "tag": "同化",
+        "title": "Could you make me a woman",
+        "desc": "could you 中 d+y 同化成 /dʒ/，读作 /ˈkʊdʒə/；make me a 连成 /ˈmeɪkmiə/，整句重音只落在 woman，听起来像 /ˈkʊdʒə ˈmeɪkmiə ˈwʊmən/。",
+        "tip": "听法提示：听到 /kʊdʒə/ 就还原成 could you，后面通常是请求。",
+        "audioStart": 4.45,
+        "audioEnd": 7.9
+      },
+      {
+        "time": 14,
+        "tag": "弱读",
+        "title": "Is this going to hurt",
+        "desc": "is this 连读 /ɪˈðɪs/；going to 在快速口语中弱化为 /ˈɡoʊɪŋ tə/ 甚至 /ˈɡʌnə/，只有 hurt /hɜːrt/ 重读并带上扬调。",
+        "tip": "听法提示：抓住句末唯一的重音词 hurt，前面的弱读部分自动补全。",
+        "audioStart": 14.65,
+        "audioEnd": 17.06
+      },
+      {
+        "time": 29,
+        "tag": "俚语",
+        "title": "five o'clock shadow",
+        "desc": "字面是“五点钟的阴影”，指男人早上刮过胡子、到傍晚又冒出的青色胡茬。five o'clock 连读 /faɪvəˈklɑːk/，o' 弱读成 /ə/。这里讽刺丹尼尔早上八点半就满脸胡茬。",
+        "tip": "听法提示：/faɪvəˈklɑːk ˈʃædoʊ/ 是固定说法，听到就想到“胡茬”。",
+        "audioStart": 29.41,
+        "audioEnd": 31.02
+      },
+      {
+        "time": 32,
+        "tag": "吞音",
+        "title": "All right, we'll start with makeup",
+        "desc": "all right 的 t 几乎不发音 /ɔːlˈraɪ/；we'll 弱读成 /wɪl/ 甚至 /wəl/；start with 的 t 只做口型不爆破 /stɑːr wɪθ/。",
+        "tip": "听法提示：all right 常常只剩 /ɔːˈraɪ/，别等那个 t。",
+        "audioStart": 32.69,
+        "audioEnd": 35.26
+      },
+      {
+        "time": 42,
+        "tag": "文化梗",
+        "title": "I'm ready for my close-up, Mr. DeMille",
+        "desc": "1950 年电影《日落大道》的经典结尾台词，女主角 Gloria Swanson 说的就是这一句。close-up 作名词读 /ˈkloʊsʌp/（s 清音），和动词 close /kloʊz/ 不同；for my 弱读 /fər maɪ/。",
+        "tip": "听法提示：上一句提到 Gloria Swanson，下一句就是她的名台词，前后呼应。",
+        "audioStart": 41.97,
+        "audioEnd": 46.06
+      },
+      {
+        "time": 61,
+        "tag": "连读",
+        "title": "Every night is like the Bay of Pigs",
+        "desc": "night is 中 t 夹在元音间变闪音 /ˈnaɪɾɪz/；Bay of 之间插入滑音 /j/，读作 /ˈbeɪjəv/，of 弱读成 /əv/。Bay of Pigs（猪湾事件）是 1961 年美国入侵古巴的失败行动，这里拿“古巴”开玩笑，形容夜生活很“激烈”。",
+        "tip": "听法提示：/ˈbeɪjəv ˈpɪɡz/ 一口气说完，重音在 Pigs。",
+        "audioStart": 61.57,
+        "audioEnd": 64.54
+      }
+    ],
+    "transcript": [
+      {
+        "time": 3,
+        "end": 8,
+        "en": "Daniel, hi. Could you make me a woman?",
+        "zh": "丹尼尔，嗨。你能把我变成一个女人吗？",
+        "vocab": [
+          {
+            "word": "make me",
+            "ipa": "/meɪk mi/",
+            "mean": "把我变成……",
+            "audioStart": 4.92,
+            "audioEnd": 5.4
+          }
+        ],
+        "note": "could you 同化成 /ˈkʊdʒə/；make me 两词连读，me 弱读 /mi/，重音落在 woman。"
+      },
+      {
+        "time": 7,
+        "end": 17,
+        "en": "Honey, I'm so happy. I knew you'd understand.",
+        "zh": "亲爱的，我太高兴了。我就知道你会理解的。",
+        "vocab": [
+          {
+            "word": "happy",
+            "ipa": "/ˈhæpi/",
+            "mean": "高兴的",
+            "audioStart": 10.6,
+            "audioEnd": 11.8
+          },
+          {
+            "word": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "mean": "理解",
+            "audioStart": 14.88,
+            "audioEnd": 16.08
+          }
+        ],
+        "note": "Frank 误会了弟弟的意思，语气夸张兴奋；you'd 弱读 /jəd/，d 与 understand 连在一起。"
+      },
+      {
+        "time": 15,
+        "end": 17,
+        "en": "Is this going to hurt?",
+        "zh": "这会疼吗？",
+        "vocab": [
+          {
+            "word": "hurt",
+            "ipa": "/hɜːrt/",
+            "mean": "疼；使受伤",
+            "audioStart": 16.24,
+            "audioEnd": 16.84
+          }
+        ],
+        "note": "is this 连读 /ɪˈðɪs/；going to 弱读成 /ˈɡoʊɪŋ tə/，句末 hurt 上扬表示担心。"
+      },
+      {
+        "time": 16,
+        "end": 19,
+        "en": "Don't whine. Just relax.",
+        "zh": "别抱怨了，放松点。",
+        "vocab": [
+          {
+            "word": "whine",
+            "ipa": "/waɪn/",
+            "mean": "抱怨；哼唧",
+            "audioStart": 16.96,
+            "audioEnd": 17.64
+          },
+          {
+            "word": "relax",
+            "ipa": "/rɪˈlæks/",
+            "mean": "放松",
+            "audioStart": 17.68,
+            "audioEnd": 18.56
+          }
+        ],
+        "note": "don't 的 t 吞掉 /doʊn/；just relax 中 just 的 t 也吞掉，读 /dʒʌs rɪˈlæks/。"
+      },
+      {
+        "time": 18,
+        "end": 20,
+        "en": "Are you sure?",
+        "zh": "你确定吗？",
+        "vocab": [
+          {
+            "word": "sure",
+            "ipa": "/ʃʊr/",
+            "mean": "确定的",
+            "audioStart": 18.64,
+            "audioEnd": 19.56
+          }
+        ],
+        "note": "are you 弱读成 /ər jə/，几乎只听到 sure 一个重音。"
+      },
+      {
+        "time": 19,
+        "end": 24,
+        "en": "Just remember, pain is beauty. Okay, here we go. Take a deep breath.",
+        "zh": "记住：美丽是要吃苦的。好，开始了。深呼吸。",
+        "vocab": [
+          {
+            "word": "pain",
+            "ipa": "/peɪn/",
+            "mean": "痛苦",
+            "audioStart": 20.04,
+            "audioEnd": 20.6
+          },
+          {
+            "word": "beauty",
+            "ipa": "/ˈbjuːti/",
+            "mean": "美",
+            "audioStart": 20.6,
+            "audioEnd": 21.56
+          },
+          {
+            "word": "breath",
+            "ipa": "/breθ/",
+            "mean": "呼吸",
+            "audioStart": 22.28,
+            "audioEnd": 23.28
+          }
+        ],
+        "note": "pain is 连读 /ˈpeɪnɪz/；beauty 的 t 变闪音 /ˈbjuːɾi/；take a 连读 /ˈteɪkə/。"
+      },
+      {
+        "time": 23,
+        "end": 27,
+        "en": "Instant eye lift. Oh!",
+        "zh": "瞬间提眼角。哇！",
+        "vocab": [
+          {
+            "word": "instant",
+            "ipa": "/ˈɪnstənt/",
+            "mean": "立即的；即时的",
+            "audioStart": 23.08,
+            "audioEnd": 23.8
+          },
+          {
+            "word": "lift",
+            "ipa": "/lɪft/",
+            "mean": "提升；拉提",
+            "audioStart": 23.88,
+            "audioEnd": 25.28
+          }
+        ],
+        "note": "instant 末尾 t 与 eye 之间几乎不爆破；eye lift 是美容术语“提眼术”。"
+      },
+      {
+        "time": 26,
+        "end": 30,
+        "en": "And you'll never see the strings. They'll be under the wig.",
+        "zh": "而且你绝对看不到那些线，它们会藏在假发下面。",
+        "vocab": [
+          {
+            "word": "strings",
+            "ipa": "/strɪŋz/",
+            "mean": "线；绳子",
+            "audioStart": 27.44,
+            "audioEnd": 27.96
+          },
+          {
+            "word": "wig",
+            "ipa": "/wɪɡ/",
+            "mean": "假发",
+            "audioStart": 28.44,
+            "audioEnd": 29.6
+          }
+        ],
+        "note": "and 弱读成 /ən/；you'll /jəl/、they'll /ðəl/ 都弱读，under the 连成 /ˈʌndərðə/。"
+      },
+      {
+        "time": 29,
+        "end": 34,
+        "en": "The man has five o'clock shadow at 8:30 a.m., and you're worried about strings?",
+        "zh": "这家伙早上八点半就冒出了“五点钟胡茬”，你还担心那些线？",
+        "vocab": [
+          {
+            "word": "shadow",
+            "ipa": "/ˈʃædoʊ/",
+            "mean": "阴影；胡茬",
+            "audioStart": 30.28,
+            "audioEnd": 30.8
+          },
+          {
+            "word": "worried",
+            "ipa": "/ˈwɜːrid/",
+            "mean": "担心的",
+            "audioStart": 31.6,
+            "audioEnd": 32.04
+          }
+        ],
+        "note": "five o'clock 连读 /faɪvəˈklɑːk/；worried about 连读 /ˈwɜːridəˈbaʊt/，about 的 t 吞掉。"
+      },
+      {
+        "time": 32,
+        "end": 36,
+        "en": "All right, we'll start with makeup.",
+        "zh": "好吧，我们先从化妆开始。",
+        "vocab": [
+          {
+            "word": "makeup",
+            "ipa": "/ˈmeɪkʌp/",
+            "mean": "化妆；化妆品",
+            "audioStart": 33.84,
+            "audioEnd": 35.04
+          }
+        ],
+        "note": "all right 的 t 几乎吞掉 /ɔːlˈraɪ/；we'll 弱读 /wɪl/；start with 的 t 不爆破。"
+      },
+      {
+        "time": 34,
+        "end": 37,
+        "en": "I'm not gonna wax.",
+        "zh": "我可不要脱毛。",
+        "vocab": [
+          {
+            "word": "wax",
+            "ipa": "/wæks/",
+            "mean": "（用蜡）脱毛",
+            "audioStart": 35.4,
+            "audioEnd": 36.56
+          }
+        ],
+        "note": "not gonna 中 not 的 t 吞掉 /nɑˈɡʌnə/；gonna = going to。"
+      },
+      {
+        "time": 36,
+        "end": 39,
+        "en": "Don't worry, we'll just lightly spackle.",
+        "zh": "别担心，我们就轻轻抹一层“腻子”。",
+        "vocab": [
+          {
+            "word": "lightly",
+            "ipa": "/ˈlaɪtli/",
+            "mean": "轻轻地",
+            "audioStart": 37.2,
+            "audioEnd": 37.76
+          },
+          {
+            "word": "spackle",
+            "ipa": "/ˈspækəl/",
+            "mean": "用腻子填补",
+            "audioStart": 37.56,
+            "audioEnd": 38.72
+          }
+        ],
+        "note": "spackle 原指填补墙缝的腻子，这里调侃粉底要厚厚地抹；lightly 的 t 不爆破 /ˈlaɪʔli/。"
+      },
+      {
+        "time": 38,
+        "end": 41,
+        "en": "I feel like Gloria Swanson.",
+        "zh": "我感觉自己像葛洛丽亚·斯旺森。",
+        "vocab": [
+          {
+            "word": "feel like",
+            "ipa": "/fiːl laɪk/",
+            "mean": "感觉像",
+            "audioStart": 38.6,
+            "audioEnd": 39.28
+          }
+        ],
+        "note": "feel like 两个 l 连在一起只读一次；Gloria Swanson 是《日落大道》的女主角。"
+      },
+      {
+        "time": 40,
+        "end": 43,
+        "en": "You look like her mother.",
+        "zh": "你看起来像她妈。",
+        "vocab": [
+          {
+            "word": "look like",
+            "ipa": "/lʊk laɪk/",
+            "mean": "看起来像",
+            "audioStart": 40.76,
+            "audioEnd": 41.24
+          }
+        ],
+        "note": "look like 的 k 不爆破；her 弱读成 /ər/，听起来像 /laɪkər/。"
+      },
+      {
+        "time": 42,
+        "end": 45,
+        "en": "I'm ready for my close-up, Mr. DeMille.",
+        "zh": "我准备好拍特写了，德米尔先生。",
+        "vocab": [
+          {
+            "word": "close-up",
+            "ipa": "/ˈkloʊsʌp/",
+            "mean": "特写镜头",
+            "audioStart": 42.96,
+            "audioEnd": 43.68
+          }
+        ],
+        "note": "经典电影台词（《日落大道》结尾）；close-up 作名词时 s 读清音 /s/，for my 弱读 /fər maɪ/。"
+      },
+      {
+        "time": 45,
+        "end": 53,
+        "en": "Okay, everyone. Let's pray.",
+        "zh": "好了，大家一起祈祷吧。",
+        "vocab": [
+          {
+            "word": "pray",
+            "ipa": "/preɪ/",
+            "mean": "祈祷",
+            "audioStart": 51.24,
+            "audioEnd": 52.44
+          }
+        ],
+        "note": "let's pray 中 s 和 p 连在一起 /letsˈpreɪ/；带着玩笑的夸张语气。"
+      },
+      {
+        "time": 52,
+        "end": 57,
+        "en": "I hope you are using Jungle Red, because that is the only color I love. Matches your lips.",
+        "zh": "希望你用的是“丛林红”，那是我唯一喜欢的颜色，跟你的嘴唇很配。",
+        "vocab": [
+          {
+            "word": "color",
+            "ipa": "/ˈkʌlər/",
+            "mean": "颜色",
+            "audioStart": 54.68,
+            "audioEnd": 55.16
+          },
+          {
+            "word": "matches",
+            "ipa": "/ˈmætʃɪz/",
+            "mean": "与……相配",
+            "audioStart": 55.8,
+            "audioEnd": 56.28
+          }
+        ],
+        "note": "Jungle Red 是一款经典口红色号；because 弱读 /bɪˈkəz/；matches your 连读 /ˈmætʃɪzjər/。"
+      },
+      {
+        "time": 56,
+        "end": 58,
+        "en": "God bless you.",
+        "zh": "上帝保佑你。",
+        "vocab": [
+          {
+            "word": "bless",
+            "ipa": "/bles/",
+            "mean": "保佑；祝福",
+            "audioStart": 56.92,
+            "audioEnd": 57.36
+          }
+        ],
+        "note": "God bless 中 d 和 b 相遇，d 不爆破 /ɡɑˈbles/；这里是表示感激的口头禅。"
+      },
+      {
+        "time": 57,
+        "end": 62,
+        "en": "You know, I'm feeling fabulous because I met this beautiful Cuban.",
+        "zh": "你知道吗，我感觉棒极了，因为我认识了一个帅气的古巴人。",
+        "vocab": [
+          {
+            "word": "fabulous",
+            "ipa": "/ˈfæbjələs/",
+            "mean": "极好的；棒极了",
+            "audioStart": 58.36,
+            "audioEnd": 59.08
+          },
+          {
+            "word": "Cuban",
+            "ipa": "/ˈkjuːbən/",
+            "mean": "古巴人",
+            "audioStart": 60.4,
+            "audioEnd": 61.2
+          }
+        ],
+        "note": "you know 弱读 /jə noʊ/ 作填充语；met this 中 t 不爆破；beautiful 的 t 变闪音 /ˈbjuːɾəfəl/。"
+      },
+      {
+        "time": 61,
+        "end": 65,
+        "en": "Mm-hmm. Every night is like the Bay of Pigs.",
+        "zh": "嗯哼。每晚都像“猪湾事件”一样（激烈）。",
+        "vocab": [
+          {
+            "word": "Bay of Pigs",
+            "ipa": "/ˌbeɪ əv ˈpɪɡz/",
+            "mean": "猪湾（1961 年古巴猪湾事件）",
+            "audioStart": 62.84,
+            "audioEnd": 64.32
+          }
+        ],
+        "note": "night is 连读 /ˈnaɪɾɪz/；Bay of 之间加滑音 /ˈbeɪjəv/，of 弱读；用历史事件开玩笑，形容很“激烈”。"
+      },
+      {
+        "time": 64,
+        "end": 68,
+        "en": "I can't lie to you, it's beautiful with him.",
+        "zh": "我不能骗你，和他在一起真的太美好了。",
+        "vocab": [
+          {
+            "word": "lie",
+            "ipa": "/laɪ/",
+            "mean": "说谎",
+            "audioStart": 64.48,
+            "audioEnd": 64.88
+          }
+        ],
+        "note": "can't 的 t 吞掉但元音饱满 /kæn/；lie to you 连读 /ˈlaɪtəjə/；with him 的 h 脱落 /wɪðɪm/。"
+      }
+    ]
+  },
+  {
     "id": "day-31",
     "day": "Day 31",
     "title": "Meeting the Plastics (初见塑料姐妹：“周三穿粉色”的入团考验)",
