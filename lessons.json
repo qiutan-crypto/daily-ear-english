@@ -1,5 +1,602 @@
 [
   {
+    "id": "day-33",
+    "day": "Day 33",
+    "title": "Why Do You Keep Saying \"Dad\"? (安妮假扮哈莉，第一次见到爸爸)",
+    "show": "The Parent Trap《天生一对》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:10",
+    "clipStart": 87,
+    "clipEnd": 157,
+    "videoId": "dVLoixwa4tM",
+    "keywords": [
+      {
+        "word": "practically",
+        "ipa": "/ˈpræktɪkli/",
+        "meaning": "几乎；简直",
+        "example": "Practically like sisters.",
+        "audioStart": 96.56,
+        "audioEnd": 97.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "proper",
+        "ipa": "/ˈprɑːpər/",
+        "meaning": "规矩的；一本正经的",
+        "example": "But all of a sudden, you're so proper.",
+        "audioStart": 103.24,
+        "audioEnd": 104.64,
+        "audioKind": "word"
+      },
+      {
+        "word": "horrid",
+        "ipa": "/ˈhɔːrɪd/",
+        "meaning": "糟糕的；讨厌的（英式口语）",
+        "example": "But I've decided to stop, Dad. It's a horrid habit.",
+        "audioStart": 115.2,
+        "audioEnd": 115.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "finishing school",
+        "ipa": "/ˈfɪnɪʃɪŋ skuːl/",
+        "meaning": "（教礼仪的）女子精修学校",
+        "example": "What did I do? Send you to summer camp or finishing school?",
+        "audioStart": 119.64,
+        "audioEnd": 121.44,
+        "audioKind": "word"
+      },
+      {
+        "word": "old man",
+        "ipa": "/oʊld mæn/",
+        "meaning": "（口语）老爸",
+        "example": "'Cause you missed your old man so much, right?",
+        "audioStart": 136.6,
+        "audioEnd": 137.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "irreplaceable",
+        "ipa": "/ˌɪrɪˈpleɪsəbəl/",
+        "meaning": "无法替代的",
+        "example": "And if you ask me, I mean, a dad is an irreplaceable person in a girl's life.",
+        "audioStart": 153.16,
+        "audioEnd": 154.04,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 88,
+        "tag": "吞音",
+        "title": "we meant to write",
+        "desc": "meant to 中两个 t 相邻，只发一次，to 弱读成 /tə/，整句听起来像 /wi ˈmɛntə ˈraɪt/；write 的 t 也只做口型不爆破。",
+        "tip": "听法提示：听到 /ˈmɛntə/ 就还原成 meant to，后面一般跟“本来想做却没做”的事。",
+        "audioStart": 88.05,
+        "audioEnd": 89.46
+      },
+      {
+        "time": 102,
+        "tag": "连读",
+        "title": "all of a sudden",
+        "desc": "四个词连成一串 /ɔːləvəˈsʌdn/：all 的 l 粘到 of，of 弱读成 /əv/ 再接 a；sudden 结尾 /dn/ 是成音节鼻音，没有元音。",
+        "tip": "听法提示：把 /ɔːləvə/ 当成一个前缀，听到 /ˈsʌdn/ 就是“突然”。",
+        "audioStart": 102.29,
+        "audioEnd": 103.38
+      },
+      {
+        "time": 108,
+        "tag": "弱读",
+        "title": "What do you mean",
+        "desc": "美式口语里 what do you 被压缩成 /ˈwʌɾəjə/，就是常见的 whaddya；只有 mean 重读，后面的 noticed 是爸爸重复她的话。",
+        "tip": "听法提示：/ˈwʌɾəjə/ = what do you，熟记这个声音块。",
+        "audioStart": 108.89,
+        "audioEnd": 109.94
+      },
+      {
+        "time": 114,
+        "tag": "用词/口音",
+        "title": "It's a horrid habit",
+        "desc": "horrid /ˈhɔːrɪd/ 和前面的 lovely 都是英国人爱用的词。Annie 从伦敦来，冒充加州的妹妹却不小心露出英式说法，所以爸爸重复 Lovely girl, horrid habit 来调侃。It's a 连读 /ɪtsə/。",
+        "tip": "听法提示：留意 lovely / horrid / proper 这类英式词，它们是剧情里“露馅”的线索。",
+        "audioStart": 114.73,
+        "audioEnd": 116.62
+      },
+      {
+        "time": 135,
+        "tag": "同化",
+        "title": "'Cause you missed your old man",
+        "desc": "'cause 是 because 的缩略 /kəz/；missed your 中 t + y 同化成 /tʃ/，读作 /ˈmɪstʃər/；old man 连读，d 几乎不爆破，口语意思是“老爸”。",
+        "tip": "听法提示：听到 /ˈmɪstʃər/ 别慌，就是 missed your。",
+        "audioStart": 135.61,
+        "audioEnd": 137.42
+      },
+      {
+        "time": 152,
+        "tag": "连读",
+        "title": "a dad is an irreplaceable person",
+        "desc": "a dad is an 连成 /əˈdædɪzən/，d 与 is 粘连，is an 又连在一起；irreplaceable /ˌɪrɪˈpleɪsəbəl/ 五个音节，重音在 -place-，-able 弱读 /əbəl/。",
+        "tip": "听法提示：抓住重音 /ˈpleɪs/，再前后补全 ir-re-...-able。",
+        "audioStart": 152.37,
+        "audioEnd": 154.7
+      }
+    ],
+    "transcript": [
+      {
+        "time": 87,
+        "end": 92,
+        "en": "Well, we meant to write, Dad, but we just got... and so...",
+        "zh": "嗯，我们本来想写信的，爸爸，可是我们就是……所以……",
+        "vocab": [
+          {
+            "word": "meant",
+            "ipa": "/mɛnt/",
+            "mean": "本打算（mean 的过去式）",
+            "audioStart": 88.44,
+            "audioEnd": 88.88
+          },
+          {
+            "word": "write",
+            "ipa": "/raɪt/",
+            "mean": "写信",
+            "audioStart": 88.76,
+            "audioEnd": 89.24
+          }
+        ],
+        "note": "Annie 冒充 Hallie，心虚找借口，句子说一半就断了；meant to 的 t 只发一次，to 弱读 /tə/。"
+      },
+      {
+        "time": 91,
+        "end": 96,
+        "en": "Oh, well, me and my friend... I— I met this girl at camp and we got really close.",
+        "zh": "哦，嗯，我和我朋友……我在夏令营认识了一个女孩，我们变得特别亲近。",
+        "vocab": [
+          {
+            "word": "camp",
+            "ipa": "/kæmp/",
+            "mean": "夏令营",
+            "audioStart": 93.84,
+            "audioEnd": 94.32
+          },
+          {
+            "word": "close",
+            "ipa": "/kloʊs/",
+            "mean": "亲密的",
+            "audioStart": 95.08,
+            "audioEnd": 95.76
+          }
+        ],
+        "note": "I— I 是紧张时的重复；met this 的 t 不爆破；close 作形容词读 /kloʊs/（清音 s），不是动词 /kloʊz/。"
+      },
+      {
+        "time": 95,
+        "end": 97,
+        "en": "Great.",
+        "zh": "太好了。",
+        "vocab": [
+          {
+            "word": "Great",
+            "ipa": "/ɡreɪt/",
+            "mean": "很好",
+            "audioStart": 95.56,
+            "audioEnd": 96.76
+          }
+        ],
+        "note": "爸爸随口应一声，t 几乎不爆破，语调平平。"
+      },
+      {
+        "time": 96,
+        "end": 99,
+        "en": "Practically like sisters.",
+        "zh": "简直就像亲姐妹一样。",
+        "vocab": [
+          {
+            "word": "Practically",
+            "ipa": "/ˈpræktɪkli/",
+            "mean": "几乎；简直",
+            "audioStart": 96.56,
+            "audioEnd": 97.28
+          },
+          {
+            "word": "sisters",
+            "ipa": "/ˈsɪstərz/",
+            "mean": "姐妹",
+            "audioStart": 97.32,
+            "audioEnd": 98.72
+          }
+        ],
+        "note": "practically 口语里常吞掉中间 /ə/，读作 /ˈpræktɪkli/；这句是双关——她们真的是双胞胎。"
+      },
+      {
+        "time": 99,
+        "end": 102,
+        "en": "She was a lovely girl.",
+        "zh": "她是个很可爱的女孩。",
+        "vocab": [
+          {
+            "word": "lovely",
+            "ipa": "/ˈlʌvli/",
+            "mean": "可爱的；讨人喜欢的",
+            "audioStart": 99.84,
+            "audioEnd": 100.48
+          }
+        ],
+        "note": "lovely 是典型英式用词，美国小孩 Hallie 不太会这么说，所以爸爸觉得奇怪；was a 连读 /wəzə/。"
+      },
+      {
+        "time": 100,
+        "end": 103,
+        "en": "Lovely girl.",
+        "zh": "“可爱的女孩”。",
+        "vocab": [
+          {
+            "word": "Lovely",
+            "ipa": "/ˈlʌvli/",
+            "mean": "可爱的",
+            "audioStart": 99.84,
+            "audioEnd": 100.48
+          }
+        ],
+        "note": "爸爸重复她的话，语气带着疑惑和调侃，降调。"
+      },
+      {
+        "time": 102,
+        "end": 105,
+        "en": "But all of a sudden, you're so proper.",
+        "zh": "可是你突然变得这么规矩讲究了。",
+        "vocab": [
+          {
+            "word": "sudden",
+            "ipa": "/ˈsʌdn/",
+            "mean": "突然的",
+            "audioStart": 102.76,
+            "audioEnd": 103.16
+          },
+          {
+            "word": "proper",
+            "ipa": "/ˈprɑːpər/",
+            "mean": "规矩的；彬彬有礼的",
+            "audioStart": 103.24,
+            "audioEnd": 104.64
+          }
+        ],
+        "note": "all of a sudden 连成 /ɔːləvəˈsʌdn/，sudden 结尾是成音节 /dn/；重音落在 proper。"
+      },
+      {
+        "time": 105,
+        "end": 109,
+        "en": "Still biting those nails, I see.",
+        "zh": "我看你还在咬指甲嘛。",
+        "vocab": [
+          {
+            "word": "biting",
+            "ipa": "/ˈbaɪɾɪŋ/",
+            "mean": "咬",
+            "audioStart": 105.96,
+            "audioEnd": 106.4
+          },
+          {
+            "word": "nails",
+            "ipa": "/neɪlz/",
+            "mean": "指甲",
+            "audioStart": 106.36,
+            "audioEnd": 107.0
+          }
+        ],
+        "note": "biting 中的 t 在美音里变成闪音 /ɾ/，听起来像 /ˈbaɪdɪŋ/；I see 放在句尾，轻声带过。"
+      },
+      {
+        "time": 107,
+        "end": 110,
+        "en": "Dad, you noticed?",
+        "zh": "爸爸，你注意到了？",
+        "vocab": [
+          {
+            "word": "noticed",
+            "ipa": "/ˈnoʊɾɪst/",
+            "mean": "注意到",
+            "audioStart": 108.2,
+            "audioEnd": 109.32
+          }
+        ],
+        "note": "惊喜的升调；noticed 的 t 闪音化，结尾 -ed 读 /t/。"
+      },
+      {
+        "time": 109,
+        "end": 113,
+        "en": "What do you mean, noticed? You've been biting them since you could chew.",
+        "zh": "什么叫“注意到”？你从会嚼东西起就一直在咬了。",
+        "vocab": [
+          {
+            "word": "mean",
+            "ipa": "/miːn/",
+            "mean": "意思是",
+            "audioStart": 109.36,
+            "audioEnd": 109.72
+          },
+          {
+            "word": "chew",
+            "ipa": "/tʃuː/",
+            "mean": "咀嚼",
+            "audioStart": 111.56,
+            "audioEnd": 112.96
+          }
+        ],
+        "note": "what do you mean 快读成 /ˈwʌɾəjə ˈmiːn/（whaddya mean）；since you 连读 /sɪnʃə/，could 弱读 /kəd/。"
+      },
+      {
+        "time": 112,
+        "end": 117,
+        "en": "But I've decided to stop, Dad. It's a horrid habit.",
+        "zh": "不过我已经决定戒掉了，爸爸。这是个糟糕透顶的习惯。",
+        "vocab": [
+          {
+            "word": "decided",
+            "ipa": "/dɪˈsaɪdɪd/",
+            "mean": "决定",
+            "audioStart": 113.28,
+            "audioEnd": 114.04
+          },
+          {
+            "word": "horrid",
+            "ipa": "/ˈhɔːrɪd/",
+            "mean": "讨厌的；糟糕的",
+            "audioStart": 115.2,
+            "audioEnd": 115.84
+          },
+          {
+            "word": "habit",
+            "ipa": "/ˈhæbɪt/",
+            "mean": "习惯",
+            "audioStart": 115.64,
+            "audioEnd": 116.4
+          }
+        ],
+        "note": "horrid 又是一个英式味儿很浓的词；It's a 连读 /ɪtsə/，horrid habit 两个 h 都要发出来。"
+      },
+      {
+        "time": 116,
+        "end": 119,
+        "en": "Lovely girl, horrid habit.",
+        "zh": "“可爱的女孩”、“糟糕的习惯”。",
+        "vocab": [
+          {
+            "word": "horrid",
+            "ipa": "/ˈhɔːrɪd/",
+            "mean": "糟糕的",
+            "audioStart": 115.2,
+            "audioEnd": 115.84
+          },
+          {
+            "word": "habit",
+            "ipa": "/ˈhæbɪt/",
+            "mean": "习惯",
+            "audioStart": 115.64,
+            "audioEnd": 116.4
+          }
+        ],
+        "note": "爸爸模仿她的英式用词，带着打趣的语气，每个词都重读。"
+      },
+      {
+        "time": 118,
+        "end": 122,
+        "en": "What did I do? Send you to summer camp or finishing school?",
+        "zh": "我这是干了什么？送你去的是夏令营还是淑女学校？",
+        "vocab": [
+          {
+            "word": "summer camp",
+            "ipa": "/ˈsʌmər kæmp/",
+            "mean": "夏令营",
+            "audioStart": 119.08,
+            "audioEnd": 119.76
+          },
+          {
+            "word": "finishing school",
+            "ipa": "/ˈfɪnɪʃɪŋ skuːl/",
+            "mean": "（教上流社会礼仪的）女子精修学校",
+            "audioStart": 119.64,
+            "audioEnd": 121.44
+          }
+        ],
+        "note": "What did I 连读 /wʌdɪdaɪ/；summer camp 和 finishing school 形成对比，用选择疑问句的降调结尾。"
+      },
+      {
+        "time": 121,
+        "end": 125,
+        "en": "And why do you keep saying \"Dad\" at the end of every sentence?",
+        "zh": "还有，你为什么每句话结尾都要说一声“爸爸”？",
+        "vocab": [
+          {
+            "word": "keep saying",
+            "ipa": "/kiːp ˈseɪɪŋ/",
+            "mean": "一直说",
+            "audioStart": 122.08,
+            "audioEnd": 122.8
+          },
+          {
+            "word": "sentence",
+            "ipa": "/ˈsɛntəns/",
+            "mean": "句子",
+            "audioStart": 123.6,
+            "audioEnd": 124.6
+          }
+        ],
+        "note": "end of every 连读 /ˈɛndəˈvɛvri/，of 弱读成 /əv/ 并与 every 粘在一起；keep saying 的 p 不爆破。"
+      },
+      {
+        "time": 124,
+        "end": 128,
+        "en": "I'm sorry. I didn't realize I was doing it, Dad.",
+        "zh": "对不起。我都没意识到我在这么说，爸爸。",
+        "vocab": [
+          {
+            "word": "realize",
+            "ipa": "/ˈriːəlaɪz/",
+            "mean": "意识到",
+            "audioStart": 125.4,
+            "audioEnd": 125.96
+          }
+        ],
+        "note": "didn't 的 t 吞掉 /ˈdɪdn/；doing it 连读 /ˈduːɪŋɪt/；最后又说了一声 Dad，制造笑点。"
+      },
+      {
+        "time": 128,
+        "end": 131,
+        "en": "Sorry, Dad.",
+        "zh": "对不起，爸爸。",
+        "vocab": [
+          {
+            "word": "Sorry",
+            "ipa": "/ˈsɑːri/",
+            "mean": "对不起",
+            "audioStart": 128.8,
+            "audioEnd": 129.36
+          }
+        ],
+        "note": "又忍不住加了 Dad，声音变小，带点不好意思。"
+      },
+      {
+        "time": 131,
+        "end": 137,
+        "en": "Do you want to know why I keep saying \"Dad\"? The truth?",
+        "zh": "你想知道我为什么一直说“爸爸”吗？说实话？",
+        "vocab": [
+          {
+            "word": "want to",
+            "ipa": "/ˈwɑːnə/",
+            "mean": "想要",
+            "audioStart": 132.08,
+            "audioEnd": 132.56
+          },
+          {
+            "word": "truth",
+            "ipa": "/truːθ/",
+            "mean": "真相；实话",
+            "audioStart": 134.72,
+            "audioEnd": 136.04
+          }
+        ],
+        "note": "want to 弱化为 wanna /ˈwɑːnə/；Do you 弱读 /dəjə/；The truth? 单独升调，制造悬念。"
+      },
+      {
+        "time": 136,
+        "end": 139,
+        "en": "'Cause you missed your old man so much, right?",
+        "zh": "因为你太想你老爸了，对吧？",
+        "vocab": [
+          {
+            "word": "missed",
+            "ipa": "/mɪst/",
+            "mean": "想念",
+            "audioStart": 136.2,
+            "audioEnd": 136.64
+          },
+          {
+            "word": "old man",
+            "ipa": "/oʊld mæn/",
+            "mean": "（口语）老爸",
+            "audioStart": 136.6,
+            "audioEnd": 137.2
+          }
+        ],
+        "note": "'cause 是 because 的口语缩略 /kəz/；missed your 同化为 /ˈmɪstʃər/；old man 在这里指“老爸”。"
+      },
+      {
+        "time": 139,
+        "end": 141,
+        "en": "Exactly.",
+        "zh": "没错。",
+        "vocab": [
+          {
+            "word": "Exactly",
+            "ipa": "/ɪɡˈzæktli/",
+            "mean": "正是；完全对",
+            "audioStart": 139.4,
+            "audioEnd": 140.8
+          }
+        ],
+        "note": "exactly 的 t 常被吞掉，听起来像 /ɪɡˈzækli/；语气肯定、带笑。"
+      },
+      {
+        "time": 140,
+        "end": 147,
+        "en": "It's because in my whole life... I mean, you know, for the past eight weeks,",
+        "zh": "是因为我这辈子……我是说，你知道的，过去这八周里，",
+        "vocab": [
+          {
+            "word": "whole",
+            "ipa": "/hoʊl/",
+            "mean": "整个的",
+            "audioStart": 141.64,
+            "audioEnd": 142.52
+          },
+          {
+            "word": "past",
+            "ipa": "/pæst/",
+            "mean": "过去的",
+            "audioStart": 144.44,
+            "audioEnd": 145.0
+          }
+        ],
+        "note": "Annie 差点说漏嘴（她这辈子从没叫过爸爸），赶紧用 I mean, you know 改口；past eight 连读，t 吞掉。"
+      },
+      {
+        "time": 146,
+        "end": 152,
+        "en": "I was never able to say the word \"Dad.\" Never. Not once.",
+        "zh": "我一次都没机会说“爸爸”这个词。从来没有。一次都没有。",
+        "vocab": [
+          {
+            "word": "able to",
+            "ipa": "/ˈeɪbəl tə/",
+            "mean": "能够",
+            "audioStart": 146.8,
+            "audioEnd": 147.44
+          },
+          {
+            "word": "once",
+            "ipa": "/wʌns/",
+            "mean": "一次",
+            "audioStart": 149.76,
+            "audioEnd": 151.16
+          }
+        ],
+        "note": "never 重读并加强；Not once 两个词都重读，not 的 t 不爆破 /nɑ wʌns/。"
+      },
+      {
+        "time": 151,
+        "end": 157,
+        "en": "And if you ask me, I mean, a dad is an irreplaceable person in a girl's life.",
+        "zh": "要我说啊，一个爸爸在女孩的生命里是无可替代的人。",
+        "vocab": [
+          {
+            "word": "ask me",
+            "ipa": "/æsk mi/",
+            "mean": "问我（if you ask me：要我说）",
+            "audioStart": 151.64,
+            "audioEnd": 152.48
+          },
+          {
+            "word": "irreplaceable",
+            "ipa": "/ˌɪrɪˈpleɪsəbəl/",
+            "mean": "无法替代的",
+            "audioStart": 153.16,
+            "audioEnd": 154.04
+          },
+          {
+            "word": "girl's",
+            "ipa": "/ɡɜːrlz/",
+            "mean": "女孩的",
+            "audioStart": 154.4,
+            "audioEnd": 154.96
+          }
+        ],
+        "note": "if you ask me 连读 /ɪfjəˈæskmi/；a dad is an 连成 /əˈdædɪzən/；irreplaceable 重音在 -place-。"
+      }
+    ]
+  },
+  {
     "id": "day-32",
     "day": "Day 32",
     "title": "Could You Make Me a Woman? (哥哥帮丹尼尔变身“道菲尔太太”)",
