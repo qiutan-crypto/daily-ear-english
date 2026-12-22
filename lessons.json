@@ -1,5 +1,507 @@
 [
   {
+    "id": "day-34",
+    "day": "Day 34",
+    "title": "You're Positive He's Not Santa? (睡前谈心：他真的不是圣诞老人吗？)",
+    "show": "Miracle on 34th Street《34街的奇迹》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:08",
+    "clipStart": 5,
+    "clipEnd": 73,
+    "videoId": "_iC_57Z7J9Y",
+    "keywords": [
+      {
+        "word": "driving me crazy",
+        "ipa": "/ˈdraɪvɪŋ mi ˈkreɪzi/",
+        "meaning": "让我抓狂；烦得我受不了",
+        "example": "Something's driving me crazy and I can't sleep.",
+        "audioStart": 7.88,
+        "audioEnd": 9.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "on your mind",
+        "ipa": "/ɑːn jər ˈmaɪnd/",
+        "meaning": "在你心里；让你挂心",
+        "example": "What's on your mind?",
+        "audioStart": 11.94,
+        "audioEnd": 12.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "sign language",
+        "ipa": "/ˈsaɪn ˌlæŋɡwɪdʒ/",
+        "meaning": "手语",
+        "example": "He talked sign language with a kid today.",
+        "audioStart": 18.74,
+        "audioEnd": 19.7,
+        "audioKind": "word"
+      },
+      {
+        "word": "considerate",
+        "ipa": "/kənˈsɪdərət/",
+        "meaning": "体贴的；为他人着想的",
+        "example": "Well, that was considerate of him.",
+        "audioStart": 23.94,
+        "audioEnd": 24.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "positive",
+        "ipa": "/ˈpɑːzətɪv/",
+        "meaning": "十分确定的（口语，= very sure）",
+        "example": "You're positive he's not the real Santa Claus?",
+        "audioStart": 48.2,
+        "audioEnd": 49.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "extremely rude",
+        "ipa": "/ɪkˈstriːmli ruːd/",
+        "meaning": "极其无礼的",
+        "example": "That would be extremely rude.",
+        "audioStart": 60.98,
+        "audioEnd": 62.48,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 5,
+        "tag": "弱读",
+        "title": "What are you doing out of bed",
+        "desc": "are you 弱读成 /ərjə/，与 what 连在一起时 t 变闪音，常听成 /ˈwʌɾərjə ˈduːɪŋ/；out of 连读，t 也闪音化：/ˈaʊɾə(v)/。",
+        "tip": "听法提示：重音只在 doing 和 bed 上，其余都很轻；out of bed = 下床、没在睡觉。",
+        "audioStart": 5.07,
+        "audioEnd": 7.26
+      },
+      {
+        "time": 11,
+        "tag": "连读",
+        "title": "What's on your mind",
+        "desc": "what's 的 /s/ 直接连到 on：/wʌtˈsɑːn/；your 弱读成 /jər/。整句约为 /wʌtˈsɑːnjərˈmaɪnd/，意思是“你在想什么心事？”。",
+        "tip": "听法提示：听到 /ˈsɑːnjər/ 就拆成 -s + on + your；重音落在句尾 mind。",
+        "audioStart": 11.19,
+        "audioEnd": 13.06
+      },
+      {
+        "time": 26,
+        "tag": "连读/弱读",
+        "title": "how he knows so much about toys and kids",
+        "desc": "knows so 两个相近的 /z s/ 合成一个长 /s/；much about 连成 /mʌtʃəˈbaʊt/；and 弱读成 /ən/，toys and kids 听起来像 /tɔɪzənˈkɪdz/。",
+        "tip": "听法提示：抓住 knows、much、toys、kids 四个重读词，中间的小词自动补全。",
+        "audioStart": 26.11,
+        "audioEnd": 28.96
+      },
+      {
+        "time": 34,
+        "tag": "发音/重音",
+        "title": "quite a learned man",
+        "desc": "learned 作形容词“博学的”时读两个音节 /ˈlɜːrnɪd/，不是动词过去式的 /lɜːrnd/；quite a 连读，t 可闪音化为 /ˈkwaɪɾə/。",
+        "tip": "听法提示：听到 /ˈlɜːrnɪd/ 多出来的 /ɪd/，就知道是“有学问的”。",
+        "audioStart": 34.33,
+        "audioEnd": 36.06
+      },
+      {
+        "time": 47,
+        "tag": "俚语/语气",
+        "title": "You're positive he's not",
+        "desc": "you're 弱读成 /jər/；positive 在这里不是“积极的”，而是 absolutely sure。句子是陈述语序，靠句尾语调表达疑问；he's not 中 not 重读。",
+        "tip": "听法提示：陈述句语序 + 追问的语气 = 向对方求证：“你敢肯定……？”",
+        "audioStart": 47.33,
+        "audioEnd": 49.88
+      },
+      {
+        "time": 59,
+        "tag": "弱读",
+        "title": "That would be extremely rude",
+        "desc": "that would be 中 would 弱读成 /wəd/，d 在 be 前几乎不爆破：/ðæwə(d)bi/；extremely 重音在第二音节 /ɪkˈstriːmli/。",
+        "tip": "听法提示：听到轻轻的 /wəd/ 就是 would，表示“那样的话会……”的假设。",
+        "audioStart": 59.91,
+        "audioEnd": 62.7
+      }
+    ],
+    "transcript": [
+      {
+        "time": 5,
+        "end": 8,
+        "en": "What are you doing out of bed?",
+        "zh": "你怎么下床了，还没睡？",
+        "vocab": [
+          {
+            "word": "out of bed",
+            "ipa": "/aʊt əv bed/",
+            "mean": "下床；没在床上",
+            "audioStart": 6.2,
+            "audioEnd": 7.04
+          }
+        ],
+        "note": "妈妈轻声询问；are you 弱读 /ərjə/，out of 连读 /ˈaʊɾə(v)/。"
+      },
+      {
+        "time": 7,
+        "end": 11,
+        "en": "Something's driving me crazy and I can't sleep.",
+        "zh": "有件事快把我逼疯了，我睡不着。",
+        "vocab": [
+          {
+            "word": "driving me crazy",
+            "ipa": "/ˈdraɪvɪŋ mi ˈkreɪzi/",
+            "mean": "让我抓狂",
+            "audioStart": 7.88,
+            "audioEnd": 9.04
+          },
+          {
+            "word": "sleep",
+            "ipa": "/sliːp/",
+            "mean": "睡觉",
+            "audioStart": 9.56,
+            "audioEnd": 10.14
+          }
+        ],
+        "note": "苏珊像小大人一样说话；and I 连读 /ənaɪ/；can't 的 t 不爆破，靠饱满的 /æ/ 与 can /kən/ 区分。"
+      },
+      {
+        "time": 11,
+        "end": 13,
+        "en": "What's on your mind?",
+        "zh": "你在想什么心事呢？",
+        "vocab": [
+          {
+            "word": "mind",
+            "ipa": "/maɪnd/",
+            "mean": "头脑；心思",
+            "audioStart": 12.18,
+            "audioEnd": 12.84
+          }
+        ],
+        "note": "what's on 连读 /wʌtˈsɑːn/，your 弱读 /jər/，语气关切。"
+      },
+      {
+        "time": 13,
+        "end": 15,
+        "en": "Santa Claus.",
+        "zh": "圣诞老人。",
+        "vocab": [
+          {
+            "word": "Santa Claus",
+            "ipa": "/ˈsæntə klɔːz/",
+            "mean": "圣诞老人",
+            "audioStart": 13.1,
+            "audioEnd": 14.2
+          }
+        ],
+        "note": "只用一个名词短语回答；Santa 的 nt 在美音里常吞掉 t，读成 /ˈsænə/。"
+      },
+      {
+        "time": 14,
+        "end": 18,
+        "en": "Mr. Kringle? Why? What about him?",
+        "zh": "克林格先生？为什么？他怎么了？",
+        "vocab": [
+          {
+            "word": "What about",
+            "ipa": "/wʌt əˈbaʊt/",
+            "mean": "……怎么了",
+            "audioStart": 16.4,
+            "audioEnd": 16.92
+          }
+        ],
+        "note": "三个短问句连发；what about 连读，t 闪音化 /ˈwʌɾəˈbaʊt/；him 的 h 很弱，常与 about 相连。"
+      },
+      {
+        "time": 17,
+        "end": 21,
+        "en": "He talked sign language with a kid today.",
+        "zh": "他今天用手语跟一个小朋友交谈。",
+        "vocab": [
+          {
+            "word": "sign language",
+            "ipa": "/ˈsaɪn ˌlæŋɡwɪdʒ/",
+            "mean": "手语",
+            "audioStart": 18.74,
+            "audioEnd": 19.7
+          },
+          {
+            "word": "kid",
+            "ipa": "/kɪd/",
+            "mean": "小孩",
+            "audioStart": 19.94,
+            "audioEnd": 20.36
+          }
+        ],
+        "note": "talked 的 -ed 读 /t/，夹在辅音之间几乎听不见；with a 连读 /wɪðə/。"
+      },
+      {
+        "time": 21,
+        "end": 26,
+        "en": "Well, that was considerate of him.",
+        "zh": "嗯，他这样做很体贴。",
+        "vocab": [
+          {
+            "word": "considerate",
+            "ipa": "/kənˈsɪdərət/",
+            "mean": "体贴的",
+            "audioStart": 23.94,
+            "audioEnd": 24.8
+          }
+        ],
+        "note": "“It is/was + 形容词 + of sb.” 用来评价某人的做法；considerate of 连读，t 闪音化。"
+      },
+      {
+        "time": 25,
+        "end": 29,
+        "en": "It's weird how he knows so much about toys and kids.",
+        "zh": "真奇怪，他怎么那么了解玩具和小孩。",
+        "vocab": [
+          {
+            "word": "weird",
+            "ipa": "/wɪrd/",
+            "mean": "奇怪的",
+            "audioStart": 25.94,
+            "audioEnd": 26.54
+          },
+          {
+            "word": "toys",
+            "ipa": "/tɔɪz/",
+            "mean": "玩具",
+            "audioStart": 27.4,
+            "audioEnd": 28.14
+          }
+        ],
+        "note": "It's weird how... = “……真奇怪”；much about 连读 /mʌtʃəˈbaʊt/，and 弱读 /ən/。"
+      },
+      {
+        "time": 28,
+        "end": 32,
+        "en": "He speaks Russian and Swahili.",
+        "zh": "他会说俄语和斯瓦希里语。",
+        "vocab": [
+          {
+            "word": "Russian",
+            "ipa": "/ˈrʌʃən/",
+            "mean": "俄语",
+            "audioStart": 29.74,
+            "audioEnd": 30.34
+          },
+          {
+            "word": "Swahili",
+            "ipa": "/swəˈhiːli/",
+            "mean": "斯瓦希里语",
+            "audioStart": 30.36,
+            "audioEnd": 31.18
+          }
+        ],
+        "note": "苏珊继续列证据；Russian and 连成 /ˈrʌʃənən/，Swahili 重音在第二音节。"
+      },
+      {
+        "time": 33,
+        "end": 36,
+        "en": "Well, he must be quite a learned man.",
+        "zh": "嗯，那他一定是个很有学问的人。",
+        "vocab": [
+          {
+            "word": "must be",
+            "ipa": "/mʌst bi/",
+            "mean": "一定是（推测）",
+            "audioStart": 34.16,
+            "audioEnd": 34.76
+          },
+          {
+            "word": "learned",
+            "ipa": "/ˈlɜːrnɪd/",
+            "mean": "博学的",
+            "audioStart": 34.98,
+            "audioEnd": 35.42
+          }
+        ],
+        "note": "must be 的 t 省略，读 /ˈmʌsbi/；learned 作形容词读两个音节 /ˈlɜːrnɪd/。"
+      },
+      {
+        "time": 37,
+        "end": 43,
+        "en": "He looks exactly like every picture of Santa Claus I ever saw.",
+        "zh": "他跟我见过的每一张圣诞老人画像都一模一样。",
+        "vocab": [
+          {
+            "word": "exactly like",
+            "ipa": "/ɪɡˈzæktli laɪk/",
+            "mean": "跟……一模一样",
+            "audioStart": 38.12,
+            "audioEnd": 39.28
+          },
+          {
+            "word": "picture",
+            "ipa": "/ˈpɪktʃər/",
+            "mean": "图片；画像",
+            "audioStart": 39.42,
+            "audioEnd": 40.04
+          }
+        ],
+        "note": "exactly 的 t 常吞掉，读 /ɪɡˈzækli/；picture of 连读；I ever saw 是省略了 that 的定语从句。"
+      },
+      {
+        "time": 43,
+        "end": 47,
+        "en": "Yes, I know. That's why I chose him.",
+        "zh": "是啊，我知道。所以我才选了他。",
+        "vocab": [
+          {
+            "word": "chose",
+            "ipa": "/tʃoʊz/",
+            "mean": "选择（choose 的过去式）",
+            "audioStart": 45.38,
+            "audioEnd": 46.0
+          }
+        ],
+        "note": "妈妈负责挑选扮演圣诞老人的人选；that's why I 连读；chose him 的 h 可弱化成 /ˈtʃoʊzɪm/。"
+      },
+      {
+        "time": 47,
+        "end": 51,
+        "en": "You're positive he's not the real Santa Claus?",
+        "zh": "你确定他不是真正的圣诞老人？",
+        "vocab": [
+          {
+            "word": "positive",
+            "ipa": "/ˈpɑːzətɪv/",
+            "mean": "十分肯定的",
+            "audioStart": 48.2,
+            "audioEnd": 49.04
+          },
+          {
+            "word": "real",
+            "ipa": "/ˈriːəl/",
+            "mean": "真正的",
+            "audioStart": 49.62,
+            "audioEnd": 50.04
+          }
+        ],
+        "note": "陈述语序表疑问，带着追问的语气；not 和 real 是信息重点。"
+      },
+      {
+        "time": 52,
+        "end": 55,
+        "en": "I thought that we talked about this.",
+        "zh": "我以为这件事我们已经谈过了。",
+        "vocab": [
+          {
+            "word": "talked about",
+            "ipa": "/tɔːkt əˈbaʊt/",
+            "mean": "谈论过",
+            "audioStart": 53.46,
+            "audioEnd": 54.32
+          }
+        ],
+        "note": "委婉提醒“不是说好了吗”；that 弱读 /ðət/；talked about 连读 /ˈtɔːktəˈbaʊt/。"
+      },
+      {
+        "time": 56,
+        "end": 59,
+        "en": "You understand what he is.",
+        "zh": "你明白他是什么人。",
+        "vocab": [
+          {
+            "word": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "mean": "明白；理解",
+            "audioStart": 56.9,
+            "audioEnd": 57.74
+          }
+        ],
+        "note": "重音在 -stand；what he is 是陈述语序的宾语从句，句尾 is 不能缩写。"
+      },
+      {
+        "time": 58,
+        "end": 60,
+        "en": "What if we're wrong?",
+        "zh": "万一我们错了呢？",
+        "vocab": [
+          {
+            "word": "What if",
+            "ipa": "/wʌt ɪf/",
+            "mean": "万一……呢",
+            "audioStart": 58.74,
+            "audioEnd": 59.42
+          }
+        ],
+        "note": "what if 连读，t 闪音化 /ˈwʌɾɪf/；we're 弱读 /wər/，重音在 wrong。"
+      },
+      {
+        "time": 60,
+        "end": 63,
+        "en": "That would be extremely rude.",
+        "zh": "那可就太失礼了。",
+        "vocab": [
+          {
+            "word": "extremely",
+            "ipa": "/ɪkˈstriːmli/",
+            "mean": "极其",
+            "audioStart": 60.98,
+            "audioEnd": 61.86
+          },
+          {
+            "word": "rude",
+            "ipa": "/ruːd/",
+            "mean": "无礼的",
+            "audioStart": 61.66,
+            "audioEnd": 62.48
+          }
+        ],
+        "note": "would 弱读 /wəd/；孩子一本正经地用大人词汇，正是笑点所在。"
+      },
+      {
+        "time": 63,
+        "end": 66,
+        "en": "Well, we're not wrong, sweetheart.",
+        "zh": "嗯，我们没有错，宝贝。",
+        "vocab": [
+          {
+            "word": "sweetheart",
+            "ipa": "/ˈswiːthɑːrt/",
+            "mean": "宝贝；亲爱的",
+            "audioStart": 65.38,
+            "audioEnd": 65.94
+          }
+        ],
+        "note": "重音在 not；sweetheart 两个 t 都很轻，语气温柔而坚定。"
+      },
+      {
+        "time": 66,
+        "end": 70,
+        "en": "But all my friends believe in Santa Claus.",
+        "zh": "可是我的朋友们都相信有圣诞老人。",
+        "vocab": [
+          {
+            "word": "believe in",
+            "ipa": "/bɪˈliːv ɪn/",
+            "mean": "相信……存在",
+            "audioStart": 68.02,
+            "audioEnd": 68.7
+          }
+        ],
+        "note": "believe in 连读 /bɪˈliːvɪn/，表示“相信其存在”；重音在 all 和 friends。"
+      },
+      {
+        "time": 69,
+        "end": 73,
+        "en": "Well, most children your age do.",
+        "zh": "嗯，你这个年纪的孩子大多都相信。",
+        "vocab": [
+          {
+            "word": "your age",
+            "ipa": "/jər eɪdʒ/",
+            "mean": "你这个年龄",
+            "audioStart": 71.3,
+            "audioEnd": 72.04
+          }
+        ],
+        "note": "do 代替 believe in Santa Claus，句尾要重读；most children 的 t 省略，读 /moʊsˈtʃɪldrən/。"
+      }
+    ]
+  },
+  {
     "id": "day-33",
     "day": "Day 33",
     "title": "Why Do You Keep Saying \"Dad\"? (安妮假扮哈莉，第一次见到爸爸)",
