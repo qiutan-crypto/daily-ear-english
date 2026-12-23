@@ -1,5 +1,599 @@
 [
   {
+    "id": "day-35",
+    "day": "Day 35",
+    "title": "Are You Returning This? (圣诞退货：公婆硬着头皮去换礼物)",
+    "show": "Everybody Loves Raymond《人人都爱雷蒙德》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:06",
+    "clipStart": 333,
+    "clipEnd": 399,
+    "videoId": "WnjE7sWLRxs",
+    "keywords": [
+      {
+        "word": "loved ones",
+        "ipa": "/lʌvd wʌnz/",
+        "meaning": "亲人；至亲挚爱",
+        "example": "May our Lord and Savior bestow many blessings upon you and your loved ones.",
+        "audioStart": 343.56,
+        "audioEnd": 344.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "pain in the ass",
+        "ipa": "/ˌpeɪn ɪn ði ˈæs/",
+        "meaning": "烦人的人或事（粗俗口语，正式场合勿用）",
+        "example": "All these people must be a pain in the ass, huh?",
+        "audioStart": 351.64,
+        "audioEnd": 352.64,
+        "audioKind": "word"
+      },
+      {
+        "word": "returning",
+        "ipa": "/rɪˈtɜːrnɪŋ/",
+        "meaning": "退货；退还",
+        "example": "Are you returning this?",
+        "audioStart": 356.52,
+        "audioEnd": 357.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "piece of crap",
+        "ipa": "/ˌpiːs əv ˈkræp/",
+        "meaning": "破烂货；垃圾（粗俗口语）",
+        "example": "It unfortunately is a piece of crap.",
+        "audioStart": 361.04,
+        "audioEnd": 362.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "means well",
+        "ipa": "/miːnz ˈwel/",
+        "meaning": "出于好意；本意是好的",
+        "example": "My son bought us this coffee maker, and he means well.",
+        "audioStart": 382.32,
+        "audioEnd": 383.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "pick out",
+        "ipa": "/pɪk ˈaʊt/",
+        "meaning": "挑选",
+        "example": "You can pick out a toaster over there.",
+        "audioStart": 393.36,
+        "audioEnd": 393.84,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 342,
+        "tag": "连读/弱读",
+        "title": "you and your loved ones",
+        "desc": "and 弱读成 /ən/，your 弱读成 /jər/，整体约为 /ˈjuː ən jər ˈlʌvd wʌnz/；loved 的 d 夹在 v 和 w 之间，很轻，几乎听不见。",
+        "tip": "听法提示：抓住 loved ones 两个重读词；这是贺卡和祝福语里的固定说法，指“你的家人”。",
+        "audioStart": 342.33,
+        "audioEnd": 345.06
+      },
+      {
+        "time": 351,
+        "tag": "连读/俚语",
+        "title": "must be a pain in the ass",
+        "desc": "must be 中 t 常省略，读 /ˈmʌsbi/；pain in the 连成 /ˈpeɪnɪnðə/，重音落在句尾 ass。must 表推测：“肯定……”。",
+        "tip": "听法提示：先听到 /ˈpeɪnɪn/ 再等句尾重音；委婉的说法是 a pain in the neck。",
+        "audioStart": 350.97,
+        "audioEnd": 352.86
+      },
+      {
+        "time": 360,
+        "tag": "连读/俚语",
+        "title": "piece of crap",
+        "desc": "piece of 连读成 /ˈpiːsə(v)/，of 的 v 在 crap 前很弱甚至消失，整体约为 /ˌpiːsəˈkræp/。",
+        "tip": "听法提示：听到 /ˈpiːsə/ 就知道后面跟着“一件……”；of 往往只剩一个 /ə/。",
+        "audioStart": 360.81,
+        "audioEnd": 363.06
+      },
+      {
+        "time": 367,
+        "tag": "吞音/连读",
+        "title": "didn't even open it",
+        "desc": "didn't 的末尾 t 不爆破，读 /ˈdɪdn/，直接连上 even：/ˈdɪdnˈiːvən/；open it 连读成 /ˈoʊpənɪt/，句尾 t 也只做口型。",
+        "tip": "听法提示：否定信息藏在 /dn/ 的鼻音里；听到 even 就能预判是“连……都没有”。",
+        "audioStart": 367.57,
+        "audioEnd": 370.22
+      },
+      {
+        "time": 383,
+        "tag": "闪音/连读",
+        "title": "change it for something",
+        "desc": "change it 连读成 /ˈtʃeɪndʒɪt/，for 弱读成 /fər/，约为 /ˈtʃeɪndʒɪt fər ˈsʌmθɪŋ/。change A for B = 把 A 换成 B。",
+        "tip": "听法提示：重音在 change 和 something；中间的 it for 又轻又快，别把 for 听成 four。",
+        "audioStart": 383.77,
+        "audioEnd": 385.3
+      },
+      {
+        "time": 393,
+        "tag": "连读/闪音",
+        "title": "pick out a toaster",
+        "desc": "pick out a 三词连成一串，out 的 t 在元音之间变闪音：/pɪˈkaʊɾə ˈtoʊstər/；前面的 can 弱读成 /kən/。",
+        "tip": "听法提示：听到 /pɪˈkaʊɾə/ 就拆成 pick + out + a；toaster 才是信息重点。",
+        "audioStart": 393.13,
+        "audioEnd": 394.46
+      }
+    ],
+    "transcript": [
+      {
+        "time": 333,
+        "end": 336,
+        "en": "Hello.",
+        "zh": "您好。",
+        "vocab": [
+          {
+            "word": "Hello",
+            "ipa": "/həˈloʊ/",
+            "mean": "您好",
+            "audioStart": 333.88,
+            "audioEnd": 335.28
+          }
+        ],
+        "note": "玛丽在退货柜台前先摆出客气的样子；重音在第二音节 /ˈloʊ/。"
+      },
+      {
+        "time": 335,
+        "end": 339,
+        "en": "And a merry Christmas to you.",
+        "zh": "祝您圣诞快乐。",
+        "vocab": [
+          {
+            "word": "merry",
+            "ipa": "/ˈmeri/",
+            "mean": "快乐的",
+            "audioStart": 336.2,
+            "audioEnd": 336.84
+          }
+        ],
+        "note": "and a 连读 /ənə/；比单说 Merry Christmas 更郑重，to you 收尾更显热情。"
+      },
+      {
+        "time": 338,
+        "end": 340,
+        "en": "Merry Christmas.",
+        "zh": "圣诞快乐。",
+        "vocab": [
+          {
+            "word": "Christmas",
+            "ipa": "/ˈkrɪsməs/",
+            "mean": "圣诞节",
+            "audioStart": 338.32,
+            "audioEnd": 339.56
+          }
+        ],
+        "note": "店员礼貌回应；Christmas 中的 t 不发音，读 /ˈkrɪsməs/。"
+      },
+      {
+        "time": 339,
+        "end": 345,
+        "en": "May our Lord and Savior bestow many blessings upon you and your loved ones.",
+        "zh": "愿我们的救主赐予您和您的家人许多祝福。",
+        "vocab": [
+          {
+            "word": "bestow",
+            "ipa": "/bɪˈstoʊ/",
+            "mean": "赐予（正式）",
+            "audioStart": 340.64,
+            "audioEnd": 341.32
+          },
+          {
+            "word": "blessings",
+            "ipa": "/ˈblesɪŋz/",
+            "mean": "祝福；恩典",
+            "audioStart": 341.48,
+            "audioEnd": 342.28
+          },
+          {
+            "word": "loved ones",
+            "ipa": "/lʌvd wʌnz/",
+            "mean": "亲人",
+            "audioStart": 343.56,
+            "audioEnd": 344.84
+          }
+        ],
+        "note": "“May + 主语 + 动词原形”表祝愿，语气像在布道；and 弱读 /ən/，bestow 重音在后。"
+      },
+      {
+        "time": 344,
+        "end": 348,
+        "en": "Thank you. I'm Jewish.",
+        "zh": "谢谢。我是犹太人。",
+        "vocab": [
+          {
+            "word": "Jewish",
+            "ipa": "/ˈdʒuːɪʃ/",
+            "mean": "犹太人的；信犹太教的",
+            "audioStart": 345.6,
+            "audioEnd": 347.0
+          }
+        ],
+        "note": "笑点：对方不过圣诞节；语气平淡，I'm 弱读，重音全在 Jewish。"
+      },
+      {
+        "time": 348,
+        "end": 350,
+        "en": "Oh.",
+        "zh": "哦。",
+        "vocab": [
+          {
+            "word": "Oh",
+            "ipa": "/oʊ/",
+            "mean": "哦（尴尬）",
+            "audioStart": 348.44,
+            "audioEnd": 349.84
+          }
+        ],
+        "note": "热情祝福扑了个空，一个 oh 带出尴尬的停顿。"
+      },
+      {
+        "time": 350,
+        "end": 354,
+        "en": "All these people must be a pain in the ass, huh?",
+        "zh": "这些人肯定都烦死人了吧，啊？",
+        "vocab": [
+          {
+            "word": "must be",
+            "ipa": "/mʌst bi/",
+            "mean": "肯定是（推测）",
+            "audioStart": 351.2,
+            "audioEnd": 351.76
+          },
+          {
+            "word": "pain in the ass",
+            "ipa": "/ˌpeɪn ɪn ði ˈæs/",
+            "mean": "烦人的人或事（粗俗）",
+            "audioStart": 351.64,
+            "audioEnd": 352.64
+          }
+        ],
+        "note": "弗兰克想套近乎却很粗鲁；must be 省 t 读 /ˈmʌsbi/，句尾 huh 上扬求认同。"
+      },
+      {
+        "time": 352,
+        "end": 355,
+        "en": "Frank, don't say that.",
+        "zh": "弗兰克，别那么说。",
+        "vocab": [
+          {
+            "word": "say that",
+            "ipa": "/seɪ ðæt/",
+            "mean": "那么说",
+            "audioStart": 353.72,
+            "audioEnd": 354.5
+          }
+        ],
+        "note": "压低声音快速制止；don't 的 t 不爆破，读 /doʊn/，紧接 say。"
+      },
+      {
+        "time": 354,
+        "end": 357,
+        "en": "Let me do it my way.",
+        "zh": "让我用我的办法来。",
+        "vocab": [
+          {
+            "word": "my way",
+            "ipa": "/maɪ weɪ/",
+            "mean": "我的方式",
+            "audioStart": 355.16,
+            "audioEnd": 356.44
+          }
+        ],
+        "note": "let me 常合成 /ˈlemi/；do it 连读 /ˈduːɪt/，my 重读，强调“听我的”。"
+      },
+      {
+        "time": 356,
+        "end": 358,
+        "en": "Are you returning this?",
+        "zh": "您是要退这个吗？",
+        "vocab": [
+          {
+            "word": "returning",
+            "ipa": "/rɪˈtɜːrnɪŋ/",
+            "mean": "退货",
+            "audioStart": 356.52,
+            "audioEnd": 357.24
+          }
+        ],
+        "note": "购物高频句；are you 弱读 /ərjə/，重音在 returning 的第二音节。"
+      },
+      {
+        "time": 357,
+        "end": 360,
+        "en": "Yes, we are.",
+        "zh": "是的，我们要退。",
+        "vocab": [
+          {
+            "word": "we are",
+            "ipa": "/wi ɑːr/",
+            "mean": "我们是",
+            "audioStart": 357.84,
+            "audioEnd": 359.48
+          }
+        ],
+        "note": "简短回答句尾的 are 必须完整重读，不能缩成 we're。"
+      },
+      {
+        "time": 359,
+        "end": 363,
+        "en": "It unfortunately is a piece of crap.",
+        "zh": "很不幸，它就是个破烂货。",
+        "vocab": [
+          {
+            "word": "unfortunately",
+            "ipa": "/ʌnˈfɔːrtʃənətli/",
+            "mean": "不幸地；遗憾地",
+            "audioStart": 359.56,
+            "audioEnd": 360.96
+          },
+          {
+            "word": "piece of crap",
+            "ipa": "/ˌpiːs əv ˈkræp/",
+            "mean": "破烂货（粗俗）",
+            "audioStart": 361.04,
+            "audioEnd": 362.84
+          }
+        ],
+        "note": "前半句斯文，后半句突然粗俗，反差制造笑点；is a 连读 /ɪzə/，piece of 连读 /ˈpiːsə/。"
+      },
+      {
+        "time": 362,
+        "end": 366,
+        "en": "It's very nice. We just would like something else.",
+        "zh": "它挺好的，我们只是想换点别的。",
+        "vocab": [
+          {
+            "word": "would like",
+            "ipa": "/wʊd laɪk/",
+            "mean": "想要（礼貌）",
+            "audioStart": 364.32,
+            "audioEnd": 364.88
+          },
+          {
+            "word": "something else",
+            "ipa": "/ˈsʌmθɪŋ els/",
+            "mean": "别的东西",
+            "audioStart": 364.68,
+            "audioEnd": 365.72
+          }
+        ],
+        "note": "赶紧打圆场；would 弱读 /wəd/，something else 的 /ŋ/ 直接连到 else。"
+      },
+      {
+        "time": 365,
+        "end": 367,
+        "en": "No!",
+        "zh": "不是！",
+        "vocab": [
+          {
+            "word": "No",
+            "ipa": "/noʊ/",
+            "mean": "不",
+            "audioStart": 365.52,
+            "audioEnd": 366.44
+          }
+        ],
+        "note": "突然打断，音量拔高，与刚才的客气形成对比。"
+      },
+      {
+        "time": 366,
+        "end": 368,
+        "en": "Was there something wrong with it?",
+        "zh": "它有什么问题吗？",
+        "vocab": [
+          {
+            "word": "wrong with",
+            "ipa": "/rɔːŋ wɪð/",
+            "mean": "……有毛病",
+            "audioStart": 366.8,
+            "audioEnd": 367.36
+          }
+        ],
+        "note": "was there 弱读 /wəzðər/；with it 连读 /ˈwɪðɪt/，是退货时店员常问的话。"
+      },
+      {
+        "time": 367,
+        "end": 371,
+        "en": "We didn't even open it.",
+        "zh": "我们连打开都没打开过。",
+        "vocab": [
+          {
+            "word": "even",
+            "ipa": "/ˈiːvən/",
+            "mean": "甚至；连",
+            "audioStart": 368.08,
+            "audioEnd": 368.52
+          },
+          {
+            "word": "open",
+            "ipa": "/ˈoʊpən/",
+            "mean": "打开",
+            "audioStart": 368.32,
+            "audioEnd": 368.8
+          }
+        ],
+        "note": "说漏嘴了：没开过怎么知道是破烂？didn't even 连读，open it 连读 /ˈoʊpənɪt/。"
+      },
+      {
+        "time": 372,
+        "end": 375,
+        "en": "This is how you help?",
+        "zh": "你就是这么帮忙的？",
+        "vocab": [
+          {
+            "word": "help",
+            "ipa": "/help/",
+            "mean": "帮忙",
+            "audioStart": 373.44,
+            "audioEnd": 374.84
+          }
+        ],
+        "note": "陈述语序的反问，带责备；this is 连读 /ðɪsɪz/，重音在 help。"
+      },
+      {
+        "time": 374,
+        "end": 377,
+        "en": "Fine, it's your idea.",
+        "zh": "行吧，反正是你的主意。",
+        "vocab": [
+          {
+            "word": "Fine",
+            "ipa": "/faɪn/",
+            "mean": "行吧（不情愿）",
+            "audioStart": 374.92,
+            "audioEnd": 375.44
+          },
+          {
+            "word": "idea",
+            "ipa": "/aɪˈdiːə/",
+            "mean": "主意",
+            "audioStart": 375.72,
+            "audioEnd": 376.52
+          }
+        ],
+        "note": "这里的 fine 不是“很好”，而是赌气的“随你便”；your 重读，撇清责任。"
+      },
+      {
+        "time": 376,
+        "end": 380,
+        "en": "And why are we lying today?",
+        "zh": "那我们今天为什么要撒谎呢？",
+        "vocab": [
+          {
+            "word": "lying",
+            "ipa": "/ˈlaɪɪŋ/",
+            "mean": "撒谎",
+            "audioStart": 377.36,
+            "audioEnd": 378.0
+          }
+        ],
+        "note": "why are we 连读 /ˈwaɪərwi/；用 we 而不用 you，带点讽刺味道。"
+      },
+      {
+        "time": 379,
+        "end": 384,
+        "en": "My son bought us this coffee maker, and he means well.",
+        "zh": "我儿子给我们买了这台咖啡机，他也是一番好意。",
+        "vocab": [
+          {
+            "word": "bought",
+            "ipa": "/bɔːt/",
+            "mean": "买（buy 的过去式）",
+            "audioStart": 380.64,
+            "audioEnd": 381.08
+          },
+          {
+            "word": "coffee maker",
+            "ipa": "/ˈkɔːfi ˌmeɪkər/",
+            "mean": "咖啡机",
+            "audioStart": 381.2,
+            "audioEnd": 382.2
+          },
+          {
+            "word": "means well",
+            "ipa": "/miːnz ˈwel/",
+            "mean": "出于好意",
+            "audioStart": 382.32,
+            "audioEnd": 383.4
+          }
+        ],
+        "note": "bought us 连读，t 闪音化 /ˈbɔːɾəs/；and he 的 h 常脱落。he means well 后面多半跟着 but。"
+      },
+      {
+        "time": 383,
+        "end": 387,
+        "en": "But we would like to change it for something we can really use.",
+        "zh": "不过我们想把它换成真正用得上的东西。",
+        "vocab": [
+          {
+            "word": "change",
+            "ipa": "/tʃeɪndʒ/",
+            "mean": "更换",
+            "audioStart": 384.0,
+            "audioEnd": 384.52
+          },
+          {
+            "word": "really use",
+            "ipa": "/ˈriːəli juːz/",
+            "mean": "真正用得上",
+            "audioStart": 385.2,
+            "audioEnd": 386.28
+          }
+        ],
+        "note": "would like to 礼貌提要求，to 弱读 /tə/；can 弱读 /kən/，重音在 really use。"
+      },
+      {
+        "time": 386,
+        "end": 393,
+        "en": "You know, like, I don't know, a toaster or something.",
+        "zh": "你知道，比如，我也说不好，烤面包机什么的。",
+        "vocab": [
+          {
+            "word": "toaster",
+            "ipa": "/ˈtoʊstər/",
+            "mean": "烤面包机",
+            "audioStart": 389.8,
+            "audioEnd": 391.2
+          },
+          {
+            "word": "or something",
+            "ipa": "/ər ˈsʌmθɪŋ/",
+            "mean": "……什么的",
+            "audioStart": 391.04,
+            "audioEnd": 392.44
+          }
+        ],
+        "note": "一串填充语 you know, like, I don't know 假装随口一说，其实早有目标；or 弱读 /ər/。"
+      },
+      {
+        "time": 392,
+        "end": 395,
+        "en": "That's fine. You can pick out a toaster over there.",
+        "zh": "没问题，您可以去那边挑一台烤面包机。",
+        "vocab": [
+          {
+            "word": "pick out",
+            "ipa": "/pɪk ˈaʊt/",
+            "mean": "挑选",
+            "audioStart": 393.36,
+            "audioEnd": 393.84
+          },
+          {
+            "word": "over there",
+            "ipa": "/ˈoʊvər ðer/",
+            "mean": "在那边",
+            "audioStart": 394.04,
+            "audioEnd": 394.72
+          }
+        ],
+        "note": "can 弱读 /kən/；pick out a 连读 /pɪˈkaʊɾə/，toaster over 也由 r 自然相连。"
+      },
+      {
+        "time": 394,
+        "end": 399,
+        "en": "Oh, thank you very much. Shalom.",
+        "zh": "哦，太谢谢您了。沙洛姆。",
+        "vocab": [
+          {
+            "word": "Shalom",
+            "ipa": "/ʃəˈloʊm/",
+            "mean": "希伯来语问候语：平安；再见",
+            "audioStart": 397.24,
+            "audioEnd": 398.64
+          }
+        ],
+        "note": "呼应前面的 I'm Jewish，特意用希伯来语道别来补救；重音在第二音节。"
+      }
+    ]
+  },
+  {
     "id": "day-34",
     "day": "Day 34",
     "title": "You're Positive He's Not Santa? (睡前谈心：他真的不是圣诞老人吗？)",
