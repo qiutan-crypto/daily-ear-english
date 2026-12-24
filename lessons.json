@@ -1,5 +1,621 @@
 [
   {
+    "id": "day-36",
+    "day": "Day 36",
+    "title": "Don't Be Such a Grinch (圣诞装饰大战：弗雷泽的圣诞噩梦)",
+    "show": "Frasier《欢乐一家亲》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:05",
+    "clipStart": 37,
+    "clipEnd": 102,
+    "videoId": "BEr6lBVlZ38",
+    "keywords": [
+      {
+        "word": "all over again",
+        "ipa": "/ɔːl ˌoʊvər əˈɡen/",
+        "meaning": "又从头来一遍；重演",
+        "example": "My childhood Christmases all over again.",
+        "audioStart": 40.48,
+        "audioEnd": 41.38,
+        "audioKind": "word"
+      },
+      {
+        "word": "hurt his feelings",
+        "ipa": "/hɜːrt ɪz ˈfiːlɪŋz/",
+        "meaning": "伤他的心；让他难过",
+        "example": "Only now Mom isn't here to say, \"Shut up, you'll hurt his feelings.\"",
+        "audioStart": 44.66,
+        "audioEnd": 45.48,
+        "audioKind": "word"
+      },
+      {
+        "word": "Grinch",
+        "ipa": "/ɡrɪntʃ/",
+        "meaning": "格林奇；圣诞节扫兴的人（出自苏斯博士童书）",
+        "example": "Aw, don't be such a Grinch.",
+        "audioStart": 47.92,
+        "audioEnd": 48.6,
+        "audioKind": "word"
+      },
+      {
+        "word": "secret ingredient",
+        "ipa": "/ˈsiːkrət ɪnˈɡriːdiənt/",
+        "meaning": "秘密配料；独门秘方",
+        "example": "You see, Grammy Moon had a secret ingredient.",
+        "audioStart": 81.86,
+        "audioEnd": 82.88,
+        "audioKind": "word"
+      },
+      {
+        "word": "blinding flash",
+        "ipa": "/ˈblaɪndɪŋ flæʃ/",
+        "meaning": "刺眼的闪光",
+        "example": "She'd soak it for hours in rum, then ignite it in a blinding flash.",
+        "audioStart": 86.24,
+        "audioEnd": 87.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "holiday spirit",
+        "ipa": "/ˈhɑːlədeɪ ˈspɪrɪt/",
+        "meaning": "节日气氛；过节的心情",
+        "example": "The smell of burning hair puts me in the holiday spirit.",
+        "audioStart": 96.18,
+        "audioEnd": 97.1,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 42,
+        "tag": "吞音/连读",
+        "title": "Mom isn't here to say",
+        "desc": "isn't 的末尾 t 不爆破，读 /ˈɪznt̚/，紧接 here；to 弱读成 /tə/，整体约为 /ˈmɑːm ˈɪzn(t) ˈhɪr tə seɪ/。",
+        "tip": "听法提示：否定只藏在 /zn/ 的鼻音里；重音在 Mom 和 here，意思是“可惜妈妈不在了，没人拦我”。",
+        "audioStart": 42.89,
+        "audioEnd": 44.32
+      },
+      {
+        "time": 47,
+        "tag": "吞音/连读",
+        "title": "don't be such a Grinch",
+        "desc": "don't 的 t 在 b 前不爆破，读 /doʊnt̚ bi/；such a 连读成 /ˈsʌtʃə/，整体约为 /ˈdoʊn(t) bi ˌsʌtʃə ˈɡrɪntʃ/。",
+        "tip": "听法提示：记住句型 don't be such a + 名词，“别这么……”；such a 听起来像一个词。",
+        "audioStart": 46.99,
+        "audioEnd": 48.82
+      },
+      {
+        "time": 61,
+        "tag": "弱读/缩读",
+        "title": "I'm gonna throw him off the balcony",
+        "desc": "going to 缩成 gonna /ˈɡənə/；him 的 h 脱落，读 /ɪm/，与 throw 相连：/ˈθroʊɪm ˈɔːf ðə ˈbælkəni/。前面的 because 也只剩 /kəz/。",
+        "tip": "听法提示：听到 /ˈθroʊɪm/ 要还原成 throw him；抓住 throw、off、balcony 三个重读词。",
+        "audioStart": 61.69,
+        "audioEnd": 63.36
+      },
+      {
+        "time": 73,
+        "tag": "同化/口音",
+        "title": "stiff flour pudding",
+        "desc": "stiff 的词尾 /f/ 和 flour 的词首 /f/ 合成一个拉长的 /fː/，约为 /stɪˈfːlaʊə ˈpʊdɪŋ/；达芙妮是英国口音，flour 词尾不卷舌。",
+        "tip": "听法提示：两个相同辅音相遇只发一次，连自动字幕都把 stiff 听成了 still；靠“面粉布丁”的语境来还原。",
+        "audioStart": 73.57,
+        "audioEnd": 75.14
+      },
+      {
+        "time": 82,
+        "tag": "弱读/连读",
+        "title": "She'd soak it for hours in rum",
+        "desc": "She'd = she would，表示过去常做的事，d 很轻；soak it 连读成 /ˈsoʊkɪt/，for 弱读：/ʃid ˈsoʊkɪt fər ˈaʊəz ɪn ˈrʌm/。",
+        "tip": "听法提示：轻轻的 /d/ 是“过去总是”的信号；hours 的 h 不发音，别听成 ours。",
+        "audioStart": 82.91,
+        "audioEnd": 85.56
+      },
+      {
+        "time": 95,
+        "tag": "弱读/连读",
+        "title": "puts me in the holiday spirit",
+        "desc": "me in the 三个虚词快速带过，约为 /ˈpʊts mi ɪn ðə ˈhɒlədeɪ ˈspɪrɪt/；英式 holiday 的首元音是圆唇 /ɒ/，美式是 /ɑː/。",
+        "tip": "听法提示：put someone in the ... spirit/mood 是固定搭配；句子重音和笑点都落在最后的 holiday spirit。",
+        "audioStart": 95.31,
+        "audioEnd": 97.32
+      }
+    ],
+    "transcript": [
+      {
+        "time": 37,
+        "end": 39,
+        "en": "Oh God.",
+        "zh": "天哪。",
+        "vocab": [
+          {
+            "word": "God",
+            "ipa": "/ɡɑːd/",
+            "mean": "天哪（感叹）",
+            "audioStart": 37.78,
+            "audioEnd": 38.12
+          }
+        ],
+        "note": "看到满屋子的圣诞装饰，弗雷泽绝望地叹气；音调下沉，God 拖长。"
+      },
+      {
+        "time": 38,
+        "end": 42,
+        "en": "My childhood Christmases all over again.",
+        "zh": "我童年的圣诞节又重演了。",
+        "vocab": [
+          {
+            "word": "childhood",
+            "ipa": "/ˈtʃaɪldhʊd/",
+            "mean": "童年",
+            "audioStart": 39.3,
+            "audioEnd": 39.9
+          },
+          {
+            "word": "all over again",
+            "ipa": "/ɔːl ˌoʊvər əˈɡen/",
+            "mean": "又从头来一遍",
+            "audioStart": 40.48,
+            "audioEnd": 41.38
+          }
+        ],
+        "note": "没有动词的感叹句；Christmases 比单数多一个 /ɪz/，over again 由 r 连读成 /ˌoʊvərəˈɡen/。"
+      },
+      {
+        "time": 42,
+        "end": 46,
+        "en": "Only now Mom isn't here to say, \"Shut up, you'll hurt his feelings.\"",
+        "zh": "只不过如今妈妈不在了，没人说：“闭嘴，你会伤他的心的。”",
+        "vocab": [
+          {
+            "word": "Shut up",
+            "ipa": "/ʃʌt ˈʌp/",
+            "mean": "闭嘴",
+            "audioStart": 43.9,
+            "audioEnd": 44.64
+          },
+          {
+            "word": "hurt his feelings",
+            "ipa": "/hɜːrt ɪz ˈfiːlɪŋz/",
+            "mean": "伤他的心",
+            "audioStart": 44.66,
+            "audioEnd": 45.48
+          }
+        ],
+        "note": "shut up 中 t 闪音化，读 /ʃʌˈɾʌp/；his 的 h 常脱落。一边模仿妈妈，一边把真心话说给爸爸听。"
+      },
+      {
+        "time": 47,
+        "end": 49,
+        "en": "Aw, don't be such a Grinch.",
+        "zh": "哎呀，别这么扫兴嘛。",
+        "vocab": [
+          {
+            "word": "such a",
+            "ipa": "/sʌtʃ ə/",
+            "mean": "这么一个；如此",
+            "audioStart": 47.52,
+            "audioEnd": 48.12
+          },
+          {
+            "word": "Grinch",
+            "ipa": "/ɡrɪntʃ/",
+            "mean": "圣诞扫兴鬼",
+            "audioStart": 47.92,
+            "audioEnd": 48.6
+          }
+        ],
+        "note": "马丁兴致正高，毫不在意；such a 连读 /ˈsʌtʃə/，重音落在 Grinch。"
+      },
+      {
+        "time": 50,
+        "end": 52,
+        "en": "Ho, ho, ho.",
+        "zh": "嚯，嚯，嚯。",
+        "vocab": [
+          {
+            "word": "Ho",
+            "ipa": "/hoʊ/",
+            "mean": "嚯（圣诞老人的笑声）",
+            "audioStart": 50.06,
+            "audioEnd": 50.66
+          }
+        ],
+        "note": "电动圣诞老人的招牌笑声；三个音节节奏均匀，声音低沉。"
+      },
+      {
+        "time": 53,
+        "end": 56,
+        "en": "It works when you step on the mat.",
+        "zh": "你一踩垫子它就会响。",
+        "vocab": [
+          {
+            "word": "works",
+            "ipa": "/wɜːrks/",
+            "mean": "运转；起作用",
+            "audioStart": 54.02,
+            "audioEnd": 54.46
+          },
+          {
+            "word": "step on",
+            "ipa": "/step ɑːn/",
+            "mean": "踩上",
+            "audioStart": 54.52,
+            "audioEnd": 55.18
+          },
+          {
+            "word": "mat",
+            "ipa": "/mæt/",
+            "mean": "垫子",
+            "audioStart": 55.14,
+            "audioEnd": 55.68
+          }
+        ],
+        "note": "work 指机器“运转”；step on 连读 /ˈstepɑːn/，when you 弱读一带而过。"
+      },
+      {
+        "time": 55,
+        "end": 57,
+        "en": "Ho, ho, ho.",
+        "zh": "嚯，嚯，嚯。",
+        "vocab": [
+          {
+            "word": "Ho",
+            "ipa": "/hoʊ/",
+            "mean": "嚯（圣诞老人的笑声）",
+            "audioStart": 55.66,
+            "audioEnd": 55.92
+          }
+        ],
+        "note": "垫子又被踩到，机器再次响起，正好打断对话制造笑点。"
+      },
+      {
+        "time": 56,
+        "end": 61,
+        "en": "It can say, \"Ho, ho, ho,\" \"Merry Christmas,\" or \"Happy Holiday.\"",
+        "zh": "它会说“嚯嚯嚯”“圣诞快乐”，还有“节日快乐”。",
+        "vocab": [
+          {
+            "word": "Merry Christmas",
+            "ipa": "/ˌmeri ˈkrɪsməs/",
+            "mean": "圣诞快乐",
+            "audioStart": 58.3,
+            "audioEnd": 59.14
+          },
+          {
+            "word": "Happy Holiday",
+            "ipa": "/ˌhæpi ˈhɑːlədeɪ/",
+            "mean": "节日快乐",
+            "audioStart": 59.14,
+            "audioEnd": 60.08
+          }
+        ],
+        "note": "得意地介绍新玩具；can 弱读 /kən/，or 弱读 /ər/。平时更常说复数 Happy Holidays。"
+      },
+      {
+        "time": 59,
+        "end": 64,
+        "en": "Yes, well, I hope it can say \"Geronimo,\" 'cause I'm gonna throw him off the balcony.",
+        "zh": "是吗，那我希望它还会喊“杰罗尼莫”，因为我要把它从阳台上扔下去。",
+        "vocab": [
+          {
+            "word": "Geronimo",
+            "ipa": "/dʒəˈrɑːnɪmoʊ/",
+            "mean": "跳伞或高处跳下时的呐喊",
+            "audioStart": 61.08,
+            "audioEnd": 61.78
+          },
+          {
+            "word": "throw him off",
+            "ipa": "/θroʊ ɪm ɔːf/",
+            "mean": "把他扔下去",
+            "audioStart": 62.04,
+            "audioEnd": 62.7
+          },
+          {
+            "word": "balcony",
+            "ipa": "/ˈbælkəni/",
+            "mean": "阳台",
+            "audioStart": 62.62,
+            "audioEnd": 63.14
+          }
+        ],
+        "note": "Geronimo 是美国伞兵跳伞时的喊声，所以接“扔下阳台”才好笑；'cause 读 /kəz/，throw him 省 h。"
+      },
+      {
+        "time": 65,
+        "end": 69,
+        "en": "Well, I'm off to Joe's parents' house.",
+        "zh": "好了，我要去乔的父母家了。",
+        "vocab": [
+          {
+            "word": "off to",
+            "ipa": "/ɔːf tə/",
+            "mean": "动身去……",
+            "audioStart": 66.74,
+            "audioEnd": 67.2
+          },
+          {
+            "word": "parents' house",
+            "ipa": "/ˈperənts haʊs/",
+            "mean": "父母家",
+            "audioStart": 67.3,
+            "audioEnd": 68.22
+          }
+        ],
+        "note": "达芙妮登场；I'm off to + 地点 = “我这就去……”，off 重读，to 弱读 /tə/。"
+      },
+      {
+        "time": 68,
+        "end": 70,
+        "en": "So you've been busy in the kitchen?",
+        "zh": "这么说你一直在厨房忙活？",
+        "vocab": [
+          {
+            "word": "busy",
+            "ipa": "/ˈbɪzi/",
+            "mean": "忙碌的",
+            "audioStart": 68.7,
+            "audioEnd": 69.14
+          },
+          {
+            "word": "kitchen",
+            "ipa": "/ˈkɪtʃɪn/",
+            "mean": "厨房",
+            "audioStart": 69.16,
+            "audioEnd": 69.64
+          }
+        ],
+        "note": "陈述语序加升调表示询问；you've been 弱读成 /jəvbɪn/，重音在 busy 和 kitchen。"
+      },
+      {
+        "time": 69,
+        "end": 71,
+        "en": "Yeah.",
+        "zh": "是啊。",
+        "vocab": [
+          {
+            "word": "Yeah",
+            "ipa": "/jeə/",
+            "mean": "是啊",
+            "audioStart": 69.66,
+            "audioEnd": 70.08
+          }
+        ],
+        "note": "轻快的应答，马上引出她的拿手甜点。"
+      },
+      {
+        "time": 70,
+        "end": 73,
+        "en": "I'm bringing Grammy Moon's famous plum duff.",
+        "zh": "我带了穆恩奶奶有名的葡萄干布丁。",
+        "vocab": [
+          {
+            "word": "bringing",
+            "ipa": "/ˈbrɪŋɪŋ/",
+            "mean": "带来",
+            "audioStart": 70.66,
+            "audioEnd": 71.08
+          },
+          {
+            "word": "Grammy",
+            "ipa": "/ˈɡræmi/",
+            "mean": "奶奶（昵称）",
+            "audioStart": 70.88,
+            "audioEnd": 71.36
+          },
+          {
+            "word": "plum duff",
+            "ipa": "/plʌm ˈdʌf/",
+            "mean": "英式葡萄干布丁",
+            "audioStart": 71.92,
+            "audioEnd": 72.66
+          }
+        ],
+        "note": "达芙妮姓 Moon，来自曼彻斯特；plum duff 是英国传统甜点，这里的 plum 指葡萄干，自动字幕常听错。"
+      },
+      {
+        "time": 73,
+        "end": 77,
+        "en": "It's a stiff flour pudding, boiled in a cloth bag.",
+        "zh": "是一种扎实的面粉布丁，装在布袋里煮。",
+        "vocab": [
+          {
+            "word": "stiff",
+            "ipa": "/stɪf/",
+            "mean": "硬的；扎实的",
+            "audioStart": 73.8,
+            "audioEnd": 74.18
+          },
+          {
+            "word": "boiled",
+            "ipa": "/bɔɪld/",
+            "mean": "水煮的",
+            "audioStart": 74.72,
+            "audioEnd": 75.34
+          },
+          {
+            "word": "cloth bag",
+            "ipa": "/klɔːθ bæɡ/",
+            "mean": "布袋",
+            "audioStart": 75.42,
+            "audioEnd": 76.24
+          }
+        ],
+        "note": "stiff flour 两个 /f/ 合成一个；boiled in a 连读 /ˈbɔɪldɪnə/。描述得越认真，越不让人想吃。"
+      },
+      {
+        "time": 77,
+        "end": 79,
+        "en": "Who gets to lick the bag?",
+        "zh": "那谁有幸来舔那个袋子？",
+        "vocab": [
+          {
+            "word": "gets to",
+            "ipa": "/ɡets tə/",
+            "mean": "有机会；得以",
+            "audioStart": 77.32,
+            "audioEnd": 77.82
+          },
+          {
+            "word": "lick",
+            "ipa": "/lɪk/",
+            "mean": "舔",
+            "audioStart": 77.62,
+            "audioEnd": 78.0
+          }
+        ],
+        "note": "化用孩子们抢着 lick the bowl（舔搅拌碗）的说法，一本正经地挖苦；gets to 读 /ˈɡetstə/。"
+      },
+      {
+        "time": 79,
+        "end": 83,
+        "en": "No. You see, Grammy Moon had a secret ingredient.",
+        "zh": "不是啦。你看，穆恩奶奶有个秘密配方。",
+        "vocab": [
+          {
+            "word": "You see",
+            "ipa": "/ju siː/",
+            "mean": "你看；是这样的",
+            "audioStart": 80.52,
+            "audioEnd": 81.0
+          },
+          {
+            "word": "secret ingredient",
+            "ipa": "/ˈsiːkrət ɪnˈɡriːdiənt/",
+            "mean": "秘密配料",
+            "audioStart": 81.86,
+            "audioEnd": 82.88
+          }
+        ],
+        "note": "没听出对方在挖苦，继续讲故事；had a 连读 /ˈhædə/，secret 的 t 不爆破，直接连 ingredient。"
+      },
+      {
+        "time": 83,
+        "end": 88,
+        "en": "She'd soak it for hours in rum, then ignite it in a blinding flash.",
+        "zh": "她会把它在朗姆酒里泡上好几个小时，然后“轰”的一下点着，亮得刺眼。",
+        "vocab": [
+          {
+            "word": "soak",
+            "ipa": "/soʊk/",
+            "mean": "浸泡",
+            "audioStart": 83.58,
+            "audioEnd": 84.06
+          },
+          {
+            "word": "ignite",
+            "ipa": "/ɪɡˈnaɪt/",
+            "mean": "点燃",
+            "audioStart": 85.54,
+            "audioEnd": 86.14
+          },
+          {
+            "word": "blinding flash",
+            "ipa": "/ˈblaɪndɪŋ flæʃ/",
+            "mean": "刺眼的闪光",
+            "audioStart": 86.24,
+            "audioEnd": 87.32
+          }
+        ],
+        "note": "She'd = she would，表示过去的习惯；ignite it in a 一串连读，重音在 blinding flash。"
+      },
+      {
+        "time": 87,
+        "end": 92,
+        "en": "As soon as she came outta the kitchen with no eyebrows, we knew dessert was ready.",
+        "zh": "只要她没了眉毛从厨房出来，我们就知道甜点好了。",
+        "vocab": [
+          {
+            "word": "As soon as",
+            "ipa": "/əz ˈsuːn əz/",
+            "mean": "一……就……",
+            "audioStart": 88.02,
+            "audioEnd": 88.92
+          },
+          {
+            "word": "eyebrows",
+            "ipa": "/ˈaɪbraʊz/",
+            "mean": "眉毛",
+            "audioStart": 90.04,
+            "audioEnd": 90.74
+          },
+          {
+            "word": "dessert",
+            "ipa": "/dɪˈzɜːrt/",
+            "mean": "甜点",
+            "audioStart": 90.9,
+            "audioEnd": 91.46
+          }
+        ],
+        "note": "out of 缩成 outta，读 /ˈaʊtə/；笑点 no eyebrows 说得若无其事。dessert 重音在后，别和 desert 混淆。"
+      },
+      {
+        "time": 93,
+        "end": 98,
+        "en": "You know, to this day, the smell of burning hair puts me in the holiday spirit.",
+        "zh": "你知道吗，直到今天，一闻到头发烧焦的味道，我就有了过节的心情。",
+        "vocab": [
+          {
+            "word": "to this day",
+            "ipa": "/tə ðɪs deɪ/",
+            "mean": "直到今天",
+            "audioStart": 93.7,
+            "audioEnd": 94.4
+          },
+          {
+            "word": "burning hair",
+            "ipa": "/ˈbɜːrnɪŋ her/",
+            "mean": "烧焦的头发",
+            "audioStart": 94.92,
+            "audioEnd": 95.74
+          },
+          {
+            "word": "holiday spirit",
+            "ipa": "/ˈhɑːlədeɪ ˈspɪrɪt/",
+            "mean": "节日气氛",
+            "audioStart": 96.18,
+            "audioEnd": 97.1
+          }
+        ],
+        "note": "温情语气配荒唐内容；smell of 连读 /ˈsmeləv/，英式口音里 burning 和 hair 的 r 都不卷舌。"
+      },
+      {
+        "time": 99,
+        "end": 101,
+        "en": "Bye. Merry Christmas.",
+        "zh": "再见。圣诞快乐。",
+        "vocab": [
+          {
+            "word": "Bye",
+            "ipa": "/baɪ/",
+            "mean": "再见",
+            "audioStart": 99.14,
+            "audioEnd": 99.7
+          }
+        ],
+        "note": "轻快告别；Christmas 的 t 不发音，读 /ˈkrɪsməs/。"
+      },
+      {
+        "time": 100,
+        "end": 102,
+        "en": "Merry Christmas.",
+        "zh": "圣诞快乐。",
+        "vocab": [
+          {
+            "word": "Merry",
+            "ipa": "/ˈmeri/",
+            "mean": "快乐的",
+            "audioStart": 99.98,
+            "audioEnd": 100.54
+          }
+        ],
+        "note": "弗雷泽礼貌回应，语调平淡，明显还没从装饰的打击中缓过来。"
+      }
+    ]
+  },
+  {
     "id": "day-35",
     "day": "Day 35",
     "title": "Are You Returning This? (圣诞退货：公婆硬着头皮去换礼物)",
