@@ -1,5 +1,494 @@
 [
   {
+    "id": "day-37",
+    "day": "Day 37",
+    "title": "A Great Gift (守护天使的礼物：没有你的世界)",
+    "show": "It's a Wonderful Life《生活多美好》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:02",
+    "clipStart": 0,
+    "clipEnd": 62,
+    "videoId": "TNQ76UyurLA",
+    "keywords": [
+      {
+        "word": "guardian angel",
+        "ipa": "/ˈɡɑːrdiən ˈeɪndʒəl/",
+        "meaning": "守护天使；也比喻暗中帮助你的人",
+        "example": "I told you, George. I'm your guardian angel.",
+        "audioStart": 4.14,
+        "audioEnd": 5.44,
+        "audioKind": "word"
+      },
+      {
+        "word": "hypnotist",
+        "ipa": "/ˈhɪpnətɪst/",
+        "meaning": "催眠师",
+        "example": "What else are you? What, are you—you a hypnotist?",
+        "audioStart": 15.46,
+        "audioEnd": 16.14,
+        "audioKind": "word"
+      },
+      {
+        "word": "identity",
+        "ipa": "/aɪˈdentəti/",
+        "meaning": "身份",
+        "example": "You're nobody. You have no identity.",
+        "audioStart": 28.6,
+        "audioEnd": 29.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "driver's license",
+        "ipa": "/ˈdraɪvərz ˌlaɪsns/",
+        "meaning": "驾照（美式说法；英式为 driving licence）",
+        "example": "You have no papers, no cards, no driver's license, no 4-F card, no insurance policy.",
+        "audioStart": 38.14,
+        "audioEnd": 39.26,
+        "audioKind": "word"
+      },
+      {
+        "word": "insurance policy",
+        "ipa": "/ɪnˈʃʊrəns ˌpɑːləsi/",
+        "meaning": "保险单（policy 在这里不是“政策”）",
+        "example": "You have no papers, no cards, no driver's license, no 4-F card, no insurance policy.",
+        "audioStart": 41.08,
+        "audioEnd": 42.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "a great gift",
+        "ipa": "/ə ɡreɪt ɡɪft/",
+        "meaning": "一份珍贵的礼物",
+        "example": "You've been given a great gift, George, a chance to see what the world would be like without you.",
+        "audioStart": 55.32,
+        "audioEnd": 56.28,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 17,
+        "tag": "连读/弱读",
+        "title": "why am I seeing",
+        "desc": "why am I 三个词首尾都是元音，中间没有停顿，am 弱读成 /əm/，整体约为 /ˈwaɪəmaɪ ˈsiːɪŋ/。",
+        "tip": "听法提示：先抓住 why 和 seeing 两个重音，中间模糊的 /əmaɪ/ 就是 am I。",
+        "audioStart": 17.39,
+        "audioEnd": 18.64
+      },
+      {
+        "time": 19,
+        "tag": "同化",
+        "title": "Don't you understand",
+        "desc": "t 和后面的 /j/ 融合成 /tʃ/，Don't you 约为 /ˈdoʊntʃu/，整句约为 /ˈdoʊntʃu ˌʌndərˈstænd/。",
+        "tip": "听法提示：听到 /ntʃu/ 就还原成 -n't you，同类还有 can't you、won't you。",
+        "audioStart": 19.87,
+        "audioEnd": 21.56
+      },
+      {
+        "time": 24,
+        "tag": "吞音/连读",
+        "title": "if I wasn't born, who am I",
+        "desc": "wasn't 的 t 夹在 n 和 b 之间，通常省去，约为 /ˈwʌzn ˈbɔːrn/；who am I 之间有轻微的 /w/ 滑音，约为 /ˌhuːʷəmˈaɪ/。",
+        "tip": "听法提示：t 听不到时，靠 /zn/ 这个鼻音判断否定，别听成 was born。",
+        "audioStart": 24.59,
+        "audioEnd": 26.34
+      },
+      {
+        "time": 29,
+        "tag": "弱读/连读",
+        "title": "What do you mean",
+        "desc": "do you 弱读成 /dəjə/，What 的 t 不爆破并与 d 合并，整体约为 /ˌwʌdəjəˈmiːn/。",
+        "tip": "听法提示：把它当成一个整块来记；后面接对方刚说过的词，意思是“什么叫……”，表示不服气。",
+        "audioStart": 29.13,
+        "audioEnd": 30.3
+      },
+      {
+        "time": 42,
+        "tag": "同音词",
+        "title": "They're not there, either",
+        "desc": "They're 与 there 都读 /ðer/（They're 弱读时更短），not 的 t 不爆破：/ðer ˈnɑːt̚ ˈðer ˈiːðər/。",
+        "tip": "听法提示：句首的是主语加 are，not 后面的是地点“那儿”；句尾 either 表示“也不”。",
+        "audioStart": 42.83,
+        "audioEnd": 44.96
+      },
+      {
+        "time": 58,
+        "tag": "弱读/连读",
+        "title": "what the world would be like without you",
+        "desc": "would 弱读成 /wəd/，和 world 词尾的 /ld/ 挤在一起；without 的 t 遇到 you 可不爆破，也可同化成 /tʃ/：/wʌt̚ ðə ˈwɜːrld wəd bi ˈlaɪk wɪˈðaʊt ju/。",
+        "tip": "听法提示：记住句型 what ... would be like，“……会是什么样”；重音在 world、like、without。",
+        "audioStart": 58.29,
+        "audioEnd": 60.86
+      }
+    ],
+    "transcript": [
+      {
+        "time": 0,
+        "end": 2,
+        "en": "Look, who are you?",
+        "zh": "听着，你到底是谁？",
+        "vocab": [
+          {
+            "word": "Look",
+            "ipa": "/lʊk/",
+            "mean": "听着；喂（引起注意）",
+            "audioStart": 0.44,
+            "audioEnd": 1.04
+          }
+        ],
+        "note": "乔治又困惑又不耐烦；Look 用来引起注意，不是“看”。who are you 连读，重音落在 are 上，带追问语气。"
+      },
+      {
+        "time": 2,
+        "end": 6,
+        "en": "I told you, George. I'm your guardian angel.",
+        "zh": "我跟你说过了，乔治，我是你的守护天使。",
+        "vocab": [
+          {
+            "word": "told you",
+            "ipa": "/toʊld ju/",
+            "mean": "告诉过你",
+            "audioStart": 2.66,
+            "audioEnd": 3.34
+          },
+          {
+            "word": "guardian angel",
+            "ipa": "/ˈɡɑːrdiən ˈeɪndʒəl/",
+            "mean": "守护天使",
+            "audioStart": 4.14,
+            "audioEnd": 5.44
+          }
+        ],
+        "note": "克拉伦斯温和耐心；told you 的 d 和 y 常同化成 /ˈtoʊldʒu/，your 弱读成 /jər/。"
+      },
+      {
+        "time": 5,
+        "end": 7,
+        "en": "Yeah, yeah, I know. You told me that.",
+        "zh": "对，对，我知道，这你说过了。",
+        "vocab": [
+          {
+            "word": "I know",
+            "ipa": "/aɪ noʊ/",
+            "mean": "我知道",
+            "audioStart": 5.6,
+            "audioEnd": 6.0
+          },
+          {
+            "word": "told me that",
+            "ipa": "/toʊld mi ðæt/",
+            "mean": "跟我说过这个",
+            "audioStart": 5.96,
+            "audioEnd": 6.64
+          }
+        ],
+        "note": "敷衍的 yeah, yeah 表示根本不信；told me 的 d 很轻，that 句尾的 t 不爆破。"
+      },
+      {
+        "time": 12,
+        "end": 17,
+        "en": "What else are you? What, are you—you a hypnotist?",
+        "zh": "你还是什么人？怎么，你是……你是个催眠师吗？",
+        "vocab": [
+          {
+            "word": "What else",
+            "ipa": "/wʌt els/",
+            "mean": "还有什么",
+            "audioStart": 12.78,
+            "audioEnd": 13.54
+          },
+          {
+            "word": "hypnotist",
+            "ipa": "/ˈhɪpnətɪst/",
+            "mean": "催眠师",
+            "audioStart": 15.46,
+            "audioEnd": 16.14
+          }
+        ],
+        "note": "詹姆斯·斯图尔特招牌式的结巴；第二个 What 是“怎么着”的语气词，else are you 连成一串。"
+      },
+      {
+        "time": 16,
+        "end": 18,
+        "en": "No. Of course not.",
+        "zh": "不是，当然不是。",
+        "vocab": [
+          {
+            "word": "Of course not",
+            "ipa": "/əv ˈkɔːrs nɑːt/",
+            "mean": "当然不是",
+            "audioStart": 16.76,
+            "audioEnd": 17.54
+          }
+        ],
+        "note": "语气平和；of course 中 of 弱读成 /əv/，常只剩 /ə/，not 重读，句尾 t 不爆破。"
+      },
+      {
+        "time": 17,
+        "end": 20,
+        "en": "Well, then, why am I seeing all these strange things here?",
+        "zh": "那好，我为什么会看到这些怪事？",
+        "vocab": [
+          {
+            "word": "seeing",
+            "ipa": "/ˈsiːɪŋ/",
+            "mean": "看见（此处指产生幻觉似的看到）",
+            "audioStart": 18.04,
+            "audioEnd": 18.42
+          },
+          {
+            "word": "strange things",
+            "ipa": "/streɪndʒ θɪŋz/",
+            "mean": "奇怪的事",
+            "audioStart": 18.54,
+            "audioEnd": 19.54
+          }
+        ],
+        "note": "why am I 连读成 /ˈwaɪəmaɪ/；重音在 seeing 和 strange things，越说越急。"
+      },
+      {
+        "time": 20,
+        "end": 22,
+        "en": "Don't you understand, George?",
+        "zh": "你还不明白吗，乔治？",
+        "vocab": [
+          {
+            "word": "Don't you",
+            "ipa": "/ˈdoʊntʃu/",
+            "mean": "难道你不……",
+            "audioStart": 20.1,
+            "audioEnd": 20.78
+          },
+          {
+            "word": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "mean": "明白；理解",
+            "audioStart": 20.58,
+            "audioEnd": 21.34
+          }
+        ],
+        "note": "Don't you 同化成 /ˈdoʊntʃu/；否定疑问句带“你怎么还不明白”的惋惜。"
+      },
+      {
+        "time": 22,
+        "end": 25,
+        "en": "It's because you were not born.",
+        "zh": "因为你从来没有出生过。",
+        "vocab": [
+          {
+            "word": "because",
+            "ipa": "/bɪˈkəz/",
+            "mean": "因为",
+            "audioStart": 22.68,
+            "audioEnd": 23.22
+          },
+          {
+            "word": "not born",
+            "ipa": "/nɑːt bɔːrn/",
+            "mean": "没有出生",
+            "audioStart": 23.44,
+            "audioEnd": 24.42
+          }
+        ],
+        "note": "全片的关键设定。were not 没有缩读，not 和 born 都重读，字字清楚，强调事实。"
+      },
+      {
+        "time": 24,
+        "end": 27,
+        "en": "Well, if I wasn't born, who am I?",
+        "zh": "好，要是我没出生过，那我是谁？",
+        "vocab": [
+          {
+            "word": "wasn't",
+            "ipa": "/ˈwʌznt/",
+            "mean": "不是；没有（was not 的缩写）",
+            "audioStart": 24.96,
+            "audioEnd": 25.38
+          },
+          {
+            "word": "who am I",
+            "ipa": "/huː æm aɪ/",
+            "mean": "我是谁",
+            "audioStart": 25.44,
+            "audioEnd": 26.12
+          }
+        ],
+        "note": "抓住对方的逻辑反驳；wasn't 的 t 几乎听不见，who am I 连读成 /ˌhuːəmˈaɪ/，中间有轻微的 /w/ 滑音。"
+      },
+      {
+        "time": 26,
+        "end": 30,
+        "en": "You're nobody. You have no identity.",
+        "zh": "你谁也不是，你没有身份。",
+        "vocab": [
+          {
+            "word": "nobody",
+            "ipa": "/ˈnoʊbədi/",
+            "mean": "无名之辈；此处指并不存在的人",
+            "audioStart": 26.68,
+            "audioEnd": 27.2
+          },
+          {
+            "word": "identity",
+            "ipa": "/aɪˈdentəti/",
+            "mean": "身份",
+            "audioStart": 28.6,
+            "audioEnd": 29.24
+          }
+        ],
+        "note": "You're 弱读成 /jər/；nobody 在这里作名词，意思是“无此人”，两句话的重音分别在 nobody 和 identity。"
+      },
+      {
+        "time": 29,
+        "end": 32,
+        "en": "What do you mean, no identity? My name's George Bailey.",
+        "zh": "什么叫没有身份？我叫乔治·贝利。",
+        "vocab": [
+          {
+            "word": "What do you mean",
+            "ipa": "/wʌt də jə miːn/",
+            "mean": "你什么意思；什么叫……",
+            "audioStart": 29.36,
+            "audioEnd": 30.08
+          },
+          {
+            "word": "name's",
+            "ipa": "/neɪmz/",
+            "mean": "名字是（name is 的缩写）",
+            "audioStart": 30.72,
+            "audioEnd": 31.18
+          }
+        ],
+        "note": "What do you mean 压缩成 /ˌwʌdəjəˈmiːn/，后面直接重复对方的话来反驳；name's = name is。"
+      },
+      {
+        "time": 31,
+        "end": 34,
+        "en": "There is no George Bailey.",
+        "zh": "根本没有乔治·贝利这个人。",
+        "vocab": [
+          {
+            "word": "There is no",
+            "ipa": "/ðer ɪz noʊ/",
+            "mean": "没有；不存在",
+            "audioStart": 31.72,
+            "audioEnd": 32.46
+          }
+        ],
+        "note": "There is 不缩读，no 重读，平静却斩钉截铁。there is no + 人名 = “查无此人”。"
+      },
+      {
+        "time": 34,
+        "end": 43,
+        "en": "You have no papers, no cards, no driver's license, no 4-F card, no insurance policy.",
+        "zh": "你没有证件，没有卡片，没有驾照，没有 4-F 免役证，也没有保险单。",
+        "vocab": [
+          {
+            "word": "papers",
+            "ipa": "/ˈpeɪpərz/",
+            "mean": "证件；身份文件",
+            "audioStart": 35.56,
+            "audioEnd": 36.22
+          },
+          {
+            "word": "driver's license",
+            "ipa": "/ˈdraɪvərz ˌlaɪsns/",
+            "mean": "驾照",
+            "audioStart": 38.14,
+            "audioEnd": 39.26
+          },
+          {
+            "word": "insurance policy",
+            "ipa": "/ɪnˈʃʊrəns ˌpɑːləsi/",
+            "mean": "保险单",
+            "audioStart": 41.08,
+            "audioEnd": 42.52
+          }
+        ],
+        "note": "一连串 no + 名词的排比，前几项语调上扬，最后一项下降。4-F 是二战时美国征兵中“体格不合格、免服役”的类别，乔治因一只耳朵失聪而免役。"
+      },
+      {
+        "time": 43,
+        "end": 45,
+        "en": "They're not there, either.",
+        "zh": "那儿也没有。",
+        "vocab": [
+          {
+            "word": "either",
+            "ipa": "/ˈiːðər/",
+            "mean": "也（用于否定句）",
+            "audioStart": 44.26,
+            "audioEnd": 44.74
+          }
+        ],
+        "note": "乔治去摸口袋时，克拉伦斯轻声提醒。They're 和 there 发音相同，靠位置区分；either 用在否定句末表示“也不”。"
+      },
+      {
+        "time": 46,
+        "end": 48,
+        "en": "What?",
+        "zh": "什么？",
+        "vocab": [
+          {
+            "word": "What",
+            "ipa": "/wʌt/",
+            "mean": "什么",
+            "audioStart": 46.66,
+            "audioEnd": 47.22
+          }
+        ],
+        "note": "短促的升调，乔治开始慌了；句尾 t 不爆破，读 /wʌt̚/。"
+      },
+      {
+        "time": 47,
+        "end": 49,
+        "en": "Zuzu's petals.",
+        "zh": "祖祖的花瓣。",
+        "vocab": [
+          {
+            "word": "petals",
+            "ipa": "/ˈpetlz/",
+            "mean": "花瓣",
+            "audioStart": 48.42,
+            "audioEnd": 48.94
+          }
+        ],
+        "note": "祖祖是乔治的小女儿，她的花瓣本来放在他口袋里；花瓣不见了，说明女儿也不存在。Zuzu's 词尾是浊音 /z/。"
+      },
+      {
+        "time": 54,
+        "end": 61,
+        "en": "You've been given a great gift, George, a chance to see what the world would be like without you.",
+        "zh": "你得到了一份珍贵的礼物，乔治：一个看看世界没有你会是什么样子的机会。",
+        "vocab": [
+          {
+            "word": "great gift",
+            "ipa": "/ɡreɪt ɡɪft/",
+            "mean": "珍贵的礼物",
+            "audioStart": 55.5,
+            "audioEnd": 56.28
+          },
+          {
+            "word": "a chance to see",
+            "ipa": "/ə tʃæns tə siː/",
+            "mean": "一个看到……的机会",
+            "audioStart": 57.18,
+            "audioEnd": 58.72
+          },
+          {
+            "word": "without you",
+            "ipa": "/wɪˈðaʊt ju/",
+            "mean": "没有你",
+            "audioStart": 59.84,
+            "audioEnd": 60.64
+          }
+        ],
+        "note": "全片主题句，语速放慢、语气真诚。You've been given 是现在完成时被动语态；重音在 great gift、chance、world、without。"
+      }
+    ]
+  },
+  {
     "id": "day-36",
     "day": "Day 36",
     "title": "Don't Be Such a Grinch (圣诞装饰大战：弗雷泽的圣诞噩梦)",
