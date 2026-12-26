@@ -1,5 +1,632 @@
 [
   {
+    "id": "day-38",
+    "day": "Day 38",
+    "title": "You're the Big Brother (饼干与开导：早两分钟也是哥哥)",
+    "show": "Young Sheldon《小谢尔顿》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:07",
+    "clipStart": 1,
+    "clipEnd": 68,
+    "videoId": "ruBsjPNFB-M",
+    "keywords": [
+      {
+        "word": "ruined",
+        "ipa": "/ˈruːɪnd/",
+        "meaning": "毁掉；弄坏（ruin 的过去式）",
+        "example": "I'm sorry she ruined your picture, but, you know, she's having a bad day.",
+        "audioStart": 24.68,
+        "audioEnd": 25.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "deserves it",
+        "ipa": "/dɪˈzɜːrvz ɪt/",
+        "meaning": "活该；应得的（好坏都可用）",
+        "example": "That's different. He deserves it.",
+        "audioStart": 39.08,
+        "audioEnd": 40.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "forgive",
+        "ipa": "/fərˈɡɪv/",
+        "meaning": "原谅",
+        "example": "She's always gonna be your sister, so you have to find a way to forgive her.",
+        "audioStart": 45.4,
+        "audioEnd": 46.0,
+        "audioKind": "word"
+      },
+      {
+        "word": "have to do with",
+        "ipa": "/hæv tə ˈduː wɪð/",
+        "meaning": "和……有关系",
+        "example": "What does that have to do with me?",
+        "audioStart": 52.44,
+        "audioEnd": 53.2,
+        "audioKind": "word"
+      },
+      {
+        "word": "look out for",
+        "ipa": "/lʊk ˈaʊt fɔːr/",
+        "meaning": "照顾；护着（某人）",
+        "example": "Which makes you the big brother, which means that it is your job to look out for her.",
+        "audioStart": 59.64,
+        "audioEnd": 60.64,
+        "audioKind": "word"
+      },
+      {
+        "word": "responsibility",
+        "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+        "meaning": "责任",
+        "example": "Why should random birth order determine moral responsibility?",
+        "audioStart": 64.52,
+        "audioEnd": 65.76,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 7,
+        "tag": "连读/弱读",
+        "title": "sounds like a job for cookies",
+        "desc": "like a 连读成 /ˈlaɪkə/，for 弱读成 /fər/，整体约为 /ˈsaʊnz laɪkə ˈdʒɑːb fər ˈkʊkiz/。这是活用句型 a job for ...，意思是“这事得靠……出马”。",
+        "tip": "听法提示：重音在 job 和 cookies；中间轻轻带过的 /fər/ 就是 for。",
+        "audioStart": 7.41,
+        "audioEnd": 10.46
+      },
+      {
+        "time": 17,
+        "tag": "省略/弱读",
+        "title": "You want me to bake",
+        "desc": "口语疑问句省掉了开头的 Do；to 弱读成 /tə/，want 的 t 夹在 n 和 m 之间常常省去，约为 /jə ˈwɑːn mi tə ˈbeɪk/。",
+        "tip": "听法提示：没听到 Do 也别当成陈述句，靠语调和后面的 or 判断这是二选一的问句。",
+        "audioStart": 17.41,
+        "audioEnd": 18.94
+      },
+      {
+        "time": 42,
+        "tag": "弱读/缩读",
+        "title": "always gonna be your sister",
+        "desc": "going to 缩成 gonna /ˈɡʌnə/（更快时为 /ɡənə/），your 弱读成 /jər/，约为 /ˈɔːlweɪz ɡənə bi jər ˈsɪstər/。",
+        "tip": "听法提示：gonna 后面一定接动词原形，听到 /ɡənə/ 就等后面的动词 be。",
+        "audioStart": 42.53,
+        "audioEnd": 44.54
+      },
+      {
+        "time": 45,
+        "tag": "吞音/连读",
+        "title": "forgive her",
+        "desc": "her 在句中弱读时 h 常脱落，和前面的 /v/ 连成 /fərˈɡɪvər/，听起来像一个词。",
+        "tip": "听法提示：动词后面多出来的 /ər/ 往往就是 her；同类还有 tell her /ˈtelər/、look out for her。",
+        "audioStart": 45.17,
+        "audioEnd": 47.42
+      },
+      {
+        "time": 51,
+        "tag": "弱读/吞音",
+        "title": "What does that have to do with me",
+        "desc": "have to 中 v 清化成 /f/，读 /ˈhæftə/；What 和 that 的 t 都不爆破，约为 /ˌwʌt̚ dəz ˈðæt̚ hæftə ˈduː wɪð ˈmiː/。",
+        "tip": "听法提示：这里的 have to do with 是“与……有关”，不是“必须做”；把整句当一个整块记。",
+        "audioStart": 51.73,
+        "audioEnd": 53.82
+      },
+      {
+        "time": 62,
+        "tag": "长难词组",
+        "title": "random birth order determine moral responsibility",
+        "desc": "一连串正式词汇：birth 词尾是咬舌的 /θ/，后面直接接 order；determine 重音在第二音节 /dɪˈtɜːrmɪn/，responsibility 重音在 /ˈbɪl/，末尾 t 闪音化成 /ˈbɪləɾi/。",
+        "tip": "听法提示：先切块：random birth order（主语）+ determine（动词）+ moral responsibility（宾语），再抓各词的重音。",
+        "audioStart": 62.53,
+        "audioEnd": 65.98
+      }
+    ],
+    "transcript": [
+      {
+        "time": 1,
+        "end": 5,
+        "en": "Hey, Moonpie. Is everything okay?",
+        "zh": "嘿，月亮派，一切都好吗？",
+        "vocab": [
+          {
+            "word": "Moonpie",
+            "ipa": "/ˈmuːnpaɪ/",
+            "mean": "月亮派（一种夹心点心；姥姥对谢尔顿的昵称）",
+            "audioStart": 1.88,
+            "audioEnd": 3.12
+          },
+          {
+            "word": "everything okay",
+            "ipa": "/ˈevriθɪŋ oʊˈkeɪ/",
+            "mean": "一切都好",
+            "audioStart": 3.16,
+            "audioEnd": 4.56
+          }
+        ],
+        "note": "姥姥 Meemaw 带着南方口音，语气亲切；Is everything 连读成 /ɪˈzevriθɪŋ/，句尾升调。"
+      },
+      {
+        "time": 4,
+        "end": 7,
+        "en": "No, everything is terrible.",
+        "zh": "不好，一切都糟透了。",
+        "vocab": [
+          {
+            "word": "terrible",
+            "ipa": "/ˈterəbl/",
+            "mean": "糟糕的；可怕的",
+            "audioStart": 5.32,
+            "audioEnd": 6.48
+          }
+        ],
+        "note": "谢尔顿说话一板一眼，is 没有缩读；重音在 No 和 terrible 上。"
+      },
+      {
+        "time": 6,
+        "end": 11,
+        "en": "Oh, that sounds like a job for cookies.",
+        "zh": "哦，听起来这事得靠饼干来解决。",
+        "vocab": [
+          {
+            "word": "sounds like",
+            "ipa": "/saʊndz laɪk/",
+            "mean": "听起来像",
+            "audioStart": 7.64,
+            "audioEnd": 8.32
+          },
+          {
+            "word": "job",
+            "ipa": "/dʒɑːb/",
+            "mean": "活儿；任务",
+            "audioStart": 8.28,
+            "audioEnd": 8.8
+          }
+        ],
+        "note": "安慰里带点幽默；like a 连读成 /ˈlaɪkə/，for 弱读成 /fər/。"
+      },
+      {
+        "time": 11,
+        "end": 17,
+        "en": "Okay, here you go.",
+        "zh": "好啦，给你。",
+        "vocab": [
+          {
+            "word": "here you go",
+            "ipa": "/hɪr jə ɡoʊ/",
+            "mean": "给你（递东西时说）",
+            "audioStart": 13.56,
+            "audioEnd": 16.2
+          }
+        ],
+        "note": "递东西时的固定说法；you 弱读成 /jə/，重音落在 go 上。"
+      },
+      {
+        "time": 16,
+        "end": 18,
+        "en": "You're not baking them fresh?",
+        "zh": "你不现烤吗？",
+        "vocab": [
+          {
+            "word": "baking",
+            "ipa": "/ˈbeɪkɪŋ/",
+            "mean": "烘烤",
+            "audioStart": 16.36,
+            "audioEnd": 16.88
+          },
+          {
+            "word": "fresh",
+            "ipa": "/freʃ/",
+            "mean": "新鲜地；现做地",
+            "audioStart": 16.84,
+            "audioEnd": 17.84
+          }
+        ],
+        "note": "谢尔顿嫌饼干不是现烤的。用陈述句语序表示惊讶和不满；them 弱读成 /ðəm/。"
+      },
+      {
+        "time": 17,
+        "end": 21,
+        "en": "You want me to bake, or you want me to listen?",
+        "zh": "你是要我烤饼干，还是要我听你说？",
+        "vocab": [
+          {
+            "word": "bake",
+            "ipa": "/beɪk/",
+            "mean": "烘烤",
+            "audioStart": 18.28,
+            "audioEnd": 18.72
+          },
+          {
+            "word": "listen",
+            "ipa": "/ˈlɪsn/",
+            "mean": "倾听（t 不发音）",
+            "audioStart": 19.24,
+            "audioEnd": 20.64
+          }
+        ],
+        "note": "姥姥干脆地反问；两处都省略了 Do，to 弱读成 /tə/，bake 升调、listen 降调。"
+      },
+      {
+        "time": 23,
+        "end": 29,
+        "en": "I'm sorry she ruined your picture, but, you know, she's having a bad day.",
+        "zh": "她弄坏了你的照片，我很难过，不过你也知道，她今天过得很糟。",
+        "vocab": [
+          {
+            "word": "ruined",
+            "ipa": "/ˈruːɪnd/",
+            "mean": "毁掉；弄坏",
+            "audioStart": 24.68,
+            "audioEnd": 25.28
+          },
+          {
+            "word": "picture",
+            "ipa": "/ˈpɪktʃər/",
+            "mean": "照片；图画",
+            "audioStart": 25.32,
+            "audioEnd": 26.0
+          },
+          {
+            "word": "having a bad day",
+            "ipa": "/ˈhævɪŋ ə bæd deɪ/",
+            "mean": "今天过得不顺",
+            "audioStart": 26.6,
+            "audioEnd": 28.32
+          }
+        ],
+        "note": "先共情再用 but 转折；I'm sorry 在这里是“替你难过”，不是道歉。you know 是缓和语气的插入语。"
+      },
+      {
+        "time": 28,
+        "end": 32,
+        "en": "Oh, please. She can find another boyfriend.",
+        "zh": "哦，得了吧，她可以再找个男朋友嘛。",
+        "vocab": [
+          {
+            "word": "please",
+            "ipa": "/pliːz/",
+            "mean": "得了吧（表示不屑）",
+            "audioStart": 28.44,
+            "audioEnd": 29.04
+          },
+          {
+            "word": "another boyfriend",
+            "ipa": "/əˈnʌðər ˈbɔɪfrend/",
+            "mean": "另一个男朋友",
+            "audioStart": 29.4,
+            "audioEnd": 31.04
+          }
+        ],
+        "note": "Oh, please 是不屑的“得了吧”，不是“请”；can 弱读成 /kən/，find another 连读。"
+      },
+      {
+        "time": 30,
+        "end": 33,
+        "en": "I know you're mad at her.",
+        "zh": "我知道你在生她的气。",
+        "vocab": [
+          {
+            "word": "mad at",
+            "ipa": "/mæd ət/",
+            "mean": "生（某人的）气",
+            "audioStart": 31.56,
+            "audioEnd": 32.32
+          }
+        ],
+        "note": "mad at her 连成一串，her 的 h 可脱落：/ˈmædəɾər/；美式口语里 mad 多指“生气”，不是“疯”。"
+      },
+      {
+        "time": 32,
+        "end": 34,
+        "en": "I hate her.",
+        "zh": "我恨她。",
+        "vocab": [
+          {
+            "word": "hate",
+            "ipa": "/heɪt/",
+            "mean": "恨；讨厌",
+            "audioStart": 32.6,
+            "audioEnd": 33.04
+          }
+        ],
+        "note": "短促的气话，重音在 hate；h 脱落时 hate her 听起来像 /ˈheɪɾər/。"
+      },
+      {
+        "time": 33,
+        "end": 37,
+        "en": "Hey, don't say that about family.",
+        "zh": "嘿，不许这么说家人。",
+        "vocab": [
+          {
+            "word": "don't say that",
+            "ipa": "/doʊnt seɪ ðæt/",
+            "mean": "别那么说",
+            "audioStart": 34.52,
+            "audioEnd": 35.44
+          },
+          {
+            "word": "family",
+            "ipa": "/ˈfæməli/",
+            "mean": "家人",
+            "audioStart": 35.64,
+            "audioEnd": 36.64
+          }
+        ],
+        "note": "Hey 拖长，是制止的语气；don't 的 t 在 s 前很轻，that about 之间 t 闪音化成 /ˈðæɾəˌbaʊt/。"
+      },
+      {
+        "time": 36,
+        "end": 39,
+        "en": "You say mean stuff about my dad.",
+        "zh": "你也说我爸的坏话啊。",
+        "vocab": [
+          {
+            "word": "mean",
+            "ipa": "/miːn/",
+            "mean": "刻薄的；伤人的",
+            "audioStart": 36.76,
+            "audioEnd": 37.2
+          },
+          {
+            "word": "stuff",
+            "ipa": "/stʌf/",
+            "mean": "东西；话（泛指）",
+            "audioStart": 37.0,
+            "audioEnd": 37.52
+          }
+        ],
+        "note": "谢尔顿当场抓住漏洞。mean 在这里是形容词“刻薄的”，不是“意思是”；stuff about 连读。"
+      },
+      {
+        "time": 38,
+        "end": 41,
+        "en": "That's different. He deserves it.",
+        "zh": "那不一样，他活该。",
+        "vocab": [
+          {
+            "word": "different",
+            "ipa": "/ˈdɪfrənt/",
+            "mean": "不同的",
+            "audioStart": 38.52,
+            "audioEnd": 39.12
+          },
+          {
+            "word": "deserves it",
+            "ipa": "/dɪˈzɜːrvz ɪt/",
+            "mean": "活该；应得的",
+            "audioStart": 39.08,
+            "audioEnd": 40.32
+          }
+        ],
+        "note": "姥姥理直气壮的双标，是笑点；different 读成两个音节 /ˈdɪfrənt/，deserves it 连读成 /dɪˈzɜːrvzɪt/。"
+      },
+      {
+        "time": 40,
+        "end": 41,
+        "en": "But Missy—",
+        "zh": "可是米茜——",
+        "vocab": [
+          {
+            "word": "But",
+            "ipa": "/bʌt/",
+            "mean": "可是；但是",
+            "audioStart": 40.12,
+            "audioEnd": 40.48
+          }
+        ],
+        "note": "谢尔顿还想争辩，话没说完就被打断；But 弱读，t 在 m 前不爆破，读 /bət̚/。Missy 是他的双胞胎妹妹。"
+      },
+      {
+        "time": 40,
+        "end": 48,
+        "en": "Listen here. She's your sister. She's always gonna be your sister, so you have to find a way to forgive her.",
+        "zh": "你听好了，她是你妹妹，永远都是你妹妹，所以你得想办法原谅她。",
+        "vocab": [
+          {
+            "word": "Listen here",
+            "ipa": "/ˈlɪsn hɪr/",
+            "mean": "你听好了",
+            "audioStart": 40.68,
+            "audioEnd": 41.84
+          },
+          {
+            "word": "find a way",
+            "ipa": "/faɪnd ə weɪ/",
+            "mean": "想办法",
+            "audioStart": 44.76,
+            "audioEnd": 45.44
+          },
+          {
+            "word": "forgive",
+            "ipa": "/fərˈɡɪv/",
+            "mean": "原谅",
+            "audioStart": 45.4,
+            "audioEnd": 46.0
+          }
+        ],
+        "note": "Listen here 引出严肃的话；gonna = going to，have to 读 /ˈhæftə/，forgive her 连成 /fərˈɡɪvər/。"
+      },
+      {
+        "time": 47,
+        "end": 50,
+        "en": "But she did this just to hurt me.",
+        "zh": "可她这么做就是为了伤害我。",
+        "vocab": [
+          {
+            "word": "just to",
+            "ipa": "/dʒʌst tə/",
+            "mean": "只是为了",
+            "audioStart": 48.04,
+            "audioEnd": 48.64
+          },
+          {
+            "word": "hurt",
+            "ipa": "/hɜːrt/",
+            "mean": "伤害",
+            "audioStart": 48.44,
+            "audioEnd": 48.88
+          }
+        ],
+        "note": "委屈的语气；just to 中两个 t 合并成一个，读 /ˈdʒʌstə/，重音在 hurt。"
+      },
+      {
+        "time": 49,
+        "end": 53,
+        "en": "I know, but she's hurting too.",
+        "zh": "我知道，可她心里也难受。",
+        "vocab": [
+          {
+            "word": "hurting",
+            "ipa": "/ˈhɜːrtɪŋ/",
+            "mean": "（内心）痛苦；难受",
+            "audioStart": 50.6,
+            "audioEnd": 51.36
+          },
+          {
+            "word": "too",
+            "ipa": "/tuː/",
+            "mean": "也",
+            "audioStart": 51.16,
+            "audioEnd": 52.16
+          }
+        ],
+        "note": "放慢语速，语气变软；hurting 接着上一句的 hurt，从“伤害”转成“自己在痛”，t 闪音化成 /ˈhɜːrɾɪŋ/。"
+      },
+      {
+        "time": 51,
+        "end": 54,
+        "en": "What does that have to do with me?",
+        "zh": "那跟我有什么关系？",
+        "vocab": [
+          {
+            "word": "have to do with",
+            "ipa": "/hæv tə ˈduː wɪð/",
+            "mean": "和……有关系",
+            "audioStart": 52.44,
+            "audioEnd": 53.2
+          }
+        ],
+        "note": "谢尔顿是真的不明白；整句语速快，have to 读 /ˈhæftə/，重音落在 do 和 me。"
+      },
+      {
+        "time": 53,
+        "end": 55,
+        "en": "You're the big brother.",
+        "zh": "你是哥哥呀。",
+        "vocab": [
+          {
+            "word": "big brother",
+            "ipa": "/bɪɡ ˈbrʌðər/",
+            "mean": "哥哥",
+            "audioStart": 53.72,
+            "audioEnd": 54.72
+          }
+        ],
+        "note": "You're 弱读成 /jər/；big 的 g 不爆破，直接接 brother。"
+      },
+      {
+        "time": 54,
+        "end": 57,
+        "en": "I'm only two minutes older.",
+        "zh": "我只大了两分钟。",
+        "vocab": [
+          {
+            "word": "minutes",
+            "ipa": "/ˈmɪnɪts/",
+            "mean": "分钟",
+            "audioStart": 55.16,
+            "audioEnd": 55.68
+          },
+          {
+            "word": "older",
+            "ipa": "/ˈoʊldər/",
+            "mean": "年纪更大的",
+            "audioStart": 55.48,
+            "audioEnd": 56.24
+          }
+        ],
+        "note": "强调 only 和 two。“数量 + 比较级”表示差多少：two minutes older = 大两分钟。"
+      },
+      {
+        "time": 56,
+        "end": 62,
+        "en": "Which makes you the big brother, which means that it is your job to look out for her.",
+        "zh": "那你就是哥哥，也就是说，照顾她是你的责任。",
+        "vocab": [
+          {
+            "word": "makes you",
+            "ipa": "/meɪks ju/",
+            "mean": "使你成为",
+            "audioStart": 56.36,
+            "audioEnd": 57.04
+          },
+          {
+            "word": "your job",
+            "ipa": "/jər dʒɑːb/",
+            "mean": "你的责任；分内事",
+            "audioStart": 58.84,
+            "audioEnd": 59.68
+          },
+          {
+            "word": "look out for",
+            "ipa": "/lʊk ˈaʊt fɔːr/",
+            "mean": "照顾；护着",
+            "audioStart": 59.64,
+            "audioEnd": 60.64
+          }
+        ],
+        "note": "Which 接着对方的话往下说，指代上一句整件事；look out 连读成 /lʊˈkaʊt/，for her 弱读成 /fərər/。"
+      },
+      {
+        "time": 60,
+        "end": 66,
+        "en": "That doesn't make sense. Why should random birth order determine moral responsibility?",
+        "zh": "这说不通。凭什么随机的出生顺序能决定道德责任？",
+        "vocab": [
+          {
+            "word": "make sense",
+            "ipa": "/meɪk sens/",
+            "mean": "说得通；有道理",
+            "audioStart": 61.32,
+            "audioEnd": 62.48
+          },
+          {
+            "word": "birth order",
+            "ipa": "/bɜːrθ ˈɔːrdər/",
+            "mean": "出生顺序",
+            "audioStart": 63.08,
+            "audioEnd": 63.84
+          },
+          {
+            "word": "determine",
+            "ipa": "/dɪˈtɜːrmɪn/",
+            "mean": "决定",
+            "audioStart": 63.64,
+            "audioEnd": 64.32
+          }
+        ],
+        "note": "典型的谢尔顿式学究腔，用词正式、咬字清楚；Why should ...? 表示“凭什么……”，不是单纯问原因。"
+      },
+      {
+        "time": 65,
+        "end": 68,
+        "en": "I don't make the rules, Moonpie.",
+        "zh": "规矩又不是我定的，月亮派。",
+        "vocab": [
+          {
+            "word": "make the rules",
+            "ipa": "/meɪk ðə ruːlz/",
+            "mean": "制定规则",
+            "audioStart": 65.96,
+            "audioEnd": 66.88
+          }
+        ],
+        "note": "姥姥用一句俏皮话结束争论；don't 的 t 省去，读 /ˈdoʊn meɪk/，重音在 rules，前面的 I 也略微强调。"
+      }
+    ]
+  },
+  {
     "id": "day-37",
     "day": "Day 37",
     "title": "A Great Gift (守护天使的礼物：没有你的世界)",
