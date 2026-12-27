@@ -1,5 +1,637 @@
 [
   {
+    "id": "day-39",
+    "day": "Day 39",
+    "title": "Would You Mind If I Sat Down? (咖啡馆斗嘴：等的人没来，冤家来了)",
+    "show": "You've Got Mail《电子情书》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:01",
+    "clipStart": 19,
+    "clipEnd": 80,
+    "videoId": "VdKYu2WnVDc",
+    "keywords": [
+      {
+        "word": "coincidence",
+        "ipa": "/koʊˈɪnsɪdəns/",
+        "meaning": "巧合；碰巧的事",
+        "example": "This is a coincidence.",
+        "audioStart": 22.28,
+        "audioEnd": 23.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "expecting someone",
+        "ipa": "/ɪkˈspektɪŋ ˈsʌmwʌn/",
+        "meaning": "在等人（expect 在这里是“等候”）",
+        "example": "I'm expecting someone.",
+        "audioStart": 26.84,
+        "audioEnd": 27.8,
+        "audioKind": "word"
+      },
+      {
+        "word": "sentimental",
+        "ipa": "/ˌsentɪˈmentl/",
+        "meaning": "多愁善感的；感情用事的",
+        "example": "And your sentimental heart just beats wildly at the thought that he and, um...",
+        "audioStart": 37.14,
+        "audioEnd": 38.12,
+        "audioKind": "word"
+      },
+      {
+        "word": "end up together",
+        "ipa": "/end ˈʌp təˈɡeðər/",
+        "meaning": "最终走到一起",
+        "example": "Well, you know, whatever her name is, are truly, honestly going to end up together.",
+        "audioStart": 44.32,
+        "audioEnd": 45.34,
+        "audioKind": "word"
+      },
+      {
+        "word": "heroine",
+        "ipa": "/ˈheroʊɪn/",
+        "meaning": "女主角；女英雄",
+        "example": "The heroine of Pride and Prejudice is Elizabeth Bennet.",
+        "audioStart": 60.96,
+        "audioEnd": 61.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "bottom line",
+        "ipa": "/ˌbɑːtəm ˈlaɪn/",
+        "meaning": "（账目的）最终盈亏；利润底线",
+        "example": "Instead of a brain, a cash register. Instead of a heart, a bottom line.",
+        "audioStart": 79.12,
+        "audioEnd": 79.8,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 23,
+        "tag": "连读/虚拟语气",
+        "title": "Would you mind if I sat down",
+        "desc": "Would you 常同化成 /ˈwʊdʒə/，mind if I 连成 /ˈmaɪndɪfaɪ/，sat down 中 t 不爆破，约为 /ˈsæt̚ ˈdaʊn/。Would you mind if 后面用过去式 sat，表示客气，不是说过去的事。",
+        "tip": "听法提示：抓住句首的 /wʊdʒə maɪnd/，后面就是请求；回答 Yes 是“介意”，也就是拒绝。",
+        "audioStart": 23.21,
+        "audioEnd": 25.18
+      },
+      {
+        "time": 31,
+        "tag": "弱读/易混时态",
+        "title": "I bet you read that book every year",
+        "desc": "bet you 可同化成 /ˈbetʃə/；read 这里是现在时，读 /riːd/，不是过去式 /red/；that book 中 t 不爆破，约为 /ðæt̚ ˈbʊk/。",
+        "tip": "听法提示：I bet 等于“我敢说”，后面直接跟句子；every year 提示这是习惯，所以是现在时。",
+        "audioStart": 31.71,
+        "audioEnd": 34.2
+      },
+      {
+        "time": 38,
+        "tag": "连读/弱读",
+        "title": "at the thought that he and",
+        "desc": "at the 弱读成 /ət̚ ðə/；第二个 that 是连词，弱读成 /ðət/，与 he 相连时 h 很轻，约为 /ət̚ ðə ˈθɔːt ðət (h)i ən/。at the thought (that)... 意思是“一想到……就”。",
+        "tip": "听法提示：重音只在 thought；前后一串 /ð/ 音都是轻轻带过的虚词。",
+        "audioStart": 38.75,
+        "audioEnd": 40.42
+      },
+      {
+        "time": 64,
+        "tag": "连读/吞音",
+        "title": "one of the greatest and most complex",
+        "desc": "one of the 连成 /ˈwʌnə(v) ðə/；greatest and 连读成 /ˈɡreɪɾəst ən/，most 的 t 夹在 s 和 k 之间常省去，约为 /moʊs kəmˈpleks/。",
+        "tip": "听法提示：先听到 one of the 就等最高级；重音落在 greatest、complex 和后面的 characters。",
+        "audioStart": 64.23,
+        "audioEnd": 66.2
+      },
+      {
+        "time": 72,
+        "tag": "缩读/弱读",
+        "title": "you'd discover a lot of things",
+        "desc": "you'd = you would，词尾 /d/ 紧接 discover 的 /d/，两个 d 合成一个，听起来像 you discover；a lot of 读成 /ə ˈlɑːɾə(v)/。",
+        "tip": "听法提示：'d 几乎听不见，要靠后面的 if you really knew me（过去式）推断前面有 would。",
+        "audioStart": 71.95,
+        "audioEnd": 73.58
+      },
+      {
+        "time": 74,
+        "tag": "虚拟语气/连读",
+        "title": "If I really knew you",
+        "desc": "If I 连成 /ɪˈfaɪ/，knew you 连成 /ˈnuː ju/。凯瑟琳照搬乔的句型回击，所以重音移到 I 和 knew，后面接 what I would find。",
+        "tip": "听法提示：对比上一句 if you really knew me：同一结构换了主语，听重音的变化就能听出讽刺。",
+        "audioStart": 74.49,
+        "audioEnd": 76.1
+      }
+    ],
+    "transcript": [
+      {
+        "time": 19,
+        "end": 24,
+        "en": "Kathleen Kelly. Hello. This is a coincidence.",
+        "zh": "凯瑟琳·凯利，你好，真巧啊。",
+        "vocab": [
+          {
+            "word": "coincidence",
+            "ipa": "/koʊˈɪnsɪdəns/",
+            "mean": "巧合",
+            "audioStart": 22.28,
+            "audioEnd": 23.04
+          }
+        ],
+        "note": "乔其实已经知道她在等的网友就是自己，却假装偶遇；This is a 连读成 /ˈðɪsɪzə/，coincidence 重音在第二音节。"
+      },
+      {
+        "time": 23,
+        "end": 25,
+        "en": "Would you mind if I sat down?",
+        "zh": "介意我坐下吗？",
+        "vocab": [
+          {
+            "word": "mind",
+            "ipa": "/maɪnd/",
+            "mean": "介意",
+            "audioStart": 23.98,
+            "audioEnd": 24.38
+          },
+          {
+            "word": "sat down",
+            "ipa": "/sæt daʊn/",
+            "mean": "坐下（用过去式表示客气）",
+            "audioStart": 24.44,
+            "audioEnd": 24.96
+          }
+        ],
+        "note": "客气的请求；Would you 可同化成 /ˈwʊdʒə/，if I 连成 /ɪˈfaɪ/，句尾升调。"
+      },
+      {
+        "time": 24,
+        "end": 28,
+        "en": "Yes. Yes, I would, actually. I'm expecting someone.",
+        "zh": "介意，我还真介意。我在等人。",
+        "vocab": [
+          {
+            "word": "actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "说实在的；其实",
+            "audioStart": 26.12,
+            "audioEnd": 26.7
+          },
+          {
+            "word": "expecting someone",
+            "ipa": "/ɪkˈspektɪŋ ˈsʌmwʌn/",
+            "mean": "在等人",
+            "audioStart": 26.84,
+            "audioEnd": 27.8
+          }
+        ],
+        "note": "针对 Would you mind 回答 Yes 就是“介意”，干脆拒绝；would 重读，actually 常缩成 /ˈæktʃəli/。"
+      },
+      {
+        "time": 27,
+        "end": 29,
+        "en": "Thanks.",
+        "zh": "谢谢。",
+        "vocab": [
+          {
+            "word": "Thanks",
+            "ipa": "/θæŋks/",
+            "mean": "谢谢",
+            "audioStart": 27.8,
+            "audioEnd": 28.3
+          }
+        ],
+        "note": "明明被拒绝，乔却装没听懂，顺势道谢，笑点在语气的轻松；/θ/ 要咬舌。"
+      },
+      {
+        "time": 29,
+        "end": 32,
+        "en": "Pride and Prejudice. Do you mind?",
+        "zh": "《傲慢与偏见》。你干什么？",
+        "vocab": [
+          {
+            "word": "Prejudice",
+            "ipa": "/ˈpredʒədɪs/",
+            "mean": "偏见",
+            "audioStart": 29.72,
+            "audioEnd": 30.6
+          },
+          {
+            "word": "Do you mind",
+            "ipa": "/də jə maɪnd/",
+            "mean": "你干什么（表示不满的反问）",
+            "audioStart": 30.74,
+            "audioEnd": 31.68
+          }
+        ],
+        "note": "前半句是乔看到书名念出来，and 弱读成 /ən/；后半句是凯瑟琳的抗议，这里的 Do you mind? 是“请你别这样”，不是真的询问。"
+      },
+      {
+        "time": 31,
+        "end": 34,
+        "en": "I bet you read that book every year.",
+        "zh": "我敢说这本书你每年都要读一遍。",
+        "vocab": [
+          {
+            "word": "I bet",
+            "ipa": "/aɪ bet/",
+            "mean": "我敢说；我猜",
+            "audioStart": 31.94,
+            "audioEnd": 32.72
+          },
+          {
+            "word": "every year",
+            "ipa": "/ˈevri jɪr/",
+            "mean": "每年",
+            "audioStart": 33.28,
+            "audioEnd": 33.98
+          }
+        ],
+        "note": "调侃的口气；read 是现在时 /riːd/，bet you 可同化成 /ˈbetʃə/。"
+      },
+      {
+        "time": 33,
+        "end": 37,
+        "en": "I bet you just love that Mr. Darcy,",
+        "zh": "我敢说你爱死那位达西先生了，",
+        "vocab": [
+          {
+            "word": "just love",
+            "ipa": "/dʒʌst lʌv/",
+            "mean": "简直爱死了",
+            "audioStart": 34.18,
+            "audioEnd": 34.9
+          },
+          {
+            "word": "Mr. Darcy",
+            "ipa": "/ˈmɪstər ˈdɑːrsi/",
+            "mean": "达西先生（《傲慢与偏见》男主角）",
+            "audioStart": 34.98,
+            "audioEnd": 36.82
+          }
+        ],
+        "note": "重音在 love，带夸张；just 的 t 在 l 前省去，读 /dʒʌs lʌv/。that 加在人名前带揶揄意味。"
+      },
+      {
+        "time": 36,
+        "end": 41,
+        "en": "and your sentimental heart just beats wildly at the thought that he and, um...",
+        "zh": "一想到他和那个，呃……你那颗多愁善感的心就怦怦直跳，",
+        "vocab": [
+          {
+            "word": "sentimental",
+            "ipa": "/ˌsentɪˈmentl/",
+            "mean": "多愁善感的",
+            "audioStart": 37.14,
+            "audioEnd": 38.12
+          },
+          {
+            "word": "beats wildly",
+            "ipa": "/biːts ˈwaɪldli/",
+            "mean": "狂跳",
+            "audioStart": 38.44,
+            "audioEnd": 39.18
+          },
+          {
+            "word": "at the thought",
+            "ipa": "/ət ðə θɔːt/",
+            "mean": "一想到",
+            "audioStart": 38.98,
+            "audioEnd": 39.52
+          }
+        ],
+        "note": "故意用文艺腔挖苦；句子没说完，用 um 假装想不起女主角的名字。and your 弱读成 /ən jər/。"
+      },
+      {
+        "time": 40,
+        "end": 46,
+        "en": "Well, you know, whatever her name is, are truly, honestly going to end up together.",
+        "zh": "就是那个，管她叫什么呢，真的、千真万确会终成眷属。",
+        "vocab": [
+          {
+            "word": "whatever her name is",
+            "ipa": "/wətˈevər hər neɪm ɪz/",
+            "mean": "管她叫什么名字",
+            "audioStart": 41.72,
+            "audioEnd": 42.7
+          },
+          {
+            "word": "truly",
+            "ipa": "/ˈtruːli/",
+            "mean": "真正地",
+            "audioStart": 43.04,
+            "audioEnd": 43.66
+          },
+          {
+            "word": "end up together",
+            "ipa": "/end ˈʌp təˈɡeðər/",
+            "mean": "最终在一起",
+            "audioStart": 44.32,
+            "audioEnd": 45.34
+          }
+        ],
+        "note": "主语接上句的 he and...，中间插入 you know 和 whatever her name is；end up 连读成 /enˈdʌp/，up 重读。"
+      },
+      {
+        "time": 49,
+        "end": 51,
+        "en": "Can I get you something?",
+        "zh": "您要点什么？",
+        "vocab": [
+          {
+            "word": "get you something",
+            "ipa": "/ɡet jə ˈsʌmθɪŋ/",
+            "mean": "给你拿点什么（服务员常用语）",
+            "audioStart": 49.68,
+            "audioEnd": 50.48
+          }
+        ],
+        "note": "服务员的标准问句；Can I 弱读成 /kənaɪ/，get you 可同化成 /ˈɡetʃə/。"
+      },
+      {
+        "time": 50,
+        "end": 52,
+        "en": "No, no, he's not staying.",
+        "zh": "不用，不用，他不坐。",
+        "vocab": [
+          {
+            "word": "staying",
+            "ipa": "/ˈsteɪɪŋ/",
+            "mean": "留下",
+            "audioStart": 51.26,
+            "audioEnd": 51.8
+          }
+        ],
+        "note": "凯瑟琳抢着替他回答，语速快；重音在 not，he's 读得很轻。"
+      },
+      {
+        "time": 52,
+        "end": 54,
+        "en": "Mochaccino, decaf, nonfat.",
+        "zh": "摩卡奇诺，低因，脱脂。",
+        "vocab": [
+          {
+            "word": "Mochaccino",
+            "ipa": "/ˌmoʊkəˈtʃiːnoʊ/",
+            "mean": "摩卡奇诺（巧克力味卡布奇诺）",
+            "audioStart": 52.36,
+            "audioEnd": 52.92
+          },
+          {
+            "word": "decaf",
+            "ipa": "/ˈdiːkæf/",
+            "mean": "低因咖啡；脱因的",
+            "audioStart": 52.72,
+            "audioEnd": 53.28
+          },
+          {
+            "word": "nonfat",
+            "ipa": "/ˌnɑːnˈfæt/",
+            "mean": "脱脂的",
+            "audioStart": 53.18,
+            "audioEnd": 53.76
+          }
+        ],
+        "note": "乔不理会她，照点不误；点单时省去 I'd like a，只报关键词，三个词各有重音。"
+      },
+      {
+        "time": 53,
+        "end": 56,
+        "en": "No, no, you are not staying.",
+        "zh": "不行，不行，你不能留下。",
+        "vocab": [
+          {
+            "word": "not staying",
+            "ipa": "/nɑːt ˈsteɪɪŋ/",
+            "mean": "不会留下；不许留下",
+            "audioStart": 54.4,
+            "audioEnd": 55.24
+          }
+        ],
+        "note": "从 he's 换成 you are，不缩读，是当面强调；进行时在这里带命令意味，重音在 not。"
+      },
+      {
+        "time": 55,
+        "end": 58,
+        "en": "I'll just stay here until your friend gets here.",
+        "zh": "我就坐到你朋友来为止。",
+        "vocab": [
+          {
+            "word": "until",
+            "ipa": "/ənˈtɪl/",
+            "mean": "直到……为止",
+            "audioStart": 56.06,
+            "audioEnd": 56.4
+          },
+          {
+            "word": "gets here",
+            "ipa": "/ɡets hɪr/",
+            "mean": "到这儿",
+            "audioStart": 56.58,
+            "audioEnd": 57.18
+          }
+        ],
+        "note": "I'll 弱读成 /əl/，just stay 中两个 st 相连，t 省去读 /dʒʌ ˈsteɪ/；until 从句用现在时 gets 表示将来。"
+      },
+      {
+        "time": 59,
+        "end": 61,
+        "en": "Gee, is he late?",
+        "zh": "哎呀，他迟到了吗？",
+        "vocab": [
+          {
+            "word": "Gee",
+            "ipa": "/dʒiː/",
+            "mean": "哎呀；天哪（温和的感叹）",
+            "audioStart": 59.28,
+            "audioEnd": 59.84
+          },
+          {
+            "word": "late",
+            "ipa": "/leɪt/",
+            "mean": "迟到的",
+            "audioStart": 59.92,
+            "audioEnd": 60.38
+          }
+        ],
+        "note": "假装关心，专戳她的痛处；is he 连读时 h 可脱落成 /ˈɪzi/，句尾升调。"
+      },
+      {
+        "time": 60,
+        "end": 63,
+        "en": "The heroine of Pride and Prejudice is Elizabeth Bennet.",
+        "zh": "《傲慢与偏见》的女主角叫伊丽莎白·班内特。",
+        "vocab": [
+          {
+            "word": "heroine",
+            "ipa": "/ˈheroʊɪn/",
+            "mean": "女主角",
+            "audioStart": 60.96,
+            "audioEnd": 61.52
+          },
+          {
+            "word": "Elizabeth Bennet",
+            "ipa": "/ɪˈlɪzəbəθ ˈbenɪt/",
+            "mean": "伊丽莎白·班内特（书中女主角）",
+            "audioStart": 62.32,
+            "audioEnd": 63.26
+          }
+        ],
+        "note": "凯瑟琳不接迟到的话茬，回头纠正 whatever her name is；咬字清楚，重音落在名字上。heroine 与 heroin（海洛因）读音相同。"
+      },
+      {
+        "time": 63,
+        "end": 68,
+        "en": "She is one of the greatest and most complex characters ever written, not that you would know.",
+        "zh": "她是有史以来最伟大、最复杂的文学形象之一，不过你是不会懂的。",
+        "vocab": [
+          {
+            "word": "complex",
+            "ipa": "/kəmˈpleks/",
+            "mean": "复杂的",
+            "audioStart": 65.4,
+            "audioEnd": 65.98
+          },
+          {
+            "word": "characters",
+            "ipa": "/ˈkærəktərz/",
+            "mean": "人物；角色",
+            "audioStart": 65.78,
+            "audioEnd": 66.42
+          },
+          {
+            "word": "not that you would know",
+            "ipa": "/nɑːt ðət ju wʊd noʊ/",
+            "mean": "不过你是不会知道的（带贬损）",
+            "audioStart": 66.7,
+            "audioEnd": 67.68
+          }
+        ],
+        "note": "She is 不缩读，显得郑重；末尾的 not that you would know 是顺口一刺，语调下沉，that 弱读成 /ðət/。"
+      },
+      {
+        "time": 67,
+        "end": 70,
+        "en": "As a matter of fact, I've read it.",
+        "zh": "事实上，我读过。",
+        "vocab": [
+          {
+            "word": "As a matter of fact",
+            "ipa": "/əz ə ˈmæɾər əv fækt/",
+            "mean": "事实上",
+            "audioStart": 67.86,
+            "audioEnd": 69.12
+          },
+          {
+            "word": "I've read it",
+            "ipa": "/aɪv red ɪt/",
+            "mean": "我读过（read 读 /red/）",
+            "audioStart": 68.94,
+            "audioEnd": 69.92
+          }
+        ],
+        "note": "用来反驳对方的假设；matter of 连成 /ˈmæɾərə(v)/，read it 连成 /ˈreɾɪt/，注意过去分词读 /red/。"
+      },
+      {
+        "time": 70,
+        "end": 72,
+        "en": "Well, good for you.",
+        "zh": "哦，那你可真棒。",
+        "vocab": [
+          {
+            "word": "good for you",
+            "ipa": "/ɡʊd fər ju/",
+            "mean": "真不错；你真行（这里是反话）",
+            "audioStart": 70.58,
+            "audioEnd": 71.22
+          }
+        ],
+        "note": "字面是夸奖，平淡的语气让它成了讽刺；for 弱读成 /fər/。"
+      },
+      {
+        "time": 71,
+        "end": 75,
+        "en": "I think you'd discover a lot of things if you really knew me.",
+        "zh": "我想，要是你真的了解我，你会发现很多东西。",
+        "vocab": [
+          {
+            "word": "discover",
+            "ipa": "/dɪˈskʌvər/",
+            "mean": "发现",
+            "audioStart": 72.34,
+            "audioEnd": 72.82
+          },
+          {
+            "word": "a lot of things",
+            "ipa": "/ə lɑːt əv θɪŋz/",
+            "mean": "很多事",
+            "audioStart": 72.62,
+            "audioEnd": 73.36
+          },
+          {
+            "word": "really knew",
+            "ipa": "/ˈriːəli nuː/",
+            "mean": "真正了解",
+            "audioStart": 73.44,
+            "audioEnd": 74.06
+          }
+        ],
+        "note": "乔的语气忽然认真起来，话里有话：他就是那位网友。you'd 的 d 融进 discover；knew 是虚拟语气。"
+      },
+      {
+        "time": 74,
+        "end": 77,
+        "en": "If I really knew you, I know what I would find.",
+        "zh": "要是我真的了解你，我知道我会发现什么。",
+        "vocab": [
+          {
+            "word": "knew",
+            "ipa": "/nuː/",
+            "mean": "了解（虚拟语气，用过去式）",
+            "audioStart": 75.38,
+            "audioEnd": 75.74
+          },
+          {
+            "word": "find",
+            "ipa": "/faɪnd/",
+            "mean": "发现",
+            "audioStart": 76.36,
+            "audioEnd": 76.8
+          }
+        ],
+        "note": "照搬对方的句型回敬；what I would 连成 /wəɾaɪ wʊd/，重音在 know 和 find，为后面的狠话铺垫。"
+      },
+      {
+        "time": 76,
+        "end": 80,
+        "en": "Instead of a brain, a cash register. Instead of a heart, a bottom line.",
+        "zh": "没有脑子，只有一台收银机；没有心，只有一条利润底线。",
+        "vocab": [
+          {
+            "word": "Instead of",
+            "ipa": "/ɪnˈsted əv/",
+            "mean": "代替；而不是",
+            "audioStart": 76.66,
+            "audioEnd": 77.22
+          },
+          {
+            "word": "cash register",
+            "ipa": "/ˈkæʃ ˌredʒɪstər/",
+            "mean": "收银机",
+            "audioStart": 77.54,
+            "audioEnd": 78.38
+          },
+          {
+            "word": "bottom line",
+            "ipa": "/ˌbɑːtəm ˈlaɪn/",
+            "mean": "最终盈亏；利润底线",
+            "audioStart": 79.12,
+            "audioEnd": 79.8
+          }
+        ],
+        "note": "全段最狠的一击，两句对仗。instead of a 连读成 /ɪnˈsteɾəvə/；重音依次落在 brain、cash、heart、bottom line。乔经营大型连锁书店，所以用生意词汇骂他。"
+      }
+    ]
+  },
+  {
     "id": "day-38",
     "day": "Day 38",
     "title": "You're the Big Brother (饼干与开导：早两分钟也是哥哥)",
