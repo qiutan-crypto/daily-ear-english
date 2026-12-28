@@ -1,5 +1,614 @@
 [
   {
+    "id": "day-40",
+    "day": "Day 40",
+    "title": "How Soon Can You Move In? (合租面试：刚失恋的杰西和三个男室友)",
+    "show": "New Girl《杰茜驾到》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:02",
+    "clipStart": 202,
+    "clipEnd": 264,
+    "videoId": "DXVf36Papds",
+    "keywords": [
+      {
+        "word": "full disclosure",
+        "ipa": "/ˌfʊl dɪsˈkloʊʒər/",
+        "meaning": "先把话说明白；坦白讲（主动交代可能不利的信息）",
+        "example": "Yeah, so, um, full disclosure:",
+        "audioStart": 203.88,
+        "audioEnd": 205.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "breakup",
+        "ipa": "/ˈbreɪkʌp/",
+        "meaning": "分手（名词）",
+        "example": "I'm kind of emotional right now because it's a breakup,",
+        "audioStart": 208.2,
+        "audioEnd": 208.7,
+        "audioKind": "word"
+      },
+      {
+        "word": "popsicle sticks",
+        "ipa": "/ˈpɑːpsɪkl stɪks/",
+        "meaning": "冰棍棒（美国小学常用的手工材料）",
+        "example": "I'm a teacher, so I bring home a lot of popsicle sticks, stuff like that.",
+        "audioStart": 216.54,
+        "audioEnd": 217.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "move in",
+        "ipa": "/ˌmuːv ˈɪn/",
+        "meaning": "搬进来住",
+        "example": "Uh, how soon can you move in?",
+        "audioStart": 230.1,
+        "audioEnd": 230.54,
+        "audioKind": "word"
+      },
+      {
+        "word": "not a thing",
+        "ipa": "/ˌnɑːt ə ˈθɪŋ/",
+        "meaning": "没这回事；没人这么说",
+        "example": "\"My boys\" is not a thing.",
+        "audioStart": 236.7,
+        "audioEnd": 237.26,
+        "audioKind": "word"
+      },
+      {
+        "word": "interesting points",
+        "ipa": "/ˈɪntrəstɪŋ pɔɪnts/",
+        "meaning": "有意思的观点",
+        "example": "Well, first let me say, I think you guys make some really interesting points,",
+        "audioStart": 255.9,
+        "audioEnd": 256.88,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 205,
+        "tag": "弱读/连读",
+        "title": "kind of emotional",
+        "desc": "kind of 弱读成 /ˈkaɪndə/，再滑进 emotional，约为 /ˈkaɪndə(v) ɪˈmoʊʃənl/。kind of 意思是“有点儿”，用来把话说得轻一些。",
+        "tip": "听法提示：听到 /ˈkaɪndə/ 不用管字面的“种类”，重音在后面的 emotional。",
+        "audioStart": 205.93,
+        "audioEnd": 207.36
+      },
+      {
+        "time": 210,
+        "tag": "弱读/吞音",
+        "title": "at least six or seven times a day",
+        "desc": "at least 中 at 的 t 不爆破，约为 /ət̚ ˈliːst/；or 弱读成 /ər/，times a day 连成 /ˈtaɪmzə ˈdeɪ/。",
+        "tip": "听法提示：抓住重读的 six、seven、day，中间的 or 和 a 都是一带而过。",
+        "audioStart": 210.43,
+        "audioEnd": 214.44
+      },
+      {
+        "time": 229,
+        "tag": "弱读/连读",
+        "title": "how soon can you move in",
+        "desc": "can you 弱读成 /kənjə/，不读 /kæn/；move in 连成 /ˈmuːˈvɪn/，v 挪到 in 前面。",
+        "tip": "听法提示：肯定和疑问句里的 can 都读得很轻；重音落在 soon 和 move in。",
+        "audioStart": 229.27,
+        "audioEnd": 230.76
+      },
+      {
+        "time": 234,
+        "tag": "缩读/闪音",
+        "title": "gotta talk to my boys",
+        "desc": "gotta = (have) got to，读 /ˈɡɑːɾə/，中间的 t 变成像轻 d 的闪音；talk to 的 to 弱读成 /tə/。",
+        "tip": "听法提示：/ˈɡɑːɾə/ 后面一定接动词原形，等于 have to；前面的 have 在口语里常整个省掉。",
+        "audioStart": 234.67,
+        "audioEnd": 236.16
+      },
+      {
+        "time": 245,
+        "tag": "弱读/连读",
+        "title": "I need to be able to come home",
+        "desc": "need to 的 d 不爆破，约为 /ˈniːt̚ə/；be able to 连成 /bi ˈeɪbəltə/，两个 to 都弱读成 /tə/。",
+        "tip": "听法提示：先抓 need、able、come home 三个重音；这一串后面还并列着 sit 和 let 两个动词。",
+        "audioStart": 245.05,
+        "audioEnd": 247.32
+      },
+      {
+        "time": 261,
+        "tag": "弱读/对比重音",
+        "title": "I know that there are pros",
+        "desc": "that there are 都是虚词，连着弱读成 /ðət̚ ðərər/，约像一个音团；重音落在 pros /proʊz/，与下一句的 cons /kɑːnz/ 对照。",
+        "tip": "听法提示：pros and cons 是固定搭配“利与弊”；听到 pros 就可以预料后面会有 cons。",
+        "audioStart": 261.19,
+        "audioEnd": 262.86
+      }
+    ],
+    "transcript": [
+      {
+        "time": 202,
+        "end": 206,
+        "en": "Yeah, so, um, full disclosure:",
+        "zh": "嗯，那个，我先坦白一下：",
+        "vocab": [
+          {
+            "word": "full disclosure",
+            "ipa": "/ˌfʊl dɪsˈkloʊʒər/",
+            "mean": "先把话说明白",
+            "audioStart": 203.88,
+            "audioEnd": 205.28
+          }
+        ],
+        "note": "主动“自曝”前的开场白；so, um 是边想边说的填充词，disclosure 重音在第二音节，/ʒ/ 不要读成 /dʒ/。"
+      },
+      {
+        "time": 205,
+        "end": 209,
+        "en": "I'm kind of emotional right now because it's a breakup,",
+        "zh": "我现在情绪有点不稳，因为刚分手，",
+        "vocab": [
+          {
+            "word": "emotional",
+            "ipa": "/ɪˈmoʊʃənl/",
+            "mean": "情绪激动的；容易动感情的",
+            "audioStart": 206.46,
+            "audioEnd": 207.14
+          },
+          {
+            "word": "breakup",
+            "ipa": "/ˈbreɪkʌp/",
+            "mean": "分手",
+            "audioStart": 208.2,
+            "audioEnd": 208.7
+          }
+        ],
+        "note": "kind of 弱读成 /ˈkaɪndə/，because it's a 连成 /bɪkəzɪtsə/。名词 breakup 重音在前，动词 break up 重音在 up。"
+      },
+      {
+        "time": 208,
+        "end": 215,
+        "en": "so I'll probably be watching Dirty Dancing at least six or seven times a day.",
+        "zh": "所以我大概每天至少要看六七遍《辣身舞》。",
+        "vocab": [
+          {
+            "word": "probably",
+            "ipa": "/ˈprɑːbəbli/",
+            "mean": "很可能",
+            "audioStart": 209.34,
+            "audioEnd": 209.72
+          },
+          {
+            "word": "at least",
+            "ipa": "/ət liːst/",
+            "mean": "至少",
+            "audioStart": 210.66,
+            "audioEnd": 211.46
+          },
+          {
+            "word": "times a day",
+            "ipa": "/taɪmz ə deɪ/",
+            "mean": "每天……次",
+            "audioStart": 211.86,
+            "audioEnd": 214.22
+          }
+        ],
+        "note": "probably 口语常缩成 /ˈprɑːbli/；will be watching 表示预计会出现的情形。《辣身舞》是 1987 年的爱情片，一天看六七遍显然是夸张，她却说得一本正经。"
+      },
+      {
+        "time": 214,
+        "end": 219,
+        "en": "I'm a teacher, so I bring home a lot of popsicle sticks, stuff like that.",
+        "zh": "我是老师，所以会带很多冰棍棒之类的东西回家。",
+        "vocab": [
+          {
+            "word": "bring home",
+            "ipa": "/brɪŋ hoʊm/",
+            "mean": "带回家",
+            "audioStart": 215.7,
+            "audioEnd": 216.38
+          },
+          {
+            "word": "popsicle sticks",
+            "ipa": "/ˈpɑːpsɪkl stɪks/",
+            "mean": "冰棍棒",
+            "audioStart": 216.54,
+            "audioEnd": 217.52
+          },
+          {
+            "word": "stuff like that",
+            "ipa": "/stʌf laɪk ðæt/",
+            "mean": "诸如此类的东西",
+            "audioStart": 217.32,
+            "audioEnd": 218.2
+          }
+        ],
+        "note": "a lot of 读成 /əˈlɑːɾə(v)/；stuff like that 放在列举末尾，等于 and so on，语调随意下落。"
+      },
+      {
+        "time": 217,
+        "end": 224,
+        "en": "Also, I like to sing to myself a lot. A lot.",
+        "zh": "还有，我很喜欢自己哼歌，经常哼。非常经常。",
+        "vocab": [
+          {
+            "word": "sing to myself",
+            "ipa": "/sɪŋ tə maɪˈself/",
+            "mean": "自己唱给自己听",
+            "audioStart": 219.42,
+            "audioEnd": 220.16
+          },
+          {
+            "word": "a lot",
+            "ipa": "/ə lɑːt/",
+            "mean": "经常；很多",
+            "audioStart": 219.96,
+            "audioEnd": 221.54
+          }
+        ],
+        "note": "to 两次都弱读成 /tə/；第二个 A lot 放慢、加重，是在给对方打预防针，笑点就在这个重复。"
+      },
+      {
+        "time": 223,
+        "end": 227,
+        "en": "I'm tired of living with my friend. She's a model.",
+        "zh": "我受够了和我朋友一起住。她是模特。",
+        "vocab": [
+          {
+            "word": "tired of",
+            "ipa": "/ˈtaɪərd əv/",
+            "mean": "受够了；厌倦",
+            "audioStart": 224.22,
+            "audioEnd": 224.84
+          },
+          {
+            "word": "model",
+            "ipa": "/ˈmɑːdl/",
+            "mean": "模特",
+            "audioStart": 226.38,
+            "audioEnd": 226.7
+          }
+        ],
+        "note": "tired of 连成 /ˈtaɪərdə(v)/，of 是介词，后面接 living。model 的 d 读成闪音 /ˈmɑːɾl/。"
+      },
+      {
+        "time": 226,
+        "end": 229,
+        "en": "All her friends are models.",
+        "zh": "她的朋友全是模特。",
+        "vocab": [
+          {
+            "word": "All her friends",
+            "ipa": "/ɔːl hər frendz/",
+            "mean": "她所有的朋友",
+            "audioStart": 226.5,
+            "audioEnd": 227.6
+          }
+        ],
+        "note": "her 的 h 常脱落，All her 连成 /ˈɔːlər/；are 弱读成 /ər/。她随口一提，却成了整场面试的转折点。"
+      },
+      {
+        "time": 228,
+        "end": 231,
+        "en": "Uh, how soon can you move in?",
+        "zh": "呃，你最快什么时候能搬进来？",
+        "vocab": [
+          {
+            "word": "how soon",
+            "ipa": "/haʊ suːn/",
+            "mean": "多快；最早什么时候",
+            "audioStart": 229.5,
+            "audioEnd": 230.06
+          },
+          {
+            "word": "move in",
+            "ipa": "/ˌmuːv ˈɪn/",
+            "mean": "搬进来",
+            "audioStart": 230.1,
+            "audioEnd": 230.54
+          }
+        ],
+        "note": "一听到“模特”态度立刻大变，接话很急；can you 弱读成 /kənjə/，move in 连读。"
+      },
+      {
+        "time": 230,
+        "end": 233,
+        "en": "Actually, Schmidt, okay.",
+        "zh": "那个，施密特，等一下。",
+        "vocab": [
+          {
+            "word": "Actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "其实；（委婉打断）那个",
+            "audioStart": 230.34,
+            "audioEnd": 230.96
+          }
+        ],
+        "note": "用 Actually 委婉打断，常缩成 /ˈæktʃəli/；直呼其名是叫他先别急着答应。okay 在这里是稳住场面。"
+      },
+      {
+        "time": 232,
+        "end": 234,
+        "en": "Uh, can you give us a second?",
+        "zh": "呃，能给我们一点时间吗？",
+        "vocab": [
+          {
+            "word": "give us a second",
+            "ipa": "/ɡɪv əs ə ˈsekənd/",
+            "mean": "给我们一会儿时间",
+            "audioStart": 233.16,
+            "audioEnd": 233.84
+          }
+        ],
+        "note": "客气地请对方回避；give us a 连成 /ˈɡɪvəsə/，us 弱读成 /əs/，a second 指“一小会儿”，不是真的一秒。"
+      },
+      {
+        "time": 233,
+        "end": 236,
+        "en": "I just gotta... I gotta talk to my boys.",
+        "zh": "我得……我得跟我的哥们儿商量一下。",
+        "vocab": [
+          {
+            "word": "gotta",
+            "ipa": "/ˈɡɑːɾə/",
+            "mean": "必须（= have got to）",
+            "audioStart": 234.0,
+            "audioEnd": 234.98
+          },
+          {
+            "word": "talk to",
+            "ipa": "/tɔːk tə/",
+            "mean": "和……谈",
+            "audioStart": 235.26,
+            "audioEnd": 235.64
+          }
+        ],
+        "note": "gotta 里的 t 是闪音；just 的 t 在 g 前省去，读 /dʒʌs ˈɡɑːɾə/。说到一半重来，是很自然的口语停顿。"
+      },
+      {
+        "time": 235,
+        "end": 239,
+        "en": "\"My boys\" is not a thing. For my bros. Okay?",
+        "zh": "没有“我的哥们儿”这种说法。为了我的兄弟们，行吗？",
+        "vocab": [
+          {
+            "word": "not a thing",
+            "ipa": "/ˌnɑːt ə ˈθɪŋ/",
+            "mean": "没这回事；没人这么说",
+            "audioStart": 236.7,
+            "audioEnd": 237.26
+          },
+          {
+            "word": "bros",
+            "ipa": "/broʊz/",
+            "mean": "兄弟们；哥们儿",
+            "audioStart": 237.42,
+            "audioEnd": 237.98
+          }
+        ],
+        "note": "X is not a thing 是很地道的吐槽句型；整个 My boys 当成一个词引用，所以动词用 is。not a 连成 /ˈnɑːɾə/。这几句两个人抢着说，节奏很快。"
+      },
+      {
+        "time": 238,
+        "end": 241,
+        "en": "Douchebag jar. For us, for my bros.",
+        "zh": "往“混蛋罐”里交钱。为了我们，为了我的兄弟们。",
+        "vocab": [
+          {
+            "word": "Douchebag",
+            "ipa": "/ˈduːʃbæɡ/",
+            "mean": "自以为是的讨厌鬼（粗俗，慎用）",
+            "audioStart": 238.08,
+            "audioEnd": 238.94
+          },
+          {
+            "word": "jar",
+            "ipa": "/dʒɑːr/",
+            "mean": "罐子",
+            "audioStart": 238.74,
+            "audioEnd": 239.18
+          }
+        ],
+        "note": "室友们的规矩：谁说了装腔作势的话，就往罐子里投一块钱。只说名词短语就等于下命令。for 弱读成 /fər/。"
+      },
+      {
+        "time": 240,
+        "end": 244,
+        "en": "I'm gonna say yes. Her friends are models.",
+        "zh": "我投赞成票。她的朋友是模特啊。",
+        "vocab": [
+          {
+            "word": "gonna",
+            "ipa": "/ˈɡʌnə/",
+            "mean": "打算；将要（= going to）",
+            "audioStart": 240.84,
+            "audioEnd": 241.16
+          },
+          {
+            "word": "say yes",
+            "ipa": "/seɪ jes/",
+            "mean": "同意",
+            "audioStart": 240.96,
+            "audioEnd": 241.64
+          }
+        ],
+        "note": "I'm gonna 常压缩成 /ˈaɪmənə/；理由只有一条，models 重读，语气理直气壮。"
+      },
+      {
+        "time": 243,
+        "end": 246,
+        "en": "Okay, you guys? Models. I say no.",
+        "zh": "明白吗，各位？模特。我反对。",
+        "vocab": [
+          {
+            "word": "you guys",
+            "ipa": "/ju ɡaɪz/",
+            "mean": "你们；各位",
+            "audioStart": 243.42,
+            "audioEnd": 244.1
+          },
+          {
+            "word": "I say no",
+            "ipa": "/aɪ seɪ noʊ/",
+            "mean": "我反对",
+            "audioStart": 244.56,
+            "audioEnd": 245.48
+          }
+        ],
+        "note": "前半句还在强调“模特”，后半句换人反对；I say no 三个词都清楚，no 降调收尾，表示没商量。"
+      },
+      {
+        "time": 245,
+        "end": 251,
+        "en": "I need to be able to come home from work, sit on my couch, and let my beans out.",
+        "zh": "我下班回家得能往沙发上一坐，让我的“豆子”出来透透气。",
+        "vocab": [
+          {
+            "word": "be able to",
+            "ipa": "/bi ˈeɪbl tə/",
+            "mean": "能够",
+            "audioStart": 246.24,
+            "audioEnd": 246.8
+          },
+          {
+            "word": "couch",
+            "ipa": "/kaʊtʃ/",
+            "mean": "长沙发",
+            "audioStart": 248.52,
+            "audioEnd": 248.96
+          },
+          {
+            "word": "let my beans out",
+            "ipa": "/let maɪ biːnz aʊt/",
+            "mean": "（搞笑说法）解开裤子放松一下",
+            "audioStart": 249.18,
+            "audioEnd": 250.16
+          }
+        ],
+        "note": "come、sit、let 三个动词并列，每个都重读。sit on 连成 /ˈsɪɾɑːn/。let my beans out 是他自己的俏皮话，暗指私处，不是固定习语。"
+      },
+      {
+        "time": 249,
+        "end": 254,
+        "en": "Let them breathe. Nick, it's all you, buddy.",
+        "zh": "让它们呼吸。尼克，看你的了，兄弟。",
+        "vocab": [
+          {
+            "word": "breathe",
+            "ipa": "/briːð/",
+            "mean": "呼吸（动词）",
+            "audioStart": 250.62,
+            "audioEnd": 251.12
+          },
+          {
+            "word": "it's all you",
+            "ipa": "/ɪts ɔːl ju/",
+            "mean": "轮到你了；全看你的",
+            "audioStart": 251.4,
+            "audioEnd": 252.74
+          },
+          {
+            "word": "buddy",
+            "ipa": "/ˈbʌdi/",
+            "mean": "哥们儿；老兄",
+            "audioStart": 252.54,
+            "audioEnd": 253.88
+          }
+        ],
+        "note": "breathe 是动词，长音 /iː/ 加浊音 /ð/，别和名词 breath /breθ/ 混淆。两票对立，决定权交给尼克，you 重读。"
+      },
+      {
+        "time": 253,
+        "end": 257,
+        "en": "Well, first let me say, I think you guys make some really interesting points,",
+        "zh": "嗯，首先我想说，我觉得你们俩说得都很有意思，",
+        "vocab": [
+          {
+            "word": "let me say",
+            "ipa": "/let mi seɪ/",
+            "mean": "让我说一句",
+            "audioStart": 254.34,
+            "audioEnd": 255.02
+          },
+          {
+            "word": "interesting points",
+            "ipa": "/ˈɪntrəstɪŋ pɔɪnts/",
+            "mean": "有意思的观点",
+            "audioStart": 255.9,
+            "audioEnd": 256.88
+          }
+        ],
+        "note": "像开会一样的客套开场；let me 可连成 /ˈlemi/，interesting 通常只读三个音节 /ˈɪntrəstɪŋ/。make a point 是“提出观点”。"
+      },
+      {
+        "time": 256,
+        "end": 259,
+        "en": "points that I respect, but I will say this:",
+        "zh": "我也尊重这些观点，但我要说一句：",
+        "vocab": [
+          {
+            "word": "respect",
+            "ipa": "/rɪˈspekt/",
+            "mean": "尊重",
+            "audioStart": 257.52,
+            "audioEnd": 257.96
+          },
+          {
+            "word": "I will say this",
+            "ipa": "/aɪ wɪl seɪ ðɪs/",
+            "mean": "我得说一句（引出重点）",
+            "audioStart": 258.0,
+            "audioEnd": 258.74
+          }
+        ],
+        "note": "that I 连成 /ðəɾaɪ/；will 不缩读，显得郑重，but 之后才是他真正想说的话。"
+      },
+      {
+        "time": 258,
+        "end": 262,
+        "en": "I have lived with a woman, Caroline, as you guys know,",
+        "zh": "我和女人同居过，就是卡洛琳，你们都知道，",
+        "vocab": [
+          {
+            "word": "lived with",
+            "ipa": "/lɪvd wɪð/",
+            "mean": "和……同住",
+            "audioStart": 258.96,
+            "audioEnd": 259.52
+          },
+          {
+            "word": "as you guys know",
+            "ipa": "/əz ju ɡaɪz noʊ/",
+            "mean": "你们也知道",
+            "audioStart": 260.22,
+            "audioEnd": 261.14
+          }
+        ],
+        "note": "卡洛琳就是甩了他的前女友，他绕来绕去还是提到了她；with a 连成 /ˈwɪðə/，as 弱读成 /əz/。"
+      },
+      {
+        "time": 260,
+        "end": 264,
+        "en": "and so I know that there are pros, and I know that there are real cons.",
+        "zh": "所以我知道这有好处，也知道有实实在在的坏处。",
+        "vocab": [
+          {
+            "word": "pros",
+            "ipa": "/proʊz/",
+            "mean": "好处；优点",
+            "audioStart": 262.08,
+            "audioEnd": 262.64
+          },
+          {
+            "word": "real cons",
+            "ipa": "/ˈriːəl kɑːnz/",
+            "mean": "实实在在的坏处",
+            "audioStart": 263.22,
+            "audioEnd": 263.78
+          }
+        ],
+        "note": "两个 I know that there are 结构相同，虚词全部弱读，重音落在 pros 与 real cons；多加一个 real，心里的天平就露出来了。"
+      }
+    ]
+  },
+  {
     "id": "day-39",
     "day": "Day 39",
     "title": "Would You Mind If I Sat Down? (咖啡馆斗嘴：等的人没来，冤家来了)",
