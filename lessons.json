@@ -1,5 +1,642 @@
 [
   {
+    "id": "day-41",
+    "day": "Day 41",
+    "title": "Supposedly, With a D (参观学校：奥吉第一次见同学)",
+    "show": "Wonder《奇迹男孩》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:10",
+    "clipStart": 48,
+    "clipEnd": 118,
+    "videoId": "ceWNY5eNSWY",
+    "keywords": [
+      {
+        "word": "eraser",
+        "ipa": "/ɪˈreɪsər/",
+        "meaning": "橡皮；黑板擦",
+        "example": "Yeah, I know what an eraser is.",
+        "audioStart": 57.16,
+        "audioEnd": 57.84,
+        "audioKind": "word"
+      },
+      {
+        "word": "first and last name",
+        "ipa": "/ˌfɜːrst ən ˌlæst ˈneɪm/",
+        "meaning": "名和姓；全名",
+        "example": "Yeah, a lot of people call me by my first and last name.",
+        "audioStart": 68.92,
+        "audioEnd": 71.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "what's the deal with",
+        "ipa": "/ˌwʌts ðə ˈdiːl wɪð/",
+        "meaning": "……是怎么回事（语气随便，问人时可能很冒犯）",
+        "example": "What's the deal with your face?",
+        "audioStart": 77.4,
+        "audioEnd": 78.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "car crash",
+        "ipa": "/ˈkɑːr kræʃ/",
+        "meaning": "车祸；撞车",
+        "example": "I mean, were you in a car crash or something?",
+        "audioStart": 80.36,
+        "audioEnd": 81.04,
+        "audioKind": "word"
+      },
+      {
+        "word": "rude questions",
+        "ipa": "/ˌruːd ˈkwestʃənz/",
+        "meaning": "没礼貌的问题",
+        "example": "Not rude questions.",
+        "audioStart": 85.24,
+        "audioEnd": 86.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "supposedly",
+        "ipa": "/səˈpoʊzɪdli/",
+        "meaning": "据说；按说（说话人不完全确定）",
+        "example": "And the word's \"supposedly.\"",
+        "audioStart": 103.4,
+        "audioEnd": 104.8,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 48,
+        "tag": "连读/失爆",
+        "title": "what an eraser is",
+        "desc": "what an 连成 /wəɾən/，t 变成像轻 d 的闪音；an 的 n 又滑进 eraser，整串约为 /wəɾənɪˈreɪsərɪz/。",
+        "tip": "听法提示：what 引导的从句用陈述语序，is 放在最后。先抓重读的 -RA-，再听句尾那个轻轻的 is。",
+        "audioStart": 48.53,
+        "audioEnd": 50.22
+      },
+      {
+        "time": 67,
+        "tag": "连读/弱读",
+        "title": "a lot of people",
+        "desc": "a lot of 连成 /əˈlɑːɾə(v)/，t 变闪音，of 弱读，v 在 p 前常听不清；整体约为 /əˈlɑːɾə ˈpiːpl/。",
+        "tip": "听法提示：听到 /əˈlɑːɾə/ 就是 a lot of，口语里也写作 a lotta；重音在 lot 和 people。",
+        "audioStart": 67.17,
+        "audioEnd": 68.46
+      },
+      {
+        "time": 72,
+        "tag": "省略/失爆",
+        "title": "Got any other questions",
+        "desc": "句首的 Have you 整个省掉，直接从 Got 开始；got any 连成 /ˈɡɑːɾeni/，t 变闪音。",
+        "tip": "听法提示：没有主语也别慌，句尾上扬就是在问“还有……吗”。",
+        "audioStart": 72.37,
+        "audioEnd": 74.38
+      },
+      {
+        "time": 77,
+        "tag": "连读/弱读",
+        "title": "What's the deal with your face",
+        "desc": "What's the 连成 /ˈwʌtsðə/，the 很轻；with your 弱读成 /wɪðjər/，重音落在 deal 和 face。",
+        "tip": "听法提示：What's the deal with...? 是固定句型，后面接想打听的人或事；用在别人的长相上非常失礼。",
+        "audioStart": 77.17,
+        "audioEnd": 79.42
+      },
+      {
+        "time": 79,
+        "tag": "弱读/连读",
+        "title": "were you in a car crash or something",
+        "desc": "were you 弱读成 /wərjə/，in a 连成 /ɪnə/，or something 轻轻带过，约为 /ər ˈsʌmθɪŋ/。",
+        "tip": "听法提示：重音只有 car crash；句尾的 or something 意思是“之类的”，表示自己是随口猜的。",
+        "audioStart": 79.65,
+        "audioEnd": 81.66
+      },
+      {
+        "time": 109,
+        "tag": "易错音",
+        "title": "supposedly",
+        "desc": "四个音节 /sə-ˈpoʊ-zɪd-li/，重音在第二音节，s 读 /z/，d 轻但必须在。常见误读是把 d 换成 b，说成 supposably /səˈpoʊzəbli/。",
+        "tip": "听法提示：注意 -zɪd-li 里那个很短的 d；结尾奥吉说 with a D，就是专门纠正这个音。",
+        "audioStart": 109.25,
+        "audioEnd": 110.86
+      }
+    ],
+    "transcript": [
+      {
+        "time": 48,
+        "end": 52,
+        "en": "You know what an eraser is, right?",
+        "zh": "你知道橡皮是什么吧？",
+        "vocab": [
+          {
+            "word": "eraser",
+            "ipa": "/ɪˈreɪsər/",
+            "mean": "橡皮；黑板擦",
+            "audioStart": 49.08,
+            "audioEnd": 49.76
+          },
+          {
+            "word": "right",
+            "ipa": "/raɪt/",
+            "mean": "对吧（句尾求确认）",
+            "audioStart": 49.8,
+            "audioEnd": 51.2
+          }
+        ],
+        "note": "陈述句加 right? 就成了确认式提问，right 上扬。what an 连成 /wəɾən/；从句里 is 放最后，不说 what is an eraser。"
+      },
+      {
+        "time": 52,
+        "end": 56,
+        "en": "Dude, you have to say something.",
+        "zh": "哥们儿，你总得说句话呀。",
+        "vocab": [
+          {
+            "word": "Dude",
+            "ipa": "/duːd/",
+            "mean": "哥们儿；老兄",
+            "audioStart": 52.12,
+            "audioEnd": 53.36
+          },
+          {
+            "word": "have to",
+            "ipa": "/ˈhæftə/",
+            "mean": "必须；得",
+            "audioStart": 53.32,
+            "audioEnd": 54.0
+          },
+          {
+            "word": "say something",
+            "ipa": "/seɪ ˈsʌmθɪŋ/",
+            "mean": "说点什么",
+            "audioStart": 53.8,
+            "audioEnd": 55.52
+          }
+        ],
+        "note": "have to 读成 /ˈhæftə/，v 清化成 f，to 弱读。Dude 后面停顿较长，因为奥吉一直没开口。"
+      },
+      {
+        "time": 56,
+        "end": 60,
+        "en": "Yeah, I know what an eraser is.",
+        "zh": "嗯，我知道橡皮是什么。",
+        "vocab": [
+          {
+            "word": "know",
+            "ipa": "/noʊ/",
+            "mean": "知道",
+            "audioStart": 56.76,
+            "audioEnd": 57.12
+          },
+          {
+            "word": "eraser",
+            "ipa": "/ɪˈreɪsər/",
+            "mean": "橡皮；黑板擦",
+            "audioStart": 57.16,
+            "audioEnd": 57.84
+          }
+        ],
+        "note": "奥吉在这段里终于开口，把对方的话原样还回去，语气平静。和第一句对比听：同一串 what an eraser is，这次句尾是降调。"
+      },
+      {
+        "time": 60,
+        "end": 64,
+        "en": "It... Is your name Jack or Jack Will?",
+        "zh": "那个……你叫杰克，还是杰克·威尔？",
+        "vocab": [
+          {
+            "word": "name",
+            "ipa": "/neɪm/",
+            "mean": "名字",
+            "audioStart": 62.12,
+            "audioEnd": 62.8
+          },
+          {
+            "word": "or",
+            "ipa": "/ər/",
+            "mean": "还是；或者",
+            "audioStart": 63.0,
+            "audioEnd": 63.52
+          }
+        ],
+        "note": "开头迟疑了一下才问出来。选择疑问句的语调是前升后降：Jack ↗ or Jack Will ↘；or 弱读成 /ər/。"
+      },
+      {
+        "time": 64,
+        "end": 68,
+        "en": "Wait, you thought his name was Jack Will?",
+        "zh": "等等，你以为他名字就叫“杰克威尔”？",
+        "vocab": [
+          {
+            "word": "Wait",
+            "ipa": "/weɪt/",
+            "mean": "等等（表示惊讶）",
+            "audioStart": 65.0,
+            "audioEnd": 65.44
+          },
+          {
+            "word": "thought",
+            "ipa": "/θɔːt/",
+            "mean": "以为（think 的过去式）",
+            "audioStart": 65.4,
+            "audioEnd": 65.84
+          }
+        ],
+        "note": "you thought 在这里是“你原来以为”，暗示想错了。用陈述语序加升调提问，表示惊讶；was 弱读成 /wəz/。"
+      },
+      {
+        "time": 66,
+        "end": 72,
+        "en": "Yeah, a lot of people call me by my first and last name.",
+        "zh": "是啊，很多人都连名带姓地叫我。",
+        "vocab": [
+          {
+            "word": "a lot of",
+            "ipa": "/ə ˈlɑːt əv/",
+            "mean": "很多",
+            "audioStart": 67.4,
+            "audioEnd": 67.92
+          },
+          {
+            "word": "call me by",
+            "ipa": "/ˈkɔːl mi baɪ/",
+            "mean": "用……称呼我",
+            "audioStart": 68.04,
+            "audioEnd": 68.88
+          },
+          {
+            "word": "first and last name",
+            "ipa": "/ˌfɜːrst ən ˌlæst ˈneɪm/",
+            "mean": "名和姓",
+            "audioStart": 68.92,
+            "audioEnd": 71.28
+          }
+        ],
+        "note": "a lot of 连成 /əˈlɑːɾə/；first and last 里两个 t 都很轻，and 弱读成 /ən/，约为 /ˌfɜːrstən ˈlæs(t) neɪm/。"
+      },
+      {
+        "time": 71,
+        "end": 75,
+        "en": "I don't know why. Got any other questions?",
+        "zh": "我也不知道为什么。还有别的问题吗？",
+        "vocab": [
+          {
+            "word": "don't know why",
+            "ipa": "/doʊnt noʊ waɪ/",
+            "mean": "不知道为什么",
+            "audioStart": 71.32,
+            "audioEnd": 72.8
+          },
+          {
+            "word": "Got any",
+            "ipa": "/ˈɡɑːt ˈeni/",
+            "mean": "有没有（省略 Have you）",
+            "audioStart": 72.6,
+            "audioEnd": 73.2
+          },
+          {
+            "word": "other questions",
+            "ipa": "/ˈʌðər ˈkwestʃənz/",
+            "mean": "其他问题",
+            "audioStart": 73.0,
+            "audioEnd": 74.16
+          }
+        ],
+        "note": "don't know 中 t 不爆破，约为 /doʊn ˈnoʊ/。Got any... 前面省了 Have you，是很随意的问法。"
+      },
+      {
+        "time": 73,
+        "end": 76,
+        "en": "Actually, I've got a question for Auggie.",
+        "zh": "说起来，我有个问题想问奥吉。",
+        "vocab": [
+          {
+            "word": "Actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "其实；说起来",
+            "audioStart": 73.96,
+            "audioEnd": 74.88
+          },
+          {
+            "word": "I've got",
+            "ipa": "/aɪv ɡɑːt/",
+            "mean": "我有",
+            "audioStart": 74.68,
+            "audioEnd": 75.28
+          },
+          {
+            "word": "a question",
+            "ipa": "/ə ˈkwestʃən/",
+            "mean": "一个问题",
+            "audioStart": 75.08,
+            "audioEnd": 75.68
+          }
+        ],
+        "note": "Actually 用来转到自己想说的话题。I've 的 v 很轻；got a 连成 /ˈɡɑːɾə/。for 弱读成 /fər/。"
+      },
+      {
+        "time": 77,
+        "end": 80,
+        "en": "What's the deal with your face?",
+        "zh": "你的脸是怎么回事？",
+        "vocab": [
+          {
+            "word": "What's the deal with",
+            "ipa": "/ˌwʌts ðə ˈdiːl wɪð/",
+            "mean": "……是怎么回事",
+            "audioStart": 77.4,
+            "audioEnd": 78.24
+          },
+          {
+            "word": "face",
+            "ipa": "/feɪs/",
+            "mean": "脸",
+            "audioStart": 78.28,
+            "audioEnd": 79.2
+          }
+        ],
+        "note": "这句非常冒犯，气氛一下子僵住。重音在 deal 和 face，your 弱读成 /jər/。问事情可以用这个句型，问长相千万别用。"
+      },
+      {
+        "time": 78,
+        "end": 80,
+        "en": "Dude.",
+        "zh": "喂，你怎么这样。",
+        "vocab": [
+          {
+            "word": "Dude",
+            "ipa": "/duːd/",
+            "mean": "（责备）喂；拜托",
+            "audioStart": 79.0,
+            "audioEnd": 79.84
+          }
+        ],
+        "note": "和前面那声 Dude 对比：这次只说一个词，压低、下沉，意思是“你太过分了”。同一个词，意思全靠语气。"
+      },
+      {
+        "time": 79,
+        "end": 83,
+        "en": "I mean, were you in a car crash or something? Julian!",
+        "zh": "我是说，你是出过车祸还是怎么的？——朱利安！",
+        "vocab": [
+          {
+            "word": "I mean",
+            "ipa": "/aɪ miːn/",
+            "mean": "我是说",
+            "audioStart": 79.64,
+            "audioEnd": 80.08
+          },
+          {
+            "word": "car crash",
+            "ipa": "/ˈkɑːr kræʃ/",
+            "mean": "车祸",
+            "audioStart": 80.36,
+            "audioEnd": 81.04
+          },
+          {
+            "word": "or something",
+            "ipa": "/ər ˈsʌmθɪŋ/",
+            "mean": "……之类的",
+            "audioStart": 80.84,
+            "audioEnd": 81.44
+          }
+        ],
+        "note": "I mean 用来补充解释，往往一带而过。were you in a 连成 /wərjəˈɪnə/。最后的 Julian! 是旁人喝止他，直呼其名就是警告。"
+      },
+      {
+        "time": 82,
+        "end": 86,
+        "en": "What? Tushman said we could ask questions if we wanted to.",
+        "zh": "怎么了？图什曼说过，我们想问就可以问啊。",
+        "vocab": [
+          {
+            "word": "said we could",
+            "ipa": "/sed wi kəd/",
+            "mean": "说过我们可以",
+            "audioStart": 83.08,
+            "audioEnd": 83.76
+          },
+          {
+            "word": "ask questions",
+            "ipa": "/æsk ˈkwestʃənz/",
+            "mean": "提问",
+            "audioStart": 83.56,
+            "audioEnd": 84.32
+          },
+          {
+            "word": "wanted to",
+            "ipa": "/ˈwɑːntɪd tə/",
+            "mean": "想要（后面省略 ask）",
+            "audioStart": 84.28,
+            "audioEnd": 85.12
+          }
+        ],
+        "note": "图什曼是校长。What? 是不服气的反问。could 弱读成 /kəd/；wanted to 常吞掉 t，约为 /ˈwɑːnɪtə/，to 后面省略了 ask questions。"
+      },
+      {
+        "time": 84,
+        "end": 87,
+        "en": "Not rude questions.",
+        "zh": "没说可以问没礼貌的问题。",
+        "vocab": [
+          {
+            "word": "rude questions",
+            "ipa": "/ˌruːd ˈkwestʃənz/",
+            "mean": "没礼貌的问题",
+            "audioStart": 85.24,
+            "audioEnd": 86.24
+          }
+        ],
+        "note": "省略句，完整意思是 He didn't say rude questions。对比重音压在 rude 上，一个词就驳倒对方。Not 的 t 不爆破。"
+      },
+      {
+        "time": 86,
+        "end": 89,
+        "en": "Besides, he was born like that. Mr. Tushman said.",
+        "zh": "再说，他生下来就是这样，图什曼先生说过的。",
+        "vocab": [
+          {
+            "word": "Besides",
+            "ipa": "/bɪˈsaɪdz/",
+            "mean": "再说；况且",
+            "audioStart": 86.04,
+            "audioEnd": 86.88
+          },
+          {
+            "word": "was born",
+            "ipa": "/wəz ˈbɔːrn/",
+            "mean": "出生；生来",
+            "audioStart": 86.84,
+            "audioEnd": 87.52
+          }
+        ],
+        "note": "Besides 用来追加理由，别和 beside（在旁边）混淆。born like that 是“天生如此”；like that 的 t 不爆破。"
+      },
+      {
+        "time": 88,
+        "end": 93,
+        "en": "Yeah, I know. I just thought maybe he was, like, in the fire, too.",
+        "zh": "嗯，我知道。我只是以为他可能还，呃，被火烧过。",
+        "vocab": [
+          {
+            "word": "I just thought",
+            "ipa": "/aɪ dʒʌst θɔːt/",
+            "mean": "我只是以为",
+            "audioStart": 89.16,
+            "audioEnd": 90.16
+          },
+          {
+            "word": "maybe",
+            "ipa": "/ˈmeɪbi/",
+            "mean": "也许",
+            "audioStart": 89.96,
+            "audioEnd": 90.48
+          },
+          {
+            "word": "fire",
+            "ipa": "/ˈfaɪər/",
+            "mean": "火；火灾",
+            "audioStart": 91.64,
+            "audioEnd": 92.24
+          }
+        ],
+        "note": "just 的 t 在 th 前省去，读 /dʒʌs θɔːt/。like 是口语填充词，没有实义，前后常有停顿。嘴上说“只是”，其实还在挖苦。"
+      },
+      {
+        "time": 92,
+        "end": 96,
+        "en": "Hey, Julian, shut up. You shut up.",
+        "zh": "喂，朱利安，闭嘴。——你才闭嘴。",
+        "vocab": [
+          {
+            "word": "shut up",
+            "ipa": "/ˌʃʌt ˈʌp/",
+            "mean": "闭嘴（很不客气）",
+            "audioStart": 93.56,
+            "audioEnd": 94.56
+          }
+        ],
+        "note": "shut up 连成 /ˌʃʌˈɾʌp/，t 变闪音。回嘴时重音移到 You 上：YOU shut up，就是“你才……”的意思。"
+      },
+      {
+        "time": 94,
+        "end": 98,
+        "en": "Why don't we all shut up?",
+        "zh": "我们大家都闭嘴，好不好？",
+        "vocab": [
+          {
+            "word": "Why don't we",
+            "ipa": "/ˌwaɪ doʊnt wi/",
+            "mean": "我们……怎么样（提建议）",
+            "audioStart": 94.92,
+            "audioEnd": 95.52
+          },
+          {
+            "word": "all",
+            "ipa": "/ɔːl/",
+            "mean": "全都",
+            "audioStart": 95.32,
+            "audioEnd": 95.76
+          }
+        ],
+        "note": "Why don't we...? 是提建议，不是问原因。don't 的 t 省去，约为 /doʊn wi/；重音在 all，出来打圆场。"
+      },
+      {
+        "time": 98,
+        "end": 101,
+        "en": "No, I wasn't in the fire.",
+        "zh": "没有，我没被火烧过。",
+        "vocab": [
+          {
+            "word": "wasn't",
+            "ipa": "/ˈwʌznt/",
+            "mean": "不是；没有",
+            "audioStart": 98.6,
+            "audioEnd": 99.2
+          },
+          {
+            "word": "in the fire",
+            "ipa": "/ɪn ðə ˈfaɪər/",
+            "mean": "在火里；遭遇火灾",
+            "audioStart": 99.0,
+            "audioEnd": 100.72
+          }
+        ],
+        "note": "大家吵完，奥吉自己平静地回答。wasn't 重读，但结尾的 t 几乎听不到，和 in 连成 /ˈwʌznɪn/。"
+      },
+      {
+        "time": 102,
+        "end": 105,
+        "en": "And the word's \"supposedly.\"",
+        "zh": "还有，那个词念 supposedly。",
+        "vocab": [
+          {
+            "word": "supposedly",
+            "ipa": "/səˈpoʊzɪdli/",
+            "mean": "据说；按说",
+            "audioStart": 103.4,
+            "audioEnd": 104.8
+          }
+        ],
+        "note": "word's 是 word is 的缩读，和 words 发音完全一样，要靠意思分辨。supposedly 放慢读清楚，像老师纠正发音。"
+      },
+      {
+        "time": 106,
+        "end": 115,
+        "en": "What? You said that science is supposedly really hard. Twice.",
+        "zh": "什么？——你说科学课“据说”很难，说了两次。",
+        "vocab": [
+          {
+            "word": "science",
+            "ipa": "/ˈsaɪəns/",
+            "mean": "科学（课）",
+            "audioStart": 108.68,
+            "audioEnd": 109.52
+          },
+          {
+            "word": "really hard",
+            "ipa": "/ˈriːəli hɑːrd/",
+            "mean": "非常难",
+            "audioStart": 110.44,
+            "audioEnd": 112.16
+          },
+          {
+            "word": "Twice",
+            "ipa": "/twaɪs/",
+            "mean": "两次",
+            "audioStart": 112.72,
+            "audioEnd": 114.0
+          }
+        ],
+        "note": "What? 是没反应过来，后面是奥吉的解释。said that 的 that 弱读成 /ðət/。Twice 单独成句，停顿后才说，等于补了一刀。"
+      },
+      {
+        "time": 113,
+        "end": 118,
+        "en": "The word \"supposedly,\" with a D.",
+        "zh": "supposedly 这个词，里面有个 D。",
+        "vocab": [
+          {
+            "word": "word",
+            "ipa": "/wɜːrd/",
+            "mean": "词；单词",
+            "audioStart": 113.96,
+            "audioEnd": 114.56
+          },
+          {
+            "word": "with a D",
+            "ipa": "/wɪð ə ˈdiː/",
+            "mean": "带字母 D",
+            "audioStart": 115.8,
+            "audioEnd": 117.52
+          }
+        ],
+        "note": "笑点：很多人把 supposedly 误说成 supposably（带 b），奥吉用一个字母就回敬了朱利安。with a 连成 /ˈwɪðə/，D 重读。"
+      }
+    ]
+  },
+  {
     "id": "day-40",
     "day": "Day 40",
     "title": "How Soon Can You Move In? (合租面试：刚失恋的杰西和三个男室友)",
