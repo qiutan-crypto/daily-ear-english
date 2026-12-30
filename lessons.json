@@ -1,5 +1,504 @@
 [
   {
+    "id": "day-42",
+    "day": "Day 42",
+    "title": "New Year's Resolution: Drink Less (新年派对尬聊：布里吉特初遇达西)",
+    "show": "Bridget Jones's Diary《BJ单身日记》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:05",
+    "clipStart": 98,
+    "clipEnd": 163,
+    "videoId": "KON9Pu1B_74",
+    "keywords": [
+      {
+        "word": "hungover",
+        "ipa": "/ˌhʌŋˈoʊvər/",
+        "meaning": "宿醉的（酒后第二天难受）",
+        "example": "I was in London at a party last night, so I'm afraid I'm a bit hungover.",
+        "audioStart": 110.76,
+        "audioEnd": 111.76,
+        "audioKind": "word"
+      },
+      {
+        "word": "resolution",
+        "ipa": "/ˌrezəˈluːʃn/",
+        "meaning": "决心；（新年）计划",
+        "example": "New Year's resolution: drink less.",
+        "audioStart": 117.88,
+        "audioEnd": 118.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "total nonsense",
+        "ipa": "/ˌtoʊtl ˈnɑːnsens/",
+        "meaning": "一派胡言；纯粹的废话",
+        "example": "Stop talking total nonsense to strangers.",
+        "audioStart": 132.68,
+        "audioEnd": 133.76,
+        "audioKind": "word"
+      },
+      {
+        "word": "full stop",
+        "ipa": "/ˌfʊl ˈstɑːp/",
+        "meaning": "（英式）句号；到此为止，没有余地",
+        "example": "In fact, stop talking, full stop.",
+        "audioStart": 136.28,
+        "audioEnd": 137.92,
+        "audioKind": "word"
+      },
+      {
+        "word": "blind date",
+        "ipa": "/ˌblaɪnd ˈdeɪt/",
+        "meaning": "相亲；经人安排的初次约会",
+        "example": "Mother, I do not need a blind date.",
+        "audioStart": 148.04,
+        "audioEnd": 148.96,
+        "audioKind": "word"
+      },
+      {
+        "word": "smokes like a chimney",
+        "ipa": "/ˌsmoʊks laɪk ə ˈtʃɪmni/",
+        "meaning": "烟瘾极大（像烟囱一样冒烟）",
+        "example": "...who smokes like a chimney, drinks like a fish and dresses like her mother.",
+        "audioStart": 151.48,
+        "audioEnd": 152.56,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 102,
+        "tag": "弱读/英音",
+        "title": "staying at your parents",
+        "desc": "at your 弱读成 /ətjə/，英音里 your 结尾没有 r。parents' 是所有格，后面省略了 house，发音和 parents 完全一样。",
+        "tip": "听法提示：重音在 stay- 和 par-；at 后面跟“某人的”，就是“在某人家”。",
+        "audioStart": 102.37,
+        "audioEnd": 103.9
+      },
+      {
+        "time": 109,
+        "tag": "弱读/连读",
+        "title": "I'm afraid I'm a bit hungover",
+        "desc": "两个 I'm 都很轻，a bit 约为 /əˈbɪt/；I'm a 连成 /aɪmə/。hungover 英音为 /ˌhʌŋˈəʊvə/，ng 直接滑进 o，中间不加 /g/。",
+        "tip": "听法提示：I'm afraid 不是“害怕”，而是“不好意思地说”，真正的信息在后面的 hungover。",
+        "audioStart": 109.73,
+        "audioEnd": 111.98
+      },
+      {
+        "time": 111,
+        "tag": "省略/弱读",
+        "title": "could be lying with my head",
+        "desc": "句首的 I 省掉了，直接从 Wish 开始。could be 弱读成 /kədbi/；with my 轻轻带过，重音落在 lying 和 head。",
+        "tip": "听法提示：句首听到 Wish 就补上 I；wish 后面用 could，说的是没法实现的愿望。",
+        "audioStart": 111.65,
+        "audioEnd": 113.34
+      },
+      {
+        "time": 135,
+        "tag": "英式/失爆",
+        "title": "stop talking full stop",
+        "desc": "stop 的 p 在 t 前只闭唇不送气，约为 /stɒp̚ ˈtɔːkɪŋ/；英音的 stop 是短圆唇 /ɒ/。句尾的 full stop 是英式“句号”，美式说 period。",
+        "tip": "听法提示：两个 stop 意思不同：前一个是“停止”，后一个属于 full stop，表示“彻底，没商量”。",
+        "audioStart": 135.25,
+        "audioEnd": 138.14
+      },
+      {
+        "time": 144,
+        "tag": "连读/英音",
+        "title": "just around the corner from you",
+        "desc": "just 的 t 直接连进 around，约为 /dʒʌstəˈraʊn(d)/；corner 英音读 /ˈkɔːnə/，from 弱读成 /frəm/。",
+        "tip": "听法提示：around the corner 是“就在附近”，不必真有个拐角；重音在 corner。",
+        "audioStart": 144.61,
+        "audioEnd": 146.86
+      },
+      {
+        "time": 149,
+        "tag": "长定语/重音",
+        "title": "verbally incontinent spinster who smokes like a chimney",
+        "desc": "verbally 英音 /ˈvɜːbəli/，incontinent /ɪnˈkɒntɪnənt/。who 弱读成 /hu/，like a 连成 /laɪkə/，后面三个动词词组节奏整齐。",
+        "tip": "听法提示：先抓住名词 spinster，前面是修饰，后面的 who 接着列罪状：smokes、drinks、dresses，每个动词都重读。",
+        "audioStart": 149.73,
+        "audioEnd": 152.78
+      }
+    ],
+    "transcript": [
+      {
+        "time": 98,
+        "end": 102,
+        "en": "So... So...",
+        "zh": "那个……那个……",
+        "vocab": [
+          {
+            "word": "So",
+            "ipa": "/soʊ/",
+            "mean": "那么；那个（没话找话的开场）",
+            "audioStart": 98.72,
+            "audioEnd": 100.12
+          }
+        ],
+        "note": "两个人同时没话找话。So 拖长，尾音悬着，是典型的尴尬开场。"
+      },
+      {
+        "time": 102,
+        "end": 106,
+        "en": "Are you staying at your parents' for New Year?",
+        "zh": "你新年是住在父母家吗？",
+        "vocab": [
+          {
+            "word": "staying",
+            "ipa": "/ˈsteɪɪŋ/",
+            "mean": "暂住；留宿",
+            "audioStart": 102.6,
+            "audioEnd": 103.12
+          },
+          {
+            "word": "parents",
+            "ipa": "/ˈperənts/",
+            "mean": "父母（这里指父母家）",
+            "audioStart": 103.16,
+            "audioEnd": 103.68
+          },
+          {
+            "word": "New Year",
+            "ipa": "/ˌnuː ˈjɪr/",
+            "mean": "新年",
+            "audioStart": 103.64,
+            "audioEnd": 105.2
+          }
+        ],
+        "note": "parents' 后面省略了 house。at your 弱读成 /ətjə/，for 弱读成 /fə/。英式说 for New Year，美式更常说 for New Year's。"
+      },
+      {
+        "time": 104,
+        "end": 107,
+        "en": "Yes. You?",
+        "zh": "是的。你呢？",
+        "vocab": [
+          {
+            "word": "You",
+            "ipa": "/juː/",
+            "mean": "你呢（省略问句）",
+            "audioStart": 106.2,
+            "audioEnd": 106.85
+          }
+        ],
+        "note": "You? 是 Are you staying...? 的极简版，声调上扬。达西惜字如金，更显得冷淡。"
+      },
+      {
+        "time": 106,
+        "end": 112,
+        "en": "Oh, no, no, no. I was in London at a party last night, so I'm afraid I'm a bit hungover.",
+        "zh": "哦，不不不。我昨晚在伦敦参加派对，所以不好意思，现在有点宿醉。",
+        "vocab": [
+          {
+            "word": "party",
+            "ipa": "/ˈpɑːrti/",
+            "mean": "派对；聚会",
+            "audioStart": 108.44,
+            "audioEnd": 109.04
+          },
+          {
+            "word": "afraid",
+            "ipa": "/əˈfreɪd/",
+            "mean": "恐怕；不好意思地说",
+            "audioStart": 110.04,
+            "audioEnd": 110.56
+          },
+          {
+            "word": "hungover",
+            "ipa": "/ˌhʌŋˈoʊvər/",
+            "mean": "宿醉的",
+            "audioStart": 110.76,
+            "audioEnd": 111.76
+          }
+        ],
+        "note": "一连串 no 说明她很紧张。at a 连成 /ətə/；last night 里 last 的 t 省去，约为 /lɑːs ˈnaɪt/。a bit 是英式的轻描淡写。"
+      },
+      {
+        "time": 111,
+        "end": 115,
+        "en": "Wish I could be lying with my head in the toilet like all normal people.",
+        "zh": "真希望能像所有正常人那样，抱着马桶躺着。",
+        "vocab": [
+          {
+            "word": "Wish",
+            "ipa": "/wɪʃ/",
+            "mean": "但愿（省略主语 I）",
+            "audioStart": 111.62,
+            "audioEnd": 112.05
+          },
+          {
+            "word": "lying",
+            "ipa": "/ˈlaɪɪŋ/",
+            "mean": "躺着",
+            "audioStart": 112.12,
+            "audioEnd": 112.64
+          },
+          {
+            "word": "normal people",
+            "ipa": "/ˈnɔːrml ˈpiːpl/",
+            "mean": "正常人",
+            "audioStart": 113.96,
+            "audioEnd": 114.98
+          }
+        ],
+        "note": "Wish 前面省了 I；could 弱读成 /kəd/。她想用自嘲打破尴尬，说完自己先笑，对方却没接话。like all 说得很快，两个 l 连在一起。"
+      },
+      {
+        "time": 117,
+        "end": 121,
+        "en": "New Year's resolution: drink less.",
+        "zh": "新年决心：少喝酒。",
+        "vocab": [
+          {
+            "word": "resolution",
+            "ipa": "/ˌrezəˈluːʃn/",
+            "mean": "决心；新年计划",
+            "audioStart": 117.88,
+            "audioEnd": 118.72
+          },
+          {
+            "word": "drink less",
+            "ipa": "/ˌdrɪŋk ˈles/",
+            "mean": "少喝酒",
+            "audioStart": 118.52,
+            "audioEnd": 120.0
+          }
+        ],
+        "note": "省掉了 My 和 is，像在念清单。resolution 的 s 读 /z/，重音在 -LU-；drink 单独用时通常指喝酒。"
+      },
+      {
+        "time": 119,
+        "end": 122,
+        "en": "Oh, and quit smoking.",
+        "zh": "哦，还有戒烟。",
+        "vocab": [
+          {
+            "word": "quit",
+            "ipa": "/kwɪt/",
+            "mean": "戒掉；停止",
+            "audioStart": 120.28,
+            "audioEnd": 120.64
+          },
+          {
+            "word": "smoking",
+            "ipa": "/ˈsmoʊkɪŋ/",
+            "mean": "抽烟",
+            "audioStart": 120.44,
+            "audioEnd": 121.84
+          }
+        ],
+        "note": "Oh, and... 用来补充刚想起的事。quit 后面接动名词；t 不爆破，直接滑到 smoking。"
+      },
+      {
+        "time": 124,
+        "end": 128,
+        "en": "And keep New Year's resolutions.",
+        "zh": "还有，要坚持新年决心。",
+        "vocab": [
+          {
+            "word": "keep",
+            "ipa": "/kiːp/",
+            "mean": "遵守；坚持（决心、诺言）",
+            "audioStart": 125.24,
+            "audioEnd": 125.68
+          },
+          {
+            "word": "resolutions",
+            "ipa": "/ˌrezəˈluːʃnz/",
+            "mean": "决心（复数）",
+            "audioStart": 125.88,
+            "audioEnd": 127.28
+          }
+        ],
+        "note": "笑点：新年决心之一是“坚持新年决心”。keep a resolution 是固定搭配，反义是 break a resolution。"
+      },
+      {
+        "time": 129,
+        "end": 135,
+        "en": "And, uh, stop talking total nonsense to strangers.",
+        "zh": "还有，呃，别再对陌生人胡说八道。",
+        "vocab": [
+          {
+            "word": "total",
+            "ipa": "/ˈtoʊtl/",
+            "mean": "完全的；彻底的",
+            "audioStart": 132.68,
+            "audioEnd": 133.2
+          },
+          {
+            "word": "nonsense",
+            "ipa": "/ˈnɑːnsens/",
+            "mean": "胡话；废话",
+            "audioStart": 133.0,
+            "audioEnd": 133.76
+          },
+          {
+            "word": "strangers",
+            "ipa": "/ˈstreɪndʒərz/",
+            "mean": "陌生人",
+            "audioStart": 133.72,
+            "audioEnd": 134.88
+          }
+        ],
+        "note": "And 后面停了很久，她意识到自己话太多了。英音 total nonsense 约为 /ˌtəʊtl ˈnɒnsəns/；to 弱读成 /tə/。"
+      },
+      {
+        "time": 134,
+        "end": 138,
+        "en": "In fact, stop talking, full stop.",
+        "zh": "其实，干脆别说话了，句号。",
+        "vocab": [
+          {
+            "word": "In fact",
+            "ipa": "/ɪn ˈfækt/",
+            "mean": "其实；干脆说",
+            "audioStart": 134.68,
+            "audioEnd": 135.68
+          },
+          {
+            "word": "full stop",
+            "ipa": "/ˌfʊl ˈstɑːp/",
+            "mean": "（英式）句号；到此为止",
+            "audioStart": 136.28,
+            "audioEnd": 137.92
+          }
+        ],
+        "note": "In fact 把上一句推得更绝。full stop 放在句尾表示“没有余地”，美式说 period。stop 出现两次，正好成了文字游戏。"
+      },
+      {
+        "time": 137,
+        "end": 141,
+        "en": "Yes, well, perhaps it's time to eat.",
+        "zh": "嗯，那个，也许该吃饭了。",
+        "vocab": [
+          {
+            "word": "perhaps",
+            "ipa": "/pərˈhæps/",
+            "mean": "也许（比 maybe 正式）",
+            "audioStart": 138.28,
+            "audioEnd": 138.8
+          },
+          {
+            "word": "time to eat",
+            "ipa": "/ˈtaɪm tə ˈiːt/",
+            "mean": "该吃饭了",
+            "audioStart": 138.84,
+            "audioEnd": 140.8
+          }
+        ],
+        "note": "Yes, well 是英式的礼貌脱身信号，听到就知道对方不想聊了。time to eat 里 to 在元音前读 /tu/，和 eat 连起来。"
+      },
+      {
+        "time": 143,
+        "end": 147,
+        "en": "Apparently she lives just around the corner from you.",
+        "zh": "听说她就住在你附近。",
+        "vocab": [
+          {
+            "word": "Apparently",
+            "ipa": "/əˈpærəntli/",
+            "mean": "听说；看来",
+            "audioStart": 143.8,
+            "audioEnd": 144.64
+          },
+          {
+            "word": "around the corner",
+            "ipa": "/əˌraʊnd ðə ˈkɔːrnər/",
+            "mean": "就在附近",
+            "audioStart": 145.08,
+            "audioEnd": 146.08
+          }
+        ],
+        "note": "达西的妈妈在一旁撮合。Apparently 表示消息是听来的，重音在 -PAR-，结尾的 t 很轻。lives 是动词，读 /lɪvz/。"
+      },
+      {
+        "time": 146,
+        "end": 149,
+        "en": "Mother, I do not need a blind date.",
+        "zh": "妈，我不需要相亲。",
+        "vocab": [
+          {
+            "word": "Mother",
+            "ipa": "/ˈmʌðər/",
+            "mean": "母亲（称呼时很正式）",
+            "audioStart": 146.44,
+            "audioEnd": 147.04
+          },
+          {
+            "word": "blind date",
+            "ipa": "/ˌblaɪnd ˈdeɪt/",
+            "mean": "相亲",
+            "audioStart": 148.04,
+            "audioEnd": 148.96
+          }
+        ],
+        "note": "不缩成 don't，一字一顿说 do not，态度坚决。称呼用 Mother 而不用 Mum，显得疏远、不耐烦。blind 的 d 与 date 的 d 合成一个。"
+      },
+      {
+        "time": 148,
+        "end": 156,
+        "en": "Particularly not with some verbally incontinent spinster who smokes like a chimney, drinks like a fish and dresses like her mother.",
+        "zh": "尤其是跟一个管不住嘴、抽烟像烟囱、喝酒像灌水、穿得像她妈的老姑娘。",
+        "vocab": [
+          {
+            "word": "verbally incontinent",
+            "ipa": "/ˈvɜːrbəli ɪnˈkɑːntɪnənt/",
+            "mean": "管不住嘴的（incontinent 本指失禁）",
+            "audioStart": 149.96,
+            "audioEnd": 151.12
+          },
+          {
+            "word": "spinster",
+            "ipa": "/ˈspɪnstər/",
+            "mean": "老姑娘（贬义，过时）",
+            "audioStart": 150.92,
+            "audioEnd": 151.6
+          },
+          {
+            "word": "drinks like a fish",
+            "ipa": "/ˈdrɪŋks laɪk ə ˈfɪʃ/",
+            "mean": "酒量惊人；嗜酒",
+            "audioStart": 152.36,
+            "audioEnd": 153.28
+          }
+        ],
+        "note": "三个 like 排比，越说越刻薄，偏偏被布里吉特听见。some 在这里不是“一些”，而是轻蔑的“某个”。like a 都弱读成 /laɪkə/。"
+      },
+      {
+        "time": 157,
+        "end": 163,
+        "en": "Yummy. Turkey curry. My favorite.",
+        "zh": "真香。火鸡咖喱，我的最爱。",
+        "vocab": [
+          {
+            "word": "Yummy",
+            "ipa": "/ˈjʌmi/",
+            "mean": "好吃；真香",
+            "audioStart": 157.72,
+            "audioEnd": 159.12
+          },
+          {
+            "word": "Turkey curry",
+            "ipa": "/ˌtɜːrki ˈkɜːri/",
+            "mean": "火鸡咖喱",
+            "audioStart": 159.24,
+            "audioEnd": 161.12
+          },
+          {
+            "word": "favorite",
+            "ipa": "/ˈfeɪvərɪt/",
+            "mean": "最喜欢的东西",
+            "audioStart": 161.48,
+            "audioEnd": 162.88
+          }
+        ],
+        "note": "听到刻薄话后强装没事，每个词之间都有停顿，嘴上轻快，心里难堪。curry 英音读 /ˈkʌri/；favorite 常读成两个音节 /ˈfeɪvrɪt/。"
+      }
+    ]
+  },
+  {
     "id": "day-41",
     "day": "Day 41",
     "title": "Supposedly, With a D (参观学校：奥吉第一次见同学)",
