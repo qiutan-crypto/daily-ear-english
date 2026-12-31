@@ -1,5 +1,561 @@
 [
   {
+    "id": "day-43",
+    "day": "Day 43",
+    "title": "The Family Secret (新年第一天：爸爸说我们家男人能穿越时空)",
+    "show": "About Time《时空恋旅人》",
+    "level": "中级",
+    "levelClass": "badge-mid",
+    "duration": "1:03",
+    "clipStart": 241,
+    "clipEnd": 304,
+    "videoId": "YsCKWQYnzhU",
+    "keywords": [
+      {
+        "word": "simple fact",
+        "ipa": "/ˌsɪmpl ˈfækt/",
+        "meaning": "简单的事实（the simple fact is... 事情其实就是……）",
+        "example": "The simple fact is the men in this family have always had the ability to...",
+        "audioStart": 246.76,
+        "audioEnd": 247.52,
+        "audioKind": "word"
+      },
+      {
+        "word": "ability",
+        "ipa": "/əˈbɪləti/",
+        "meaning": "能力；本领（have the ability to do）",
+        "example": "The men in this family have always had the ability to...",
+        "audioStart": 250.44,
+        "audioEnd": 251.12,
+        "audioKind": "word"
+      },
+      {
+        "word": "spooky",
+        "ipa": "/ˈspuːki/",
+        "meaning": "诡异的；阴森吓人的（口语，带玩笑味）",
+        "example": "Get ready for spooky time.",
+        "audioStart": 257.48,
+        "audioEnd": 258.16,
+        "audioKind": "word"
+      },
+      {
+        "word": "accurately",
+        "ipa": "/ˈækjərətli/",
+        "meaning": "准确地（more accurately 更准确地说）",
+        "example": "Well, more accurately, travel back in time.",
+        "audioStart": 273.8,
+        "audioEnd": 274.4,
+        "audioKind": "word"
+      },
+      {
+        "word": "weird",
+        "ipa": "/wɪrd/",
+        "meaning": "奇怪的；古怪的",
+        "example": "This is such a weird joke.",
+        "audioStart": 278.6,
+        "audioEnd": 279.12,
+        "audioKind": "word"
+      },
+      {
+        "word": "dramatic",
+        "ipa": "/drəˈmætɪk/",
+        "meaning": "戏剧性的；夸张惊人的",
+        "example": "Although it's not as dramatic as it sounds.",
+        "audioStart": 293.64,
+        "audioEnd": 294.16,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 246,
+        "tag": "弱读/连读",
+        "title": "the simple fact is",
+        "desc": "the 弱读成 /ðə/，fact is 连成 /ˈfæktɪz/，t 直接带出 is。这是引出重点的固定开头，后面常常省掉 that。",
+        "tip": "听法提示：听到 the simple fact is，就知道真正要说的话马上来了；重音在 simple 和 fact。",
+        "audioStart": 246.21,
+        "audioEnd": 248.06
+      },
+      {
+        "time": 252,
+        "tag": "弱读/语块",
+        "title": "this is going to sound strange",
+        "desc": "this is 连成 /ðɪsɪz/；going to 里的 to 弱读成 /tə/，语速快时整块会缩成 gonna /ˈɡənə/。sound strange 两个词都重读。",
+        "tip": "听法提示：这是说怪事之前的“预防针”，抓住 sound strange 就够了。",
+        "audioStart": 252.69,
+        "audioEnd": 255.58
+      },
+      {
+        "time": 275,
+        "tag": "英音/否定",
+        "title": "We can't travel into the future",
+        "desc": "英音 can't 读长音 /kɑːnt/，美音读 /kænt/。t 夹在辅音之间几乎听不到，into the 弱读成 /ˈɪntə ðə/。",
+        "tip": "听法提示：英音里靠元音分辨：听到长长的 /ɑː/ 就是否定；肯定的 can 通常只有 /kən/。",
+        "audioStart": 275.01,
+        "audioEnd": 277.98
+      },
+      {
+        "time": 283,
+        "tag": "弱读/连读",
+        "title": "that you and granddad",
+        "desc": "that 弱读成 /ðət/，and 弱读成 /ən/，you and 之间会滑出一个轻轻的 /w/。granddad 中间两个 d 合成一个，读 /ˈɡrændæd/。",
+        "tip": "听法提示：that 和 and 都是一带而过，听清 you 和 granddad 这两个人就行。",
+        "audioStart": 283.81,
+        "audioEnd": 287.26
+      },
+      {
+        "time": 293,
+        "tag": "弱读/连读",
+        "title": "not as dramatic as it sounds",
+        "desc": "两个 as 都弱读成 /əz/；as it 连成 /əzɪt/，not as 连成 /ˈnɒtəz/。重音只落在 not、dramatic 和 sounds。",
+        "tip": "听法提示：not as... as it sounds 是“没有听上去那么……”，形容词可以随意替换，整块记住。",
+        "audioStart": 293.09,
+        "audioEnd": 295.1
+      },
+      {
+        "time": 300,
+        "tag": "英式俚语",
+        "title": "shag Helen of Troy",
+        "desc": "shag /ʃæɡ/ 是英式粗俗俚语，指“和……上床”，美国人较少这样用。of 弱读成 /əv/，Helen of 连成 /ˈhelənəv/。",
+        "tip": "听法提示：shag 能听懂就好，正式场合别用；Helen of Troy 是希腊神话里的绝世美女“特洛伊的海伦”。",
+        "audioStart": 300.85,
+        "audioEnd": 302.94
+      }
+    ],
+    "transcript": [
+      {
+        "time": 241,
+        "end": 247,
+        "en": "Tim, my dear son. Uh, the, uh...",
+        "zh": "蒂姆，我亲爱的儿子。呃，这个，呃……",
+        "vocab": [
+          {
+            "word": "dear",
+            "ipa": "/dɪr/",
+            "mean": "亲爱的",
+            "audioStart": 242.6,
+            "audioEnd": 243.12
+          }
+        ],
+        "note": "爸爸的开场很郑重，接着却卡壳了。连续的 uh 说明他不知道怎么开口；dear 英音读 /dɪə/，结尾没有 r。"
+      },
+      {
+        "time": 246,
+        "end": 253,
+        "en": "The simple fact is the men in this family have always had the ability to...",
+        "zh": "事情其实很简单，我们家的男人一直都有一种能力，可以……",
+        "vocab": [
+          {
+            "word": "simple fact",
+            "ipa": "/ˌsɪmpl ˈfækt/",
+            "mean": "简单的事实",
+            "audioStart": 246.76,
+            "audioEnd": 247.52
+          },
+          {
+            "word": "always",
+            "ipa": "/ˈɔːlweɪz/",
+            "mean": "一直；向来",
+            "audioStart": 249.72,
+            "audioEnd": 250.24
+          },
+          {
+            "word": "ability",
+            "ipa": "/əˈbɪləti/",
+            "mean": "能力",
+            "audioStart": 250.44,
+            "audioEnd": 251.12
+          }
+        ],
+        "note": "fact is 连读。have 弱读成 /əv/，had 是实义动词，要读清楚。句子停在 to 上没说完，悬念就在这里。"
+      },
+      {
+        "time": 252,
+        "end": 256,
+        "en": "This is going to sound strange.",
+        "zh": "这话听起来会很奇怪。",
+        "vocab": [
+          {
+            "word": "sound",
+            "ipa": "/saʊnd/",
+            "mean": "听起来",
+            "audioStart": 253.64,
+            "audioEnd": 254.16
+          },
+          {
+            "word": "strange",
+            "ipa": "/streɪndʒ/",
+            "mean": "奇怪的",
+            "audioStart": 253.96,
+            "audioEnd": 255.36
+          }
+        ],
+        "note": "他打断自己，先打预防针。going to 的 to 弱读；sound 后面直接接形容词。"
+      },
+      {
+        "time": 255,
+        "end": 257,
+        "en": "Be prepared for strangeness.",
+        "zh": "做好听怪事的准备。",
+        "vocab": [
+          {
+            "word": "prepared",
+            "ipa": "/prɪˈperd/",
+            "mean": "有准备的",
+            "audioStart": 255.4,
+            "audioEnd": 255.92
+          },
+          {
+            "word": "strangeness",
+            "ipa": "/ˈstreɪndʒnəs/",
+            "mean": "怪异；离奇",
+            "audioStart": 255.92,
+            "audioEnd": 256.9
+          }
+        ],
+        "note": "把上一句的 strange 变成名词 strangeness，有点故作正经的幽默。for 弱读成 /fə/；prepared 英音读 /prɪˈpeəd/。"
+      },
+      {
+        "time": 256,
+        "end": 260,
+        "en": "Get ready for spooky time.",
+        "zh": "准备迎接诡异时刻。",
+        "vocab": [
+          {
+            "word": "Get ready",
+            "ipa": "/ˌɡet ˈredi/",
+            "mean": "准备好",
+            "audioStart": 256.76,
+            "audioEnd": 257.36
+          },
+          {
+            "word": "spooky",
+            "ipa": "/ˈspuːki/",
+            "mean": "诡异的；阴森的",
+            "audioStart": 257.48,
+            "audioEnd": 258.16
+          }
+        ],
+        "note": "和上一句意思相同，但语气更像哄小孩。Get 的 t 不爆破，直接滑向 ready；spooky 的 oo 是长音 /uː/。"
+      },
+      {
+        "time": 258,
+        "end": 262,
+        "en": "Uh, but there's this family secret.",
+        "zh": "呃，不过我们家有这么一个秘密。",
+        "vocab": [
+          {
+            "word": "family secret",
+            "ipa": "/ˌfæməli ˈsiːkrət/",
+            "mean": "家族秘密",
+            "audioStart": 259.96,
+            "audioEnd": 261.84
+          }
+        ],
+        "note": "口语里的 this 不是“这个”，而是引出新话题的“有这么一个”。there's this 两个 s 音挨着，中间几乎不停；family 常读成两个音节 /ˈfæmli/。"
+      },
+      {
+        "time": 262,
+        "end": 267,
+        "en": "And the secret is that the men in the family can...",
+        "zh": "这个秘密就是，我们家的男人能够……",
+        "vocab": [
+          {
+            "word": "secret",
+            "ipa": "/ˈsiːkrət/",
+            "mean": "秘密",
+            "audioStart": 262.52,
+            "audioEnd": 262.96
+          },
+          {
+            "word": "men",
+            "ipa": "/men/",
+            "mean": "男人（复数）",
+            "audioStart": 264.28,
+            "audioEnd": 264.64
+          }
+        ],
+        "note": "that 后面稍有停顿，他在鼓起勇气。can 后面还有动词没说出来，所以声音悬着；men 是 /e/，不要听成 man /mæn/。"
+      },
+      {
+        "time": 269,
+        "end": 272,
+        "en": "Travel in time.",
+        "zh": "穿越时间。",
+        "vocab": [
+          {
+            "word": "Travel",
+            "ipa": "/ˈtrævl/",
+            "mean": "旅行；穿行",
+            "audioStart": 269.24,
+            "audioEnd": 269.76
+          }
+        ],
+        "note": "谜底终于揭晓，接在上一句的 can 后面。in time 单独用常指“及时”，这里 travel in time 是“在时间中旅行”。"
+      },
+      {
+        "time": 273,
+        "end": 276,
+        "en": "Well, more accurately, travel back in time.",
+        "zh": "嗯，更准确地说，是回到过去。",
+        "vocab": [
+          {
+            "word": "accurately",
+            "ipa": "/ˈækjərətli/",
+            "mean": "准确地",
+            "audioStart": 273.8,
+            "audioEnd": 274.4
+          },
+          {
+            "word": "back in time",
+            "ipa": "/ˌbæk ɪn ˈtaɪm/",
+            "mean": "回到过去",
+            "audioStart": 274.52,
+            "audioEnd": 275.44
+          }
+        ],
+        "note": "Well, more accurately 用来修正自己刚说的话。back in 连成 /ˈbækɪn/；accurately 重音在最前面，后面几个音节很轻。"
+      },
+      {
+        "time": 275,
+        "end": 278,
+        "en": "We can't travel into the future.",
+        "zh": "我们去不了未来。",
+        "vocab": [
+          {
+            "word": "future",
+            "ipa": "/ˈfjuːtʃər/",
+            "mean": "未来",
+            "audioStart": 276.36,
+            "audioEnd": 277.76
+          }
+        ],
+        "note": "英音 can't 读 /kɑːnt/，靠长元音听出否定。爸爸一本正经地讲规则，好像在读说明书。"
+      },
+      {
+        "time": 277,
+        "end": 280,
+        "en": "This is such a weird joke.",
+        "zh": "这笑话也太怪了吧。",
+        "vocab": [
+          {
+            "word": "such a",
+            "ipa": "/ˈsʌtʃ ə/",
+            "mean": "这么一个；太……了",
+            "audioStart": 278.04,
+            "audioEnd": 278.8
+          },
+          {
+            "word": "weird",
+            "ipa": "/wɪrd/",
+            "mean": "奇怪的",
+            "audioStart": 278.6,
+            "audioEnd": 279.12
+          },
+          {
+            "word": "joke",
+            "ipa": "/dʒoʊk/",
+            "mean": "玩笑",
+            "audioStart": 278.92,
+            "audioEnd": 279.6
+          }
+        ],
+        "note": "蒂姆完全不信。such a 连成 /ˈsʌtʃə/，后面接“形容词+名词”；weird 英音读 /wɪəd/。"
+      },
+      {
+        "time": 279,
+        "end": 283,
+        "en": "It's seriously not a joke.",
+        "zh": "这真的不是玩笑。",
+        "vocab": [
+          {
+            "word": "seriously",
+            "ipa": "/ˈsɪriəsli/",
+            "mean": "说真的；认真地",
+            "audioStart": 279.64,
+            "audioEnd": 280.8
+          }
+        ],
+        "note": "seriously 起强调作用，重音在 SE-；not a 连成 /ˈnɒtə/。not 前后放慢，显得很认真。"
+      },
+      {
+        "time": 283,
+        "end": 291,
+        "en": "So, you're saying that you and granddad and his brothers could all travel back in time?",
+        "zh": "所以你是说，你、爷爷，还有他的兄弟们，全都能回到过去？",
+        "vocab": [
+          {
+            "word": "saying",
+            "ipa": "/ˈseɪɪŋ/",
+            "mean": "说；意思是",
+            "audioStart": 283.8,
+            "audioEnd": 284.24
+          },
+          {
+            "word": "granddad",
+            "ipa": "/ˈɡrændæd/",
+            "mean": "爷爷；外公",
+            "audioStart": 286.28,
+            "audioEnd": 287.04
+          },
+          {
+            "word": "brothers",
+            "ipa": "/ˈbrʌðərz/",
+            "mean": "兄弟",
+            "audioStart": 287.4,
+            "audioEnd": 288.48
+          }
+        ],
+        "note": "So, you're saying that... 用来复述并确认对方的话，带着怀疑。两个 and 都弱读成 /ən/，could 弱读成 /kəd/，all 要重读。"
+      },
+      {
+        "time": 290,
+        "end": 292,
+        "en": "Absolutely.",
+        "zh": "千真万确。",
+        "vocab": [
+          {
+            "word": "Absolutely",
+            "ipa": "/ˌæbsəˈluːtli/",
+            "mean": "当然；绝对是",
+            "audioStart": 290.2,
+            "audioEnd": 291.04
+          }
+        ],
+        "note": "一个词就是完整的回答，比 yes 更肯定。重音在 -LU-，后面的 t 很轻。"
+      },
+      {
+        "time": 290,
+        "end": 293,
+        "en": "And you still do?",
+        "zh": "你现在还能？",
+        "vocab": [
+          {
+            "word": "still",
+            "ipa": "/stɪl/",
+            "mean": "仍然；还",
+            "audioStart": 291.24,
+            "audioEnd": 291.68
+          }
+        ],
+        "note": "do 代替前面的 travel back in time，避免重复。没有倒装，用陈述语序发问，表示惊讶和确认。"
+      },
+      {
+        "time": 291,
+        "end": 295,
+        "en": "Absolutely. Although it's not as dramatic as it sounds.",
+        "zh": "当然。不过没有听上去那么惊人。",
+        "vocab": [
+          {
+            "word": "Although",
+            "ipa": "/ɔːlˈðoʊ/",
+            "mean": "不过；虽然",
+            "audioStart": 292.76,
+            "audioEnd": 293.28
+          },
+          {
+            "word": "dramatic",
+            "ipa": "/drəˈmætɪk/",
+            "mean": "戏剧性的；惊人的",
+            "audioStart": 293.64,
+            "audioEnd": 294.16
+          },
+          {
+            "word": "sounds",
+            "ipa": "/saʊndz/",
+            "mean": "听起来",
+            "audioStart": 294.36,
+            "audioEnd": 294.88
+          }
+        ],
+        "note": "Although 放在后半句开头，相当于“不过”。两个 as 都弱读成 /əz/，as it 连读。"
+      },
+      {
+        "time": 294,
+        "end": 297,
+        "en": "It's only in my own life.",
+        "zh": "只限于我自己的人生。",
+        "vocab": [
+          {
+            "word": "own",
+            "ipa": "/oʊn/",
+            "mean": "自己的",
+            "audioStart": 295.56,
+            "audioEnd": 295.92
+          },
+          {
+            "word": "life",
+            "ipa": "/laɪf/",
+            "mean": "人生；生命",
+            "audioStart": 295.72,
+            "audioEnd": 296.16
+          }
+        ],
+        "note": "only in 连成 /ˈəʊnliɪn/，my own 之间滑出一个轻轻的 /j/。own 重读，强调只能在“自己”的人生里穿越。"
+      },
+      {
+        "time": 295,
+        "end": 300,
+        "en": "I can only go to places where I actually was and can remember.",
+        "zh": "我只能去我真正到过，而且记得住的地方。",
+        "vocab": [
+          {
+            "word": "places",
+            "ipa": "/ˈpleɪsɪz/",
+            "mean": "地方",
+            "audioStart": 296.76,
+            "audioEnd": 297.2
+          },
+          {
+            "word": "actually",
+            "ipa": "/ˈæktʃuəli/",
+            "mean": "真正地；确实",
+            "audioStart": 297.56,
+            "audioEnd": 298.16
+          },
+          {
+            "word": "remember",
+            "ipa": "/rɪˈmembər/",
+            "mean": "记得",
+            "audioStart": 298.68,
+            "audioEnd": 299.2
+          }
+        ],
+        "note": "两个 can 都弱读成 /kən/，go to 的 to 弱读成 /tə/。was 放在句中表示“去过、待过”，要读得清楚一些。"
+      },
+      {
+        "time": 298,
+        "end": 304,
+        "en": "I can't kill Hitler or shag Helen of Troy, unfortunately.",
+        "zh": "我没法干掉希特勒，也没法跟特洛伊的海伦上床，真可惜。",
+        "vocab": [
+          {
+            "word": "kill",
+            "ipa": "/kɪl/",
+            "mean": "杀死",
+            "audioStart": 299.48,
+            "audioEnd": 300.0
+          },
+          {
+            "word": "shag",
+            "ipa": "/ʃæɡ/",
+            "mean": "（英式粗俗俚语）和……上床",
+            "audioStart": 301.08,
+            "audioEnd": 301.76
+          },
+          {
+            "word": "unfortunately",
+            "ipa": "/ʌnˈfɔːrtʃənətli/",
+            "mean": "可惜；不幸地",
+            "audioStart": 302.52,
+            "audioEnd": 303.36
+          }
+        ],
+        "note": "典型的英式冷幽默：一件大事配一件荒唐事，最后淡淡补一句 unfortunately。can't 仍读 /kɑːnt/；unfortunately 英音没有 r，读 /ʌnˈfɔːtʃənətli/。"
+      }
+    ]
+  },
+  {
     "id": "day-42",
     "day": "Day 42",
     "title": "New Year's Resolution: Drink Less (新年派对尬聊：布里吉特初遇达西)",
