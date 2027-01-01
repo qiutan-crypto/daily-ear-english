@@ -1,5 +1,567 @@
 [
   {
+    "id": "day-44",
+    "day": "Day 44",
+    "title": "I Don't Get It (玩具公司开会：大楼变机器人，哪里好玩？)",
+    "show": "Big《飞越未来》",
+    "level": "初中级",
+    "levelClass": "badge-easy",
+    "duration": "1:06",
+    "clipStart": 31,
+    "clipEnd": 97,
+    "videoId": "3ERuhks3GNk",
+    "keywords": [
+      {
+        "word": "get it",
+        "ipa": "/ˈɡet ɪt/",
+        "meaning": "明白；搞懂（口语里 get = understand）",
+        "example": "I don't get it.",
+        "audioStart": 31.48,
+        "audioEnd": 33.08,
+        "audioKind": "word"
+      },
+      {
+        "word": "turns from",
+        "ipa": "/ˈtɜːrnz frəm/",
+        "meaning": "从……变成（turn from A into B）",
+        "example": "It turns from a building into a robot, right?",
+        "audioStart": 38.84,
+        "audioEnd": 40.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "precisely",
+        "ipa": "/prɪˈsaɪsli/",
+        "meaning": "正是如此；一点没错（比 exactly 更正式）",
+        "example": "Precisely.",
+        "audioStart": 42.32,
+        "audioEnd": 43.72,
+        "audioKind": "word"
+      },
+      {
+        "word": "industry breakdown",
+        "ipa": "/ˈɪndəstri ˈbreɪkdaʊn/",
+        "meaning": "行业细分数据（breakdown 这里是“分类明细”，不是“故障”）",
+        "example": "Well, if you had read your industry breakdown...",
+        "audioStart": 51.92,
+        "audioEnd": 53.32,
+        "audioKind": "word"
+      },
+      {
+        "word": "success",
+        "ipa": "/səkˈses/",
+        "meaning": "成功；成绩",
+        "example": "You would see that our success in the action figure area has climbed from 27% to 45%.",
+        "audioStart": 54.36,
+        "audioEnd": 55.08,
+        "audioKind": "word"
+      },
+      {
+        "word": "skyscraper",
+        "ipa": "/ˈskaɪskreɪpər/",
+        "meaning": "摩天大楼（sky 天空 + scrape 刮擦）",
+        "example": "This is a skyscraper.",
+        "audioStart": 87.44,
+        "audioEnd": 88.72,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 31,
+        "tag": "连读/吞音",
+        "title": "I don't get it",
+        "desc": "get it 连成 /ˈɡeɾɪt/，中间的 t 变成像轻快 d 的闪音；don't 的 t 几乎听不到，整句像 /aɪ doʊn ˈɡeɾɪt/。",
+        "tip": "听法提示：听到 “geddit” 就是 get it。这句在片段里反复出现，是最实用的“我没听懂”。",
+        "audioStart": 31,
+        "audioEnd": 33.3
+      },
+      {
+        "time": 38,
+        "tag": "弱读/句型",
+        "title": "turns from a building into a robot",
+        "desc": "from 弱读成 /frəm/，和 a 连成 /frəmə/；into a 连成 /ˈɪntuə/，两个 a 都只是轻轻的 /ə/。",
+        "tip": "听法提示：只抓三个重音：turns、building、robot，from... into... 告诉你从什么变成什么。",
+        "audioStart": 38.61,
+        "audioEnd": 41.66
+      },
+      {
+        "time": 46,
+        "tag": "连读/闪音",
+        "title": "what's fun about that",
+        "desc": "what's 的 ts 紧接 fun；fun about 连成 /ˈfʌnəˌbaʊt/，about 的 t 停住不爆破，直接进入 that。",
+        "tip": "听法提示：重音在 fun 和 that。整句不是问定义，而是真心不解：“这有什么好玩的？”",
+        "audioStart": 46.41,
+        "audioEnd": 49.02
+      },
+      {
+        "time": 50,
+        "tag": "虚拟语气",
+        "title": "if you had read your industry breakdown",
+        "desc": "had 常弱读成 /əd/，read 是过去分词，读 /red/ 而不是 /riːd/。if you had done... 表示“你当初要是……”，事实是没做。",
+        "tip": "听法提示：听到 had + /red/，就知道他在暗讽：你根本没看资料。",
+        "audioStart": 50.57,
+        "audioEnd": 53.54
+      },
+      {
+        "time": 76,
+        "tag": "吞音/同化",
+        "title": "What don't you get",
+        "desc": "don't you 的 t 和 y 容易融合成 /ˈdoʊntʃu/，慢一点时也可以分开读。get 句尾的 t 常常只做口型、不送气。",
+        "tip": "听法提示：把 don't you 当成一块听；句尾的 get 很短，别等那个清楚的 t。",
+        "audioStart": 76.37,
+        "audioEnd": 78.26
+      },
+      {
+        "time": 88,
+        "tag": "弱读/委婉建议",
+        "title": "couldn't it be like a robot",
+        "desc": "couldn't it 连成 /ˈkʊdnɪt/，t 很轻；like 在这里是口头填充词，没有“像”或“喜欢”的实义。",
+        "tip": "听法提示：Couldn't it be...? 表面是否定疑问，实际是在提建议：“难道不能是……吗？”",
+        "audioStart": 88.73,
+        "audioEnd": 91.06
+      }
+    ],
+    "transcript": [
+      {
+        "time": 31,
+        "end": 34,
+        "en": "I don't get it.",
+        "zh": "我不明白。",
+        "vocab": [
+          {
+            "word": "get it",
+            "ipa": "/ˈɡet ɪt/",
+            "mean": "明白；搞懂",
+            "audioStart": 31.48,
+            "audioEnd": 33.08
+          }
+        ],
+        "note": "get it 连读，t 变成轻快的闪音。全场都在点头，只有乔希老实说没懂；语气天真，不是挑衅。"
+      },
+      {
+        "time": 35,
+        "end": 39,
+        "en": "What exactly don't you get?",
+        "zh": "你到底哪里不明白？",
+        "vocab": [
+          {
+            "word": "exactly",
+            "ipa": "/ɪɡˈzæktli/",
+            "mean": "究竟；确切地",
+            "audioStart": 35.36,
+            "audioEnd": 36.76
+          }
+        ],
+        "note": "exactly 中间的 t 常被吞掉，读成 /ɪɡˈzækli/。加上 exactly 显得有点不耐烦；说话人在 exactly 后面停了一下。"
+      },
+      {
+        "time": 38,
+        "end": 43,
+        "en": "It, it turns from a building into a robot, right?",
+        "zh": "它，它是从一栋大楼变成机器人，对吧？",
+        "vocab": [
+          {
+            "word": "turns from",
+            "ipa": "/ˈtɜːrnz frəm/",
+            "mean": "从……变成",
+            "audioStart": 38.84,
+            "audioEnd": 40.24
+          },
+          {
+            "word": "building",
+            "ipa": "/ˈbɪldɪŋ/",
+            "mean": "大楼；建筑物",
+            "audioStart": 40.16,
+            "audioEnd": 40.76
+          },
+          {
+            "word": "robot",
+            "ipa": "/ˈroʊbɑːt/",
+            "mean": "机器人",
+            "audioStart": 40.92,
+            "audioEnd": 41.44
+          }
+        ],
+        "note": "开头的 it 重复了一次，是边想边说。from a 和 into a 都要连读；句尾 right? 上扬，用来确认。"
+      },
+      {
+        "time": 42,
+        "end": 44,
+        "en": "Precisely.",
+        "zh": "正是。",
+        "vocab": [
+          {
+            "word": "Precisely",
+            "ipa": "/prɪˈsaɪsli/",
+            "mean": "正是；一点没错",
+            "audioStart": 42.32,
+            "audioEnd": 43.72
+          }
+        ],
+        "note": "一个词就是完整回答。重音在 -CISE-，读 /saɪs/；语调下降，显得自信又有点傲慢。"
+      },
+      {
+        "time": 46,
+        "end": 49,
+        "en": "Well, what's fun about that?",
+        "zh": "嗯，那有什么好玩的？",
+        "vocab": [
+          {
+            "word": "fun",
+            "ipa": "/fʌn/",
+            "mean": "好玩的；有趣的",
+            "audioStart": 46.92,
+            "audioEnd": 47.32
+          }
+        ],
+        "note": "Well 让问题听起来缓和一些。fun about 连读，about 的 t 不爆破。小孩子的直觉问题，问倒了整间会议室。"
+      },
+      {
+        "time": 50,
+        "end": 54,
+        "en": "Well, if you had read your industry breakdown,",
+        "zh": "这个嘛，你要是看过你那份行业数据明细，",
+        "vocab": [
+          {
+            "word": "read",
+            "ipa": "/red/",
+            "mean": "读过（过去分词，读音同 red）",
+            "audioStart": 51.36,
+            "audioEnd": 51.88
+          },
+          {
+            "word": "industry breakdown",
+            "ipa": "/ˈɪndəstri ˈbreɪkdaʊn/",
+            "mean": "行业细分数据",
+            "audioStart": 51.92,
+            "audioEnd": 53.32
+          }
+        ],
+        "note": "had read 的 read 读 /red/。这句用虚拟语气，言外之意是“你显然没看”，礼貌里带刺。句尾语调不落，话还没完。"
+      },
+      {
+        "time": 53,
+        "end": 57,
+        "en": "you would see that our success in the action figure area",
+        "zh": "就会看到，我们在可动人偶这一块的成绩，",
+        "vocab": [
+          {
+            "word": "success",
+            "ipa": "/səkˈses/",
+            "mean": "成功；成绩",
+            "audioStart": 54.36,
+            "audioEnd": 55.08
+          },
+          {
+            "word": "action figure",
+            "ipa": "/ˈækʃn ˌfɪɡjər/",
+            "mean": "可动人偶玩具",
+            "audioStart": 55.16,
+            "audioEnd": 56.24
+          },
+          {
+            "word": "area",
+            "ipa": "/ˈeriə/",
+            "mean": "领域；方面",
+            "audioStart": 56.04,
+            "audioEnd": 56.52
+          }
+        ],
+        "note": "would 弱读成 /wəd/，that 弱读成 /ðət/。success 重音在后面；action figure 重音在 action。"
+      },
+      {
+        "time": 56,
+        "end": 62,
+        "en": "has climbed from 27% to 45% in the last two years.",
+        "zh": "在过去两年里从 27% 升到了 45%。",
+        "vocab": [
+          {
+            "word": "climbed",
+            "ipa": "/klaɪmd/",
+            "mean": "攀升；上涨（b 不发音）",
+            "audioStart": 56.6,
+            "audioEnd": 57.16
+          },
+          {
+            "word": "last",
+            "ipa": "/læst/",
+            "mean": "过去的；最近的",
+            "audioStart": 59.96,
+            "audioEnd": 60.36
+          }
+        ],
+        "note": "climbed 的 b 不发音。数字要重读，percent 重音在 -CENT；last two 的两个 t 合成一个。用一串数字来回答“好不好玩”，正是笑点。"
+      },
+      {
+        "time": 61,
+        "end": 64,
+        "en": "There, that might help.",
+        "zh": "给，这个也许有帮助。",
+        "vocab": [
+          {
+            "word": "might",
+            "ipa": "/maɪt/",
+            "mean": "也许；可能",
+            "audioStart": 61.8,
+            "audioEnd": 62.28
+          },
+          {
+            "word": "help",
+            "ipa": "/help/",
+            "mean": "有帮助",
+            "audioStart": 62.08,
+            "audioEnd": 63.48
+          }
+        ],
+        "note": "There 是递东西时说的“给”，不是“那里”。might 的 t 不爆破，直接接 help；表面客气，其实有点居高临下。"
+      },
+      {
+        "time": 64,
+        "end": 67,
+        "en": "Oh.",
+        "zh": "哦。",
+        "vocab": [
+          {
+            "word": "Oh",
+            "ipa": "/oʊ/",
+            "mean": "哦（表示知道了）",
+            "audioStart": 64.88,
+            "audioEnd": 66.28
+          }
+        ],
+        "note": "乔希接过资料，乖乖应了一声。/oʊ/ 是双元音，嘴唇由大到小收圆。"
+      },
+      {
+        "time": 70,
+        "end": 73,
+        "en": "Yes?",
+        "zh": "请说？",
+        "vocab": [
+          {
+            "word": "Yes",
+            "ipa": "/jes/",
+            "mean": "请说；什么事",
+            "audioStart": 70.88,
+            "audioEnd": 72.24
+          }
+        ],
+        "note": "这里的 Yes 不是“是的”，而是看到有人又举手，请对方发言。"
+      },
+      {
+        "time": 72,
+        "end": 75,
+        "en": "I, I, I still don't get it.",
+        "zh": "我，我，我还是不明白。",
+        "vocab": [
+          {
+            "word": "still",
+            "ipa": "/stɪl/",
+            "mean": "仍然；还是",
+            "audioStart": 72.36,
+            "audioEnd": 72.84
+          },
+          {
+            "word": "get it",
+            "ipa": "/ˈɡet ɪt/",
+            "mean": "明白；搞懂",
+            "audioStart": 72.84,
+            "audioEnd": 74.44
+          }
+        ],
+        "note": "I 连着重复，显得不好意思，但还是坚持。重点词是 still：看完数据也没用；get it 照样连读。"
+      },
+      {
+        "time": 74,
+        "end": 77,
+        "en": "What?",
+        "zh": "什么？",
+        "vocab": [
+          {
+            "word": "What",
+            "ipa": "/wʌt/",
+            "mean": "什么",
+            "audioStart": 75.0,
+            "audioEnd": 76.4
+          }
+        ],
+        "note": "短促的一声，t 几乎不爆破。对方已经沉不住气了。"
+      },
+      {
+        "time": 76,
+        "end": 79,
+        "en": "What don't you get, Josh?",
+        "zh": "你哪里不明白，乔希？",
+        "vocab": [
+          {
+            "word": "get",
+            "ipa": "/ɡet/",
+            "mean": "明白；理解",
+            "audioStart": 77.56,
+            "audioEnd": 78.04
+          }
+        ],
+        "note": "和前面的 What exactly don't you get? 对比着听：这次语气温和，是老板真心想听他的看法。句尾加上名字，显得亲切。"
+      },
+      {
+        "time": 78,
+        "end": 83,
+        "en": "Well, there's a million robots that turn into something,",
+        "zh": "嗯，能变成别的东西的机器人多得是，",
+        "vocab": [
+          {
+            "word": "million",
+            "ipa": "/ˈmɪljən/",
+            "mean": "百万（口语：多得数不清）",
+            "audioStart": 80.28,
+            "audioEnd": 80.84
+          },
+          {
+            "word": "turn into",
+            "ipa": "/ˌtɜːrn ˈɪntu/",
+            "mean": "变成",
+            "audioStart": 81.24,
+            "audioEnd": 82.0
+          }
+        ],
+        "note": "a million 是夸张，不是真的一百万。后面是复数，规范说法是 there are，但口语里常说 there's。there's a 连成 /ðerzə/。"
+      },
+      {
+        "time": 82,
+        "end": 85,
+        "en": "and this is a building that turns into a robot.",
+        "zh": "而这是一栋能变成机器人的大楼。",
+        "vocab": [
+          {
+            "word": "building",
+            "ipa": "/ˈbɪldɪŋ/",
+            "mean": "大楼；建筑物",
+            "audioStart": 83.16,
+            "audioEnd": 83.8
+          },
+          {
+            "word": "turns into",
+            "ipa": "/ˌtɜːrnz ˈɪntu/",
+            "mean": "变成",
+            "audioStart": 83.76,
+            "audioEnd": 84.4
+          }
+        ],
+        "note": "this is a 连成 /ðɪsɪzə/，that 弱读成 /ðət/。building 重读，和上一句的 robots 形成对比。"
+      },
+      {
+        "time": 84,
+        "end": 87,
+        "en": "What's fun about playing with a building?",
+        "zh": "玩一栋大楼有什么意思？",
+        "vocab": [
+          {
+            "word": "playing with",
+            "ipa": "/ˈpleɪɪŋ wɪð/",
+            "mean": "玩（某个东西）",
+            "audioStart": 85.12,
+            "audioEnd": 85.64
+          }
+        ],
+        "note": "语速比前面快，about playing with a 都很轻。about 后面接动词要用 -ing；with a 连成 /wɪðə/。"
+      },
+      {
+        "time": 85,
+        "end": 88,
+        "en": "That's not any fun.",
+        "zh": "一点也不好玩。",
+        "vocab": [
+          {
+            "word": "fun",
+            "ipa": "/fʌn/",
+            "mean": "乐趣；好玩",
+            "audioStart": 86.52,
+            "audioEnd": 87.2
+          }
+        ],
+        "note": "not a 换成 not any，语气更强：一点都不。not any 连读，t 变成闪音 /ˈnɑːɾeni/。"
+      },
+      {
+        "time": 86,
+        "end": 89,
+        "en": "This is a skyscraper.",
+        "zh": "这可是摩天大楼。",
+        "vocab": [
+          {
+            "word": "skyscraper",
+            "ipa": "/ˈskaɪskreɪpər/",
+            "mean": "摩天大楼",
+            "audioStart": 87.44,
+            "audioEnd": 88.72
+          }
+        ],
+        "note": "设计者急着辩解，好像换个高级的词就好玩了。重音在 SKY；sk 里的 k 不送气，听起来接近 g。"
+      },
+      {
+        "time": 88,
+        "end": 95,
+        "en": "Well, couldn't it be like a, a, a robot that turns into, into something",
+        "zh": "嗯，难道不能是一个，一个，一个机器人，能变成，变成什么东西，",
+        "vocab": [
+          {
+            "word": "couldn't",
+            "ipa": "/ˈkʊdnt/",
+            "mean": "难道不能（用来提建议）",
+            "audioStart": 88.96,
+            "audioEnd": 89.48
+          },
+          {
+            "word": "something",
+            "ipa": "/ˈsʌmθɪŋ/",
+            "mean": "某样东西",
+            "audioStart": 93.6,
+            "audioEnd": 94.12
+          }
+        ],
+        "note": "couldn't it be...? 是委婉的建议。a 和 into 的重复说明他边想边说，听的时候直接跳过重复的词就好。"
+      },
+      {
+        "time": 93,
+        "end": 97,
+        "en": "like a, like a bug or something?",
+        "zh": "比如，比如虫子什么的？",
+        "vocab": [
+          {
+            "word": "bug",
+            "ipa": "/bʌɡ/",
+            "mean": "虫子",
+            "audioStart": 94.64,
+            "audioEnd": 95.16
+          },
+          {
+            "word": "or something",
+            "ipa": "/ər ˈsʌmθɪŋ/",
+            "mean": "……之类的",
+            "audioStart": 94.96,
+            "audioEnd": 96.08
+          }
+        ],
+        "note": "这里的 like 是“比如”。or 弱读成 /ər/；or something 放在句尾表示“之类的”，让想法听起来不那么绝对。"
+      },
+      {
+        "time": 95,
+        "end": 97,
+        "en": "A bug?",
+        "zh": "虫子？",
+        "vocab": [
+          {
+            "word": "bug",
+            "ipa": "/bʌɡ/",
+            "mean": "虫子",
+            "audioStart": 96.09,
+            "audioEnd": 96.75
+          }
+        ],
+        "note": "重复对方的关键词并用升调，表示意外和好奇。就是这个点子，让整个会议室活了起来。"
+      }
+    ]
+  },
+  {
     "id": "day-43",
     "day": "Day 43",
     "title": "The Family Secret (新年第一天：爸爸说我们家男人能穿越时空)",
