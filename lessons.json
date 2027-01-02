@@ -1,5 +1,623 @@
 [
   {
+    "id": "day-45",
+    "day": "Day 45",
+    "title": "What Is a Weekend? (贵族晚宴：什么叫“周末”？)",
+    "show": "Downton Abbey《唐顿庄园》",
+    "level": "中高级",
+    "levelClass": "badge-hard",
+    "duration": "1:08",
+    "clipStart": 39,
+    "clipEnd": 107,
+    "videoId": "4KBAXMpklDU",
+    "keywords": [
+      {
+        "word": "endowment",
+        "ipa": "/ɪnˈdaʊmənt/",
+        "meaning": "捐赠基金；（给机构长期运作用的）一笔捐款",
+        "example": "My father gave the building and an endowment to run it.",
+        "audioStart": 45.48,
+        "audioEnd": 46.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "splendid",
+        "ipa": "/ˈsplendɪd/",
+        "meaning": "太好了；极好的（英式、偏老派的赞美）",
+        "example": "But how splendid.",
+        "audioStart": 50.28,
+        "audioEnd": 51.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "get used to",
+        "ipa": "/ɡet ˈjuːst tə/",
+        "meaning": "（逐渐）习惯（to 后接名词或 -ing）",
+        "example": "You'll soon get used to the way things are done here.",
+        "audioStart": 67.48,
+        "audioEnd": 68.24,
+        "audioKind": "word"
+      },
+      {
+        "word": "accustomed to",
+        "ipa": "/əˈkʌstəmd tə/",
+        "meaning": "习惯于（比 used to 正式）",
+        "example": "If you mean that I'm accustomed to a very different life from this, then that is true.",
+        "audioStart": 70.44,
+        "audioEnd": 71.28,
+        "audioKind": "word"
+      },
+      {
+        "word": "conveyancing",
+        "ipa": "/kənˈveɪənsɪŋ/",
+        "meaning": "（英国法律）产权转让手续",
+        "example": "Although I'm afraid most of it will be wills and conveyancing.",
+        "audioStart": 90.68,
+        "audioEnd": 92.08,
+        "audioKind": "word"
+      },
+      {
+        "word": "bore",
+        "ipa": "/bɔː/",
+        "meaning": "使厌烦；让人觉得无聊（动词）",
+        "example": "We mustn't bore the ladies.",
+        "audioStart": 102.68,
+        "audioEnd": 103.12,
+        "audioKind": "word"
+      }
+    ],
+    "difficulties": [
+      {
+        "time": 41,
+        "tag": "反讽",
+        "title": "let's talk about money",
+        "desc": "talk about 连成 /ˈtɔːkəˌbaʊt/，talk 的 l 不发音，about 句中弱读，t 很轻。字面是“咱们谈谈钱吧”，实际是反话：在贵族餐桌上谈钱很失礼。",
+        "tip": "听法提示：别只听字面。前面那句 Oh, good 语调平淡、毫无喜悦，就是反讽的信号。",
+        "audioStart": 41.09,
+        "audioEnd": 43.82
+      },
+      {
+        "time": 54,
+        "tag": "吞音",
+        "title": "don't speak that man's name",
+        "desc": "don't 的 t 夹在辅音中间，常被吞掉，像 /dəʊn ˈspiːk/；that man's 里 that 的 t 也不爆破，直接闭唇进入 m，像 /ðæp mænz/。",
+        "tip": "听法提示：抓住 speak、man's、name 三个重音。她连名字都不肯说，只用 that man 来指劳合·乔治。",
+        "audioStart": 54.61,
+        "audioEnd": 57.34
+      },
+      {
+        "time": 67,
+        "tag": "弱读/吞音",
+        "title": "get used to the way things are done here",
+        "desc": "used to 读 /ˈjuːstə/，d 和 t 合成一个音；things are 连成 /ˈθɪŋzə/，are 只剩一个轻轻的 /ə/。",
+        "tip": "听法提示：这里 get used to 是“逐渐习惯”，别和 used to do（过去常常）混淆：前面有 get，后面接名词。",
+        "audioStart": 67.25,
+        "audioEnd": 70.14
+      },
+      {
+        "time": 83,
+        "tag": "弱读/连读",
+        "title": "You might have heard of it",
+        "desc": "have 弱读成 /əv/，might have 连成 /ˈmaɪtəv/；heard of it 一口气连成 /ˈhɜːdəvɪt/。",
+        "tip": "听法提示：听到 “might-uv” 就是 might have。重音只落在 heard 上，其余都很轻。",
+        "audioStart": 83.17,
+        "audioEnd": 84.54
+      },
+      {
+        "time": 91,
+        "tag": "强调/弱读",
+        "title": "You do know I mean to involve you",
+        "desc": "do 是强调助动词，要重读：“你可是知道的吧”。mean to 表示“打算”，to 弱读成 /tə/，involve you 连成 /ɪnˈvɒlvju/。",
+        "tip": "听法提示：陈述句里突然多出一个 do，就是在强调；mean to do 是“打算做”，不是“意思是”。",
+        "audioStart": 91.81,
+        "audioEnd": 94.3
+      },
+      {
+        "time": 102,
+        "tag": "吞音",
+        "title": "We mustn't bore the ladies",
+        "desc": "mustn't 中间的 t 不发音，读 /ˈmʌsnt/，句尾的 t 在 bore 前也几乎听不到，像 /ˈmʌsn bɔː/。bore 是英音，结尾没有卷舌的 r。",
+        "tip": "听法提示：听到 “mussn” 就是 mustn't，意思是“绝不可以”，美式口语里更常说 can't 或 shouldn't。",
+        "audioStart": 101.97,
+        "audioEnd": 104.62
+      }
+    ],
+    "transcript": [
+      {
+        "time": 39,
+        "end": 41,
+        "en": "Who pays for it?",
+        "zh": "经费由谁出？",
+        "vocab": [
+          {
+            "word": "pays for",
+            "ipa": "/ˈpeɪz fə/",
+            "mean": "为……付钱",
+            "audioStart": 39.4,
+            "audioEnd": 40.24
+          }
+        ],
+        "note": "for it 连成 /fərɪt/，英音里 for 的 r 遇到元音才发出来。问得很直接，在这张餐桌上却有点失礼。"
+      },
+      {
+        "time": 40,
+        "end": 44,
+        "en": "Oh, good. Let's talk about money.",
+        "zh": "哦，好极了，咱们来谈钱吧。",
+        "vocab": [
+          {
+            "word": "talk about",
+            "ipa": "/ˈtɔːk əˌbaʊt/",
+            "mean": "谈论",
+            "audioStart": 41.64,
+            "audioEnd": 42.4
+          },
+          {
+            "word": "money",
+            "ipa": "/ˈmʌni/",
+            "mean": "钱",
+            "audioStart": 42.2,
+            "audioEnd": 43.6
+          }
+        ],
+        "note": "典型的英式反讽：嘴上说 good，心里完全不赞成。talk about 连读，语调平平的才更刺人。"
+      },
+      {
+        "time": 43,
+        "end": 47,
+        "en": "My father gave the building and an endowment to run it.",
+        "zh": "我父亲捐了那栋楼，还有一笔维持运作的基金。",
+        "vocab": [
+          {
+            "word": "endowment",
+            "ipa": "/ɪnˈdaʊmənt/",
+            "mean": "捐赠基金",
+            "audioStart": 45.48,
+            "audioEnd": 46.24
+          },
+          {
+            "word": "run",
+            "ipa": "/rʌn/",
+            "mean": "经营；维持运作",
+            "audioStart": 46.12,
+            "audioEnd": 46.56
+          }
+        ],
+        "note": "and an endowment 要连着听：/ənənɪnˈdaʊmənt/，两个轻音很容易听漏。run 在这里是“运营”，不是“跑”。"
+      },
+      {
+        "time": 46,
+        "end": 51,
+        "en": "In a way, he set up his own memorial.",
+        "zh": "从某种意义上说，他给自己立了座纪念碑。",
+        "vocab": [
+          {
+            "word": "In a way",
+            "ipa": "/ɪn ə ˈweɪ/",
+            "mean": "从某种意义上说",
+            "audioStart": 46.52,
+            "audioEnd": 47.6
+          },
+          {
+            "word": "set up",
+            "ipa": "/ˌset ˈʌp/",
+            "mean": "建立；设立",
+            "audioStart": 48.2,
+            "audioEnd": 48.8
+          },
+          {
+            "word": "memorial",
+            "ipa": "/məˈmɔːriəl/",
+            "mean": "纪念物；纪念碑",
+            "audioStart": 48.92,
+            "audioEnd": 50.0
+          }
+        ],
+        "note": "In a 连成 /ɪnə/；set up 连读，his 的 h 很轻。他在 set 前后略有停顿，像在斟酌措辞。"
+      },
+      {
+        "time": 49,
+        "end": 52,
+        "en": "But how splendid.",
+        "zh": "那可真是太好了。",
+        "vocab": [
+          {
+            "word": "splendid",
+            "ipa": "/ˈsplendɪd/",
+            "mean": "极好的",
+            "audioStart": 50.28,
+            "audioEnd": 51.28
+          }
+        ],
+        "note": "How + 形容词是感叹句，重音在 SPLEN-。这种说法现在听来有些老派，很符合剧中年代。"
+      },
+      {
+        "time": 51,
+        "end": 55,
+        "en": "And Mr. Lloyd George's new insurance measures will help.",
+        "zh": "而且劳合·乔治先生新的保险措施也会有帮助。",
+        "vocab": [
+          {
+            "word": "insurance",
+            "ipa": "/ɪnˈʃʊərəns/",
+            "mean": "保险",
+            "audioStart": 52.68,
+            "audioEnd": 53.44
+          },
+          {
+            "word": "measures",
+            "ipa": "/ˈmeʒəz/",
+            "mean": "措施；办法",
+            "audioStart": 53.24,
+            "audioEnd": 53.84
+          }
+        ],
+        "note": "Lloyd George 是当时推行国民保险的英国财政大臣。Lloyd 的 d 和 George 开头的音靠得很近，听起来像一个词。"
+      },
+      {
+        "time": 54,
+        "end": 60,
+        "en": "Please don't speak that man's name. We are about to eat.",
+        "zh": "请别提那个人的名字，我们就要用餐了。",
+        "vocab": [
+          {
+            "word": "speak",
+            "ipa": "/spiːk/",
+            "mean": "说；说出",
+            "audioStart": 55.16,
+            "audioEnd": 55.68
+          },
+          {
+            "word": "about to",
+            "ipa": "/əˈbaʊt tə/",
+            "mean": "正要；即将",
+            "audioStart": 57.24,
+            "audioEnd": 57.92
+          }
+        ],
+        "note": "We are 没有缩成 we're，一字一顿，显得威严。言外之意：那名字会倒胃口。about to 的两个 t 合成一个。"
+      },
+      {
+        "time": 59,
+        "end": 63,
+        "en": "I will hold it steady, and you can help yourself, sir.",
+        "zh": "我会端稳的，您自己取用就好，先生。",
+        "vocab": [
+          {
+            "word": "steady",
+            "ipa": "/ˈstedi/",
+            "mean": "稳的",
+            "audioStart": 60.28,
+            "audioEnd": 60.8
+          },
+          {
+            "word": "help yourself",
+            "ipa": "/ˌhelp jɔːˈself/",
+            "mean": "自己取用；请自便",
+            "audioStart": 61.0,
+            "audioEnd": 61.76
+          }
+        ],
+        "note": "上菜时对客人的低声提醒。can 弱读成 /kən/。I will 不缩读，是仆人的正式语气；客人要自己从托盘里夹菜。"
+      },
+      {
+        "time": 62,
+        "end": 67,
+        "en": "Yes, I know. Thank you.",
+        "zh": "是的，我知道。谢谢。",
+        "vocab": [
+          {
+            "word": "know",
+            "ipa": "/nəʊ/",
+            "mean": "知道",
+            "audioStart": 62.76,
+            "audioEnd": 64.16
+          }
+        ],
+        "note": "被当众提醒有点尴尬，所以回答很短。中间停了一会儿才说 Thank you，know 是英音 /nəʊ/。"
+      },
+      {
+        "time": 66,
+        "end": 70,
+        "en": "You'll soon get used to the way things are done here.",
+        "zh": "你们很快就会习惯这里的规矩的。",
+        "vocab": [
+          {
+            "word": "get used to",
+            "ipa": "/ɡet ˈjuːst tə/",
+            "mean": "逐渐习惯",
+            "audioStart": 67.48,
+            "audioEnd": 68.24
+          },
+          {
+            "word": "way",
+            "ipa": "/weɪ/",
+            "mean": "方式；做法",
+            "audioStart": 68.12,
+            "audioEnd": 68.56
+          }
+        ],
+        "note": "used to 读 /ˈjuːstə/；things are 连成 /ˈθɪŋzə/。表面是安慰，也暗示“你们还不懂规矩”。"
+      },
+      {
+        "time": 69,
+        "end": 75,
+        "en": "If you mean that I'm accustomed to a very different life from this, then that is true.",
+        "zh": "如果您是说我习惯的生活和这里大不相同，那确实如此。",
+        "vocab": [
+          {
+            "word": "accustomed to",
+            "ipa": "/əˈkʌstəmd tə/",
+            "mean": "习惯于",
+            "audioStart": 70.44,
+            "audioEnd": 71.28
+          },
+          {
+            "word": "different",
+            "ipa": "/ˈdɪfrənt/",
+            "mean": "不同的",
+            "audioStart": 71.48,
+            "audioEnd": 72.08
+          }
+        ],
+        "note": "different 只读两个音节 /ˈdɪfrənt/。that is 不缩读，语气客气却不示弱：把对方的暗示直接挑明了。"
+      },
+      {
+        "time": 75,
+        "end": 78,
+        "en": "What will you do with your time?",
+        "zh": "你平时打算做些什么来打发时间？",
+        "vocab": [
+          {
+            "word": "do with",
+            "ipa": "/ˈduː wɪð/",
+            "mean": "处理；安排",
+            "audioStart": 75.64,
+            "audioEnd": 76.24
+          }
+        ],
+        "note": "will you 连成 /wɪljə/，your 弱读成 /jə/。在贵族眼里“没事做”是常态，所以才会这样问。"
+      },
+      {
+        "time": 77,
+        "end": 81,
+        "en": "I've got a job in Ripon. I said I'll start tomorrow.",
+        "zh": "我在里彭找了份工作，我说好明天就开始上班。",
+        "vocab": [
+          {
+            "word": "got a job",
+            "ipa": "/ˌɡɒt ə ˈdʒɒb/",
+            "mean": "有份工作",
+            "audioStart": 77.4,
+            "audioEnd": 78.08
+          },
+          {
+            "word": "start",
+            "ipa": "/stɑːt/",
+            "mean": "开始",
+            "audioStart": 79.32,
+            "audioEnd": 79.76
+          }
+        ],
+        "note": "got a 连成 /ˈɡɒtə/，英音 o 读短 /ɒ/。Ripon 读 /ˈrɪpən/，是约克郡的小城。他说得理所当然，全桌却愣住了。"
+      },
+      {
+        "time": 81,
+        "end": 83,
+        "en": "A job?",
+        "zh": "工作？",
+        "vocab": [
+          {
+            "word": "job",
+            "ipa": "/dʒɒb/",
+            "mean": "工作；差事",
+            "audioStart": 81.48,
+            "audioEnd": 82.56
+          }
+        ],
+        "note": "升调重复对方的话，表示难以置信：贵族的继承人怎么能去上班？"
+      },
+      {
+        "time": 82,
+        "end": 86,
+        "en": "In a partnership. You might have heard of it: Harvell and Carter.",
+        "zh": "在一家合伙事务所，您也许听说过：哈维尔与卡特。",
+        "vocab": [
+          {
+            "word": "partnership",
+            "ipa": "/ˈpɑːtnəʃɪp/",
+            "mean": "合伙事务所",
+            "audioStart": 82.68,
+            "audioEnd": 83.6
+          },
+          {
+            "word": "heard of",
+            "ipa": "/ˈhɜːd əv/",
+            "mean": "听说过",
+            "audioStart": 83.72,
+            "audioEnd": 84.16
+          }
+        ],
+        "note": "might have 弱读成 /ˈmaɪtəv/；heard of it 三个词连成一串。事务所名字按发音听写，人名听不准没关系。"
+      },
+      {
+        "time": 85,
+        "end": 89,
+        "en": "They need someone who understands industrial law, I'm glad to say.",
+        "zh": "他们需要懂工业法的人，这让我很高兴。",
+        "vocab": [
+          {
+            "word": "industrial law",
+            "ipa": "/ɪnˌdʌstriəl ˈlɔː/",
+            "mean": "工业法；劳资法",
+            "audioStart": 86.92,
+            "audioEnd": 88.0
+          },
+          {
+            "word": "glad to say",
+            "ipa": "/ˌɡlæd tə ˈseɪ/",
+            "mean": "很高兴地说",
+            "audioStart": 87.96,
+            "audioEnd": 88.72
+          }
+        ],
+        "note": "who 弱读，understands 结尾的 -ndz 很快带过。industrial law 重音在 law，英音结尾没有 r。"
+      },
+      {
+        "time": 88,
+        "end": 93,
+        "en": "Although I'm afraid most of it will be wills and conveyancing.",
+        "zh": "不过恐怕大部分是立遗嘱和产权转让之类的事。",
+        "vocab": [
+          {
+            "word": "afraid",
+            "ipa": "/əˈfreɪd/",
+            "mean": "恐怕（委婉）",
+            "audioStart": 88.92,
+            "audioEnd": 89.44
+          },
+          {
+            "word": "wills",
+            "ipa": "/wɪlz/",
+            "mean": "遗嘱（复数）",
+            "audioStart": 90.04,
+            "audioEnd": 90.64
+          },
+          {
+            "word": "conveyancing",
+            "ipa": "/kənˈveɪənsɪŋ/",
+            "mean": "产权转让手续",
+            "audioStart": 90.68,
+            "audioEnd": 92.08
+          }
+        ],
+        "note": "will be wills 是听力陷阱：第一个 will 是助动词，轻读；第二个 wills 是“遗嘱”，重读。most of it 连读。"
+      },
+      {
+        "time": 92,
+        "end": 96,
+        "en": "You do know I mean to involve you in the running of the estate.",
+        "zh": "你应该知道，我是打算让你参与庄园管理的。",
+        "vocab": [
+          {
+            "word": "mean to",
+            "ipa": "/ˈmiːn tə/",
+            "mean": "打算",
+            "audioStart": 93.0,
+            "audioEnd": 93.6
+          },
+          {
+            "word": "involve",
+            "ipa": "/ɪnˈvɒlv/",
+            "mean": "使参与",
+            "audioStart": 93.4,
+            "audioEnd": 93.92
+          },
+          {
+            "word": "estate",
+            "ipa": "/ɪˈsteɪt/",
+            "mean": "庄园；地产",
+            "audioStart": 94.52,
+            "audioEnd": 95.76
+          }
+        ],
+        "note": "do 重读表示强调。the running of the 里只有 running 清楚，其余都轻；the estate 的 the 读 /ði/。"
+      },
+      {
+        "time": 95,
+        "end": 100,
+        "en": "Oh, don't worry. There are plenty of hours in the day.",
+        "zh": "哦，别担心，一天里有的是时间。",
+        "vocab": [
+          {
+            "word": "plenty of",
+            "ipa": "/ˈplenti əv/",
+            "mean": "充足的；大量的",
+            "audioStart": 97.0,
+            "audioEnd": 97.52
+          },
+          {
+            "word": "hours",
+            "ipa": "/ˈaʊəz/",
+            "mean": "小时；时间",
+            "audioStart": 97.32,
+            "audioEnd": 97.76
+          }
+        ],
+        "note": "There are 弱读成 /ðərə/，plenty of 连成 /ˈplentiəv/。hours 的 h 不发音。"
+      },
+      {
+        "time": 98,
+        "end": 102,
+        "en": "And of course, I'll have the weekend.",
+        "zh": "当然，我还有周末。",
+        "vocab": [
+          {
+            "word": "of course",
+            "ipa": "/əv ˈkɔːs/",
+            "mean": "当然",
+            "audioStart": 99.0,
+            "audioEnd": 99.52
+          },
+          {
+            "word": "weekend",
+            "ipa": "/ˌwiːkˈend/",
+            "mean": "周末",
+            "audioStart": 99.72,
+            "audioEnd": 101.12
+          }
+        ],
+        "note": "weekend 在英音里重音常在后面：week-END。他随口一说，却给最后的经典台词埋下了伏笔。"
+      },
+      {
+        "time": 101,
+        "end": 105,
+        "en": "We'll discuss this later. We mustn't bore the ladies.",
+        "zh": "这事以后再谈，可不能让女士们觉得无聊。",
+        "vocab": [
+          {
+            "word": "discuss",
+            "ipa": "/dɪˈskʌs/",
+            "mean": "讨论（后面直接接宾语）",
+            "audioStart": 101.4,
+            "audioEnd": 101.92
+          },
+          {
+            "word": "mustn't",
+            "ipa": "/ˈmʌsnt/",
+            "mean": "绝不可以",
+            "audioStart": 102.36,
+            "audioEnd": 102.88
+          },
+          {
+            "word": "bore",
+            "ipa": "/bɔː/",
+            "mean": "使厌烦",
+            "audioStart": 102.68,
+            "audioEnd": 103.12
+          }
+        ],
+        "note": "discuss this 两个 s/ð 紧挨着，滑过去就好；discuss 后面不加 about。用“怕女士无聊”来体面地打断话题。"
+      },
+      {
+        "time": 104,
+        "end": 107,
+        "en": "What is a weekend?",
+        "zh": "什么叫“周末”？",
+        "vocab": [
+          {
+            "word": "weekend",
+            "ipa": "/ˌwiːkˈend/",
+            "mean": "周末",
+            "audioStart": 105.4,
+            "audioEnd": 106.8
+          }
+        ],
+        "note": "全剧最有名的台词之一。老伯爵夫人从不上班，天天都一样，所以是真心不懂。what is 不缩读，慢慢说出来，才好笑。"
+      }
+    ]
+  },
+  {
     "id": "day-44",
     "day": "Day 44",
     "title": "I Don't Get It (玩具公司开会：大楼变机器人，哪里好玩？)",
